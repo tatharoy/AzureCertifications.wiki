@@ -48,9 +48,9 @@ each virtual network that you connect to another virtual network or on-premises 
 In network, only public Ips are charged not Vnets, NSG  or route tables
 for on premise connections , we can have
  
-> P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted
-> S2S VPN - Site 2 site - connects a network to Virtual Network
-> Express Route Private Peering - connects a private to a virtual network via peering (location) via express route gateway. Not encrypted  
+* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted
+* * S2S VPN - Site 2 site - connects a network to Virtual Network
+* * Express Route Private Peering - connects a private to a virtual network via peering (location) via express route gateway. Not encrypted  
  
  
  
