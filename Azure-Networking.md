@@ -37,3 +37,29 @@ each virtual network that you connect to another virtual network or on-premises 
 
 <img width="1297" alt="Screenshot 2025-03-29 at 9 59 29 PM" src="https://github.com/user-attachments/assets/00e6bdaf-c20f-4d4b-a375-ed87abaad9d3" />
 
+## Connecting multiple Vnets or On Premise
+ 
+* Peering involved connecting multiple vnets
+* Peering is better than other options of connecting vnets via expressroute  , that has the problem of latency because even though the vnets may be in same region, same AZ, expressroute hub may be in another location and the traffic has to flow through the expressroute hub
+* Another option may be site to site vpn , but even then since vpn does encryption via IPSEC that is expensive on throughput 
+* one can enable peering between multiple vnets, but those are not transitive i.e if vnet1 is peered to vnet2, and vnet2 to vnet3, vnet1 is not auto connected vnet3
+* vnets peering can cross across regions and subscriptions . Vnet peering cannot work for overlapping ipaddress
+
+In network, only public Ips are charged not Vnets, NSG  or route tables
+for on premise connections , we can have
+ 
+> P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted
+> S2S VPN - Site 2 site - connects a network to Virtual Network
+> Express Route Private Peering - connects a private to a virtual network via peering (location) via express route gateway. Not encrypted  
+ 
+ 
+ 
+## Network Security  
+ 
+* To control the flow of traffic between and internal of vnet, we can use 
+
+* NSG – network security group . all based on layer 4, understand tcp protocols. NSG can be applied only at the subnet or Network Interface level but not both. NSG cannot be applied at Vnet level
+* Application security group :   enable you to configure network security as a natural extension of an application’s structure, allowing you to group virtual machines and define network security policies based on those groups. You can reuse your security policy at scale without manual maintenance of explicit IP addresses. The platform handles the complexity of explicit IP addresses and multiple rule sets, allowing you to focus on your business logic.  The rules that specify an application security group as the source or destination are only applied to the network interfaces that are members of the application security group. If the network interface is not a member of an application security group, the rule is not applied to the network interface, even though the network security group is associated with the subnet.      
+
+<img width="910" alt="Screenshot 2025-03-29 at 10 24 01 PM" src="https://github.com/user-attachments/assets/b8112d1e-9b10-4861-9183-99680c000b66" />
+
