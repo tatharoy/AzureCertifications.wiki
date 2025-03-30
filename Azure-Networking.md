@@ -34,4 +34,5 @@ each virtual network that you connect to another virtual network or on-premises 
 * Azure Application Gateway : web traffic load balancer to manage traffic at layer 7, distributes traffic on incoming request like http headers, cookies etc . The difference between front door is this is regional and not global . had 4 tiers Standard, Standard V2, WAF (Web application firewall to protect against SQL injection etc) and WAF V2. App gateway can provide Load balancing for azure, non azure , on prem services
 * Azure Load Balancer: load balancer at region level but uses layer 4. it can be public or private 
 
+<img width="1297" alt="Screenshot 2025-03-29 at 9 59 29 PM" src="https://github.com/user-attachments/assets/00e6bdaf-c20f-4d4b-a375-ed87abaad9d3" />
 
