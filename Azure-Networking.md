@@ -50,7 +50,32 @@ for on premise connections , we can have
  
 * * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted
 * * S2S VPN - Site 2 site - connects a network to Virtual Network
-* * Express Route Private Peering - connects a private to a virtual network via peering (location) via express route gateway. Not encrypted  
+* * Express Route Private Peering - connects an on premise to a virtual network via peering (location) via express route gateway. Not encrypted, but it's a private network anyway. It leverages a local circuit (also known as meet me location)which is very close to the on premise data center which then connects to Azure backbone network. 
+* * there are many data providers which can help connect your local datacenter to the closet meet me location. 
+* * standard express route: one can only connect to regions in your geographical proximity
+* * premium ExpressRoute: premium one can connect to other regions too, i.e global regions 
+* * local: only to local region   
+
+| Feature                    | Standard ExpressRoute              | Premium ExpressRoute              | Local ExpressRoute                |
+|----------------------------|------------------------------------|-----------------------------------|-----------------------------------|
+| **Geographical Reach**      | Regional (same country)           | Global (multiple countries)       | Local (within the same metro area)|
+| **Circuit Locations**       | Limited to specific regions       | Available in all supported regions| Local connections within the same region|
+| **Cross-Premises Connectivity**| Yes                           | Yes                               | No                                |
+| **Support for Virtual Network** | Yes                         | Yes                               | Yes                               |
+| **Global Reach**            | No                                | Yes                               | No                                |
+| **Data Residency**          | Restricted to region              | Global data residency options     | Restricted to the local region    |
+| **Peering Locations**       | Single region peering location    | Multiple regions peering locations| Local region peering location     |
+| **Redundancy and SLA**      | 99.9% SLA for availability        | 99.9% SLA for availability        | 99.9% SLA for availability        |
+| **Data Transfer Charges**   | Higher cost                       | Higher cost                       | Lower cost for local traffic      |
+| **Connection Type**         | Layer 2 VPN                        | Layer 2 VPN and Layer 3 VPN       | Layer 2 VPN only                  |
+| **Supported Use Cases**     | Suitable for regional connections  | Suitable for global enterprises  | Suitable for local connections within a metro area|
+| **Bandwidth Options**       | 50 Mbps to 10 Gbps                | 50 Mbps to 10 Gbps                | 50 Mbps to 10 Gbps                |
+| **Peering Types Supported** | Private, Public, Microsoft        | Private, Public, Microsoft        | Private                           |
+| **Ingress Pricing**         | Typically free (varies by region) | Typically free (varies by region) | Typically free (varies by region) |
+| **Egress Pricing**          | Higher cost (varies by region)    | Higher cost (varies by region)    | Lower cost (varies by region)     |
+| **Data Transfer Rates**     | Typically charged per GB for egress| Typically charged per GB for egress| Typically charged per GB for egress|
+| **Pricing for Egress Traffic**| Approximately $0.02 to $0.10 per GB (varies by region) | Approximately $0.02 to $0.10 per GB (varies by region) | Approximately $0.01 to $0.05 per GB (varies by region) |
+
  
  
  
@@ -84,5 +109,7 @@ for on premise connections , we can have
 * A VM can have more than one NIC, each NIC must connect to a separate subnet, but cannot be connected to different VNets 
 * a NIC is an independent resource in Azure. it has multiple ip configs, both private and public, is linked to VNet and subnet, and a virtual network. currently there can be 265 max public or private ip s linked to a NIC 
 * a NIC can be configured for accelerated networking, which offloads the networking processing from cpu to nic. Not every VM type supports it 
+
+
 
 
