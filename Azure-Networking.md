@@ -21,14 +21,15 @@ each virtual network that you connect to another virtual network or on-premises 
 * Subnets span across all AZ, unlike AWS where subnet belongs to one AZ
 * There is DMZ kind of subnet which has public Ips  
 
-== Access/ Connections
+## Access/ Connections
 
 * By default Azure provides VMs, within a Vnet can access the internet. This is achieved via SNAT  (Source Network Address Translation). It modifies the source Ip of the outbound traffic, this can be achieved by public VM ip (not recommended), Azure load balancers, ALB  or Azure NAT Gateway
 * ALB uses SNAT to translate the private IP of VMs to public
 * Azure NAT Gateway - a more scalable and reliable solution for load balancers. it should be used for large scale deployments with high outbound traffic, this is better than the default SNAT provided by ALB
 * SNAT ports : each VM is allocated a set of SNAT ports which are used to translate private IP of VM to public 
 
-=== Load Balancers
+### Load Balancers
+
 * Traffic Manager – DNS Based traffic load balancer , distributes traffic across global azure regions. It is used for service endpoints based on traffic routing method and health of endpoints . The traffic manager does not know the body of request just forwards
 * Azure Front Door – also operates at global level , works at layer 7 . users http body or hedear to route .lets you define , manage, monitor global routing of webtraffic for best performance and high availability
 * Azure Application Gateway : web traffic load balancer to manage traffic at layer 7, distributes traffic on incoming request like http headers, cookies etc . The difference between front door is this is regional and not global . had 4 tiers Standard, Standard V2, WAF (Web application firewall to protect against SQL injection etc) and WAF V2. App gateway can provide Load balancing for azure, non azure , on prem services
