@@ -63,7 +63,7 @@ for on premise connections , we can have
 
 <img width="910" alt="Screenshot 2025-03-29 at 10 24 01 PM" src="https://github.com/user-attachments/assets/b8112d1e-9b10-4861-9183-99680c000b66" />
 
-### ## Azure Firewall 
+## Azure Firewall 
 
 * application layer 7 security , based on fully qualified domain names. You can define routes based on firewall.You can centrally create, enforce, and log application and network connectivity policies across subscriptions and virtual networks. Azure Firewall uses a static public IP address for your virtual network resources allowing outside firewalls to identify traffic originating from your virtual network. The service is fully integrated with Azure Monitor for logging and analytics.
 
