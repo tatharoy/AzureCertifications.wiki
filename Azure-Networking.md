@@ -63,3 +63,26 @@ for on premise connections , we can have
 
 <img width="910" alt="Screenshot 2025-03-29 at 10 24 01 PM" src="https://github.com/user-attachments/assets/b8112d1e-9b10-4861-9183-99680c000b66" />
 
+### ## Azure Firewall 
+
+* application layer 7 security , based on fully qualified domain names. You can define routes based on firewall.You can centrally create, enforce, and log application and network connectivity policies across subscriptions and virtual networks. Azure Firewall uses a static public IP address for your virtual network resources allowing outside firewalls to identify traffic originating from your virtual network. The service is fully integrated with Azure Monitor for logging and analytics.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/22231718-f757-4f4c-b0c0-08cb635e1fdb" />
+
+
+* The Azure Firewall service complements network security group functionality. Together, they provide better “defense-in-depth” network security. Network security groups provide distributed network layer traffic filtering to limit traffic to resources within virtual networks in each subscription. Azure Firewall is a fully stateful, centralized network firewall as-a-service, which provides network- and application-level protection across different subscriptions and virtual networks. it does not use IPSec protocol
+
+* Service Endpoints and private endpoints (Azure Private Link) :  are a way to connect to managed services like storage accounts , which has an advantage of using internal route and not internet, can be configured for route security based on private ip and NSG
+
+* DDoS protection: for huge scale of ddos attack
+* * Std : provides all ddos protection for layer 4. It provides logging alerting
+* * Basic : for layer 3. This is free and enabled by default . does not support per customer policy mainly for multitenant env. It is auto configured for protection after a threshold of calls is reached
+
+## VM NIC - Virtual Machine Network Interface card
+
+* A NIC is how the VM is connected to the network, the IP is assigned to the NIC and not VM. 
+* A VM can have more than one NIC, each NIC must connect to a separate subnet, but cannot be connected to different VNets 
+* a NIC is an independent resource in Azure. it has multiple ip configs, both private and public, is linked to VNet and subnet, and a virtual network. currently there can be 265 max public or private ip s linked to a NIC 
+* a NIC can be configured for accelerated networking, which offloads the networking processing from cpu to nic. Not every VM type supports it 
+
+
