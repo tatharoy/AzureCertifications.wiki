@@ -5,9 +5,9 @@
   *  Performance - depends on the processor types, support ACU (Azure Compute Unit), different SKUs provides different ACUs configs. Burst options, like B series provides burst capabilities
   *  Underlying physical hardware - 
   *  Features - 
-    * Hyper Threaded (HT) - Hyper-threaded VMs are allowed to use virtual CPUs (vCPUs) that are backed by logical processors (threads) on a physical CPU core.
-    * HAV (hardware assisted VM) - hypervisor inside a VM ,These VMs rely on virtualization extensions like Intel VT-x or AMD-V.
-    *  SGX - software guard extension  Intel SGX provides secure enclaves for code/data isolation.
+    1.  Hyper Threaded (HT) - Hyper-threaded VMs are allowed to use virtual CPUs (vCPUs) that are backed by logical processors (threads) on a physical CPU core.
+    1.  HAV (hardware assisted VM) - hypervisor inside a VM ,These VMs rely on virtualization extensions like Intel VT-x or AMD-V.
+    1. SGX - software guard extension  Intel SGX provides secure enclaves for code/data isolation.
 
 | Feature                  | Hyper-Threaded VMs       | HAV VMs                        | SGX VMs                             |
 |--------------------------|--------------------------|--------------------------------|--------------------------------------|
