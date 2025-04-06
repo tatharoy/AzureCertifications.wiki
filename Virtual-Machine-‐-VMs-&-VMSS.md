@@ -20,4 +20,18 @@
  * Memory - based GiB, more accurate than a GB. GB is 1000 , whereas GiB is true 1024
  * Network - based on bandwidth, network cards
  * Storage - local (performance) or remote (NFS, SMB) plus performance in throughput, IOPs, burst
- * GPUs - high performance  
+ * GPUs - high performance
+
+
+### Differences between Gen 1 and Gen 2 VMs
+
+| Feature                     | Generation 1 VM                  | Generation 2 VM                        |
+|-----------------------------|----------------------------------|----------------------------------------|
+| **Boot Architecture**       | BIOS (Legacy BIOS)               | UEFI (Unified Extensible Firmware Interface) |
+| **Virtual Hardware**        | Emulates legacy hardware (IDE, legacy NICs) | Emulates modern hardware (SCSI, synthetic NICs) |
+| **Secure Boot**             | ❌ Not supported                 | ✅ Supported                            |
+| **PXE Boot via UEFI**       | ❌ Legacy PXE only               | ✅ PXE over UEFI supported              |
+| **Boot Disk Type**          | IDE (default)                    | SCSI (default)                         |
+| **OS Support**              | Older and newer OSes             | Newer OSes only (Windows 8+/Server 2012+ and most modern Linux distros) |
+| **Performance**             | Standard                         | Better (faster boot, reduced emulation) |
+  
