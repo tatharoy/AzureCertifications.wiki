@@ -68,4 +68,6 @@ Indicates the **workload type** or **performance profile**.
 7. Extensions
 8. Automation tasks
 9. Availability Zones or Availability Sets or Placement Groups
-10. Identity    
+10. Identity
+11. On demand capacity reservation - allows you to reserve compute capacity in a specific Azure region and Availability Zone without actually deploying VMs right away. Same price as on-demand VMs, whether you deploy or not. Azure holds the hardware resources for you — no one else can use them.
+12. Reserved Instances - provides discounts for 1 - 3 year commitments    
