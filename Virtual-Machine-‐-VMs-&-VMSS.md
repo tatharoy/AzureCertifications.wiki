@@ -70,4 +70,29 @@ Indicates the **workload type** or **performance profile**.
 9. Availability Zones or Availability Sets or Placement Groups
 10. Identity
 11. On demand capacity reservation - allows you to reserve compute capacity in a specific Azure region and Availability Zone without actually deploying VMs right away. Same price as on-demand VMs, whether you deploy or not. Azure holds the hardware resources for you — no one else can use them.
-12. Reserved Instances - provides discounts for 1 - 3 year commitments    
+12. Reserved Instances - provides discounts for 1 - 3 year commitments 
+
+## Only Child
+
+* **VM in a single host**. The VM and the underlying host has the same specs i.e vCPU=host CPU and vMemory= host memory. You pay for the VM. there can be only one VM inside the host
+* **Dedicated host**: you buy a host based on specs. There can be many vis inside the dedicated host but not multi-tenant. But series of the VM should match the series of the host. Regulatory requirements
+* **Azure Local** - Running Azure VMs and other services in your infra, probably on prem service
+* **Azure Arc** - Running Azure control pane and services anywhere, in any CNCF compatible Kubernetes infra
+
+# 🏠 Azure Arc vs Azure Local (Azure Stack)
+
+| Feature                        | **Azure Arc**                                             | **Azure Local (Azure Stack)**                             |
+|-------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|
+| **Definition**                | Extends Azure management and services to any infrastructure | On-prem deployment of Azure services in your datacenter   |
+| **Infrastructure Ownership**   | Runs on your existing/on-prem or multi-cloud infrastructure | Dedicated hardware provided by Microsoft partners         |
+| **Azure Services**            | Control plane only (governance, policies, monitoring, etc.) | Run actual Azure services locally (VMs, App Services, AKS) |
+| **Connectivity Requirement**  | Needs connection to Azure for full functionality          | Can run disconnected (depending on Azure Stack type)       |
+| **Use Case**                  | Manage and govern hybrid and multi-cloud environments     | Run cloud-native services where cloud isn't an option      |
+| **Examples of Use**           | Apply policies to on-prem servers or AWS VMs from Azure   | Run Azure VMs, Kubernetes, Functions on-prem              |
+| **Supported Services**        | Azure Policy, Monitor, Defender for Cloud, SQL, Kubernetes | IaaS, PaaS services depending on Azure Stack flavor         |
+| **Types / Variants**          | N/A                                                       | Azure Stack Hub, Azure Stack HCI, Azure Stack Edge         |
+| **Billing**                   | Based on connected services usage                         | Appliance purchase + Azure-consistent billing              |
+| **Key Benefit**               | Unified management for hybrid environments                | Local Azure capabilities for edge, compliance, or latency  |
+
+
+ 
