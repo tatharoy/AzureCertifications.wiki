@@ -16,3 +16,8 @@
 | **Security**             | Medium (depends on use)  | Medium                         | High (hardware-isolated)            |
 | **Performance**          | High for multithreaded   | High (low overhead)            | Medium (secure but limited)         |
 | **Typical Use Case**     | General workloads         | All virtualized environments   | Secure workloads, confidential apps |
+
+ * Memory - based GiB, more accurate than a GB. GB is 1000 , whereas GiB is true 1024
+ * Network - based on bandwidth, network cards
+ * Storage - local (performance) or remote (NFS, SMB) plus performance in throughput, IOPs, burst
+ * GPUs - high performance  
