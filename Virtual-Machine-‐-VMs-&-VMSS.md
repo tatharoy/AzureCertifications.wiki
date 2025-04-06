@@ -35,3 +35,32 @@
 | **OS Support**              | Older and newer OSes             | Newer OSes only (Windows 8+/Server 2012+ and most modern Linux distros) |
 | **Performance**             | Standard                         | Better (faster boot, reduced emulation) |
   
+
+## VM naming Conventions and Sizing Series
+
+[Family][Series][Size][Optional Features]
+
+### 🔢 1. Family / Series (`D`, `E`, `F`, `B`, `M`, etc.)
+
+Indicates the **workload type** or **performance profile**.
+
+| Family | Purpose                             |
+|--------|-------------------------------------|
+| `A`    | Basic/general-purpose               |
+| `B`    | Burstable VMs (cost-effective)      |
+| `D`    | General-purpose (balanced CPU/mem)  |
+| `E`    | Memory-optimized (high RAM)         |
+| `F`    | Compute-optimized (high CPU)        |
+| `M`    | High memory (SAP, large workloads)  |
+| `L`    | Storage-optimized (low latency)     |
+| `N`    | GPU-based workloads                 |
+| `H`    | High performance compute (HPC)      |
+
+## VM Building Blocks
+
+* in ARM VMs there can be following 
+1. VM Spots
+2. NICs connected to a subnet 
+3. public IPs linked to the IP configurations of the NIC
+4. NSG applied to the VM
+5. OS disk , can be ephemerel like local disk or managed disk    
