@@ -61,6 +61,10 @@ Indicates the **workload type** or **performance profile**.
 * in ARM VMs there can be following 
 1. VM Spots
 2. NICs connected to a subnet 
-3. public IPs linked to the IP configurations of the NIC
+3. Public IPs linked to the IP configurations of the NIC
 4. NSG applied to the VM
-5. OS disk , can be ephemerel like local disk or managed disk    
+5. OS disk , can be ephemerel like local disk or managed disk 
+6. metrics 
+7. Extensions
+8. Automation tasks
+9. Availability Zones or Availability Sets or Placement Groups   
