@@ -67,4 +67,5 @@ Indicates the **workload type** or **performance profile**.
 6. metrics 
 7. Extensions
 8. Automation tasks
-9. Availability Zones or Availability Sets or Placement Groups   
+9. Availability Zones or Availability Sets or Placement Groups
+10. Identity    
