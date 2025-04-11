@@ -25,6 +25,9 @@ Azure AD contains Role-Based Access Control (RBAC) and policies. Policies includ
 - **User Admin**: Creates and manages users and groups in Azure, monitors service health, resets passwords.
 - **Billing Admin**: Make purchases in Azure, monitor service health, manage subscriptions.
 
+![image001](https://github.com/user-attachments/assets/4789da85-b9b2-49b3-8392-61841acebbc3)
+
+
 ## Azure Policies
 
 Policies are applied at the resource level to help enforce organizational standards and compliance. Policies are only applied at the subscription level; for multiple subscriptions, Management Groups can be used.
