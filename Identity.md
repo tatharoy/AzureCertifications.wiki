@@ -1,0 +1,46 @@
+# Azure AD – Authentication and Authorization
+
+Azure AD handles all authentication (authn) and authorization (authz) work, similar to AWS IAM, which has policies in place to add to roles, access to given services, force MFA, etc.
+
+## RBAC and Policies
+
+Azure AD contains Role-Based Access Control (RBAC) and policies. Policies include, for example, database access only through a private link. Using RBAC, grant only the amount of access users need to perform their duties. The following are roles within RBAC, broadly classified under Subscription Administrator, Azure Roles, and Azure AD Roles.
+
+### Subscription Administrators
+
+- **Account Admin**: Only one admin per account, billing owner of the subscription, create and cancel subscriptions.
+- **Service Admin**: Only one admin per subscription, can assign users with co-admin.
+- **Co-admin**: Up to 200 co-admins can be created per subscription, can also assign co-admins, same privileges as service admin but cannot assign subscriptions to Azure directories.
+
+### Azure Roles
+
+- **Owner Role**: Full access to resources, including everything from the contributor plus allowing access to roles.
+- **Contributor Role**: Grants full access to create/manage all resources but does not allow assigning roles to others.
+- **Reader Role**: Only view access, no changes allowed.
+- **User Access Admin**: Permissions to manage user access to all resources.
+
+### Azure AD Roles
+
+- **Global Admin**: Manage access to all admin features for Azure AD, assign admin roles to users in the organization, reset passwords.
+- **User Admin**: Creates and manages users and groups in Azure, monitors service health, resets passwords.
+- **Billing Admin**: Make purchases in Azure, monitor service health, manage subscriptions.
+
+## Azure Policies
+
+Policies are applied at the resource level to help enforce organizational standards and compliance. Policies are only applied at the subscription level; for multiple subscriptions, Management Groups can be used.
+
+### Compliance Dashboard
+
+The compliance dashboard provides a view of the state of the environment of all resources, whether they are compliant or not. The following types of effects are allowed:
+
+- **Append**: Adds the defined set of fields to the request.
+- **Audit**: Generates a warning in the logs but does not fail the request.
+- **Deny**: Logs an event and fails the request.
+- **DeployIfNotExists**: Deploys a related resource if it does not exist.
+- **Disabled**: The rule/policy is disabled.
+
+Though policies affect a resource when it is created, based on the above types, it does not delete any existing resource if not compliant but will simply tag it as noncompliant.
+
+## Conditional Access
+
+Conditional Access is a tool that Azure AD uses to allow or deny resources based on identity signals such as the device being used. MFA is an example of conditional access.
