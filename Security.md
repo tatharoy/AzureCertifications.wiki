@@ -21,3 +21,11 @@ helps to prevent, detect, and respond to threats with increased visibility into 
 | **When to Use**           | - When you need a comprehensive SIEM solution for threat detection and response. <br> - When you require advanced threat hunting and investigation capabilities. | - When you need to continuously assess and improve the security posture of your cloud resources. <br> - When you require integrated threat protection for your workloads. |
 | **Integration**           | Integrates with various data sources including Azure, AWS, on-premises, and third-party solutions. | Primarily focused on Azure resources but also supports hybrid and multi-cloud environments. |
 | **Key Features**          | - Advanced threat detection with AI and machine learning. <br> - Automated response and orchestration. <br> - Customizable dashboards and reports. | - Continuous security assessment and recommendations. <br> - Integrated threat protection for workloads. <br> - Compliance management and reporting. |
+
+## Azure Resource Manager 
+
+Enables to work with the resources in your solution as a group. You can deploy, update, or delete all the resources for your solution in a single, coordinated operation. Resource Manager provides security, auditing, and tagging features to help you manage your resources after deployment. There are templates that can be created which can run in any environment. Standard security control settings and can be integrated into standardized template-based deployments. Templates reduce the risk of security configuration errors
+
+## Application Insights
+
+It is a flexible Application Performance Management (APM) service designed for web developers. It enables you to monitor your live web applications and automatically detect performance issues. It helps to diagnose problems and gain insights into user interactions. Application Insights generates insightful charts and tables that reveal peak user activity times, app responsiveness, and the performance of any external services it relies on. Also send alerts via emails based on SLOs 
