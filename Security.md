@@ -6,6 +6,8 @@ The built-in capabilities are organized in six functional areas: **Operations**,
 
 Sentinel is a scalable, cloud-native, security information, and event management (SIEM) and security orchestration, automation, and response (SOAR) solution. Provides intelligent security analytics and threat intelligence across the enterprise. Microsoft Sentinel provides a single solution for attack detection, threat visibility - which are features of a SIEM and  proactive hunting, and threat response - features of SOAR.
 
+Sentinel sits on top of Log Analytics Workspace, which collates data from many resources like Network, Entra, Azure, Security Logs, SaaS, On Premise Data etc. Based on all these data, Sentinel adds ML on top of that to make some meaningful dashboard and action on the data 
+
 ## Microsoft Defender for Cloud
 
 helps to prevent, detect, and respond to threats with increased visibility into and control over the security of your Azure resources. Microsoft Defender for Cloud provides integrated security monitoring and policy management across all user's Azure subscriptions. Microsoft Defender for Cloud helps detect threats that might otherwise go unnoticed, and works with a broad ecosystem of security solutions. Provides with a single dashboard that surfaces alerts and recommendations that can be acted upon immediately
