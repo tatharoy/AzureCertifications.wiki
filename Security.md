@@ -1,6 +1,6 @@
 The built-in capabilities are organized in six functional areas: **Operations**, **Applications**, **Storage**, **Networking**, **Compute**, and **Identity**
 
-# ## Operations
+# Operations
 
 ## Sentinel
 
