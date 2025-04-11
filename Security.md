@@ -29,3 +29,7 @@ Enables to work with the resources in your solution as a group. You can deploy, 
 ## Application Insights
 
 It is a flexible Application Performance Management (APM) service designed for web developers. It enables you to monitor your live web applications and automatically detect performance issues. It helps to diagnose problems and gain insights into user interactions. Application Insights generates insightful charts and tables that reveal peak user activity times, app responsiveness, and the performance of any external services it relies on. Also send alerts via emails based on SLOs 
+
+## Azure Advisor
+
+personalized cloud consultant that helps you to optimize your Azure deployments. It analyzes your resource configuration and usage data. It then recommends solutions to help improve the performance(https://learn.microsoft.com/en-us/azure/advisor/advisor-performance-recommendations), [security](https://learn.microsoft.com/en-us/azure/advisor/advisor-security-recommendations), and [reliability](https://learn.microsoft.com/en-us/azure/advisor/advisor-high-availability-recommendations) of your resources while looking for opportunities to [reduce your overall Azure spend](https://learn.microsoft.com/en-us/azure/advisor/advisor-cost-recommendations). Azure Advisor provides security recommendations, which can significantly improve your overall security posture. This uses data which Microsoft Defender for Cloud generates
