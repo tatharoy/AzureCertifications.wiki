@@ -110,6 +110,17 @@ for on premise connections , we can have
 * a NIC is an independent resource in Azure. it has multiple ip configs, both private and public, is linked to VNet and subnet, and a virtual network. currently there can be 265 max public or private ip s linked to a NIC 
 * a NIC can be configured for accelerated networking, which offloads the networking processing from cpu to nic. Not every VM type supports it 
 
+## Use Cases
+
+### [Connect individual workstations to an Azure Virtual Network](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-howto-point-to-site-rm-ps)
+
+### [Connect on-premises network to an Azure Virtual Network with a VPN](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways)
+
+### [Connect on-premises network to an Azure Virtual Network with a dedicated WAN link](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction)
+
+### [Connect Azure Virtual Networks to each other](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-vnet-vnet-rm-ps)
+
+
 
 
 
