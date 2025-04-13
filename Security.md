@@ -51,11 +51,11 @@ Offers Visualization, query, routing, alerting, auto scale, and automation on da
 
 # Applications
 
-## Web Application Firewall
+## Web Application Firewall (part of Azure Application Gateway)
 
 WAF in Azure Application Gateway provides protection for web applications against common web based attacks like SQL Injection , Cross Site Scripting and session hijacking. It is designed to save against the top 10 vulnerabilities identified by [Open Web Application Security Project (OWASP)](https://owasp.org/www-project-top-ten/). 
 
-## Azure Firewall
+## Azure Firewall (Should be under Network)
 
 Azure Firewall is a cloud-native and intelligent network firewall security service that provides threat protection for your cloud workloads running in Azure. It is a fully stateful firewall as a service with built-in high availability and unrestricted cloud scalability. Azure Firewall is centrally managed and enforced, providing a consistent and robust security posture across your Azure Virtual Network (VNet) resources.
 
@@ -77,5 +77,24 @@ For securing hybrid cloud environments with VPN or ExpressRoute connections, Azu
 | **Use Cases**             | - Securing a hub-and-spoke network topology <br> - Protecting hybrid cloud environments <br> - Enforcing network segmentation <br> - Comprehensive network security | - Protecting web applications from common threats (e.g., SQL injection, XSS) <br> - Load balancing web traffic <br> - SSL offloading <br> - URL-based routing for web applications <br> - Enhancing web application performance and availability |
 | **Integration**           | Integrates with various Azure services, third-party tools, and on-premises systems. | Integrates with Azure services like Azure Front Door, Azure Traffic Manager, and other Azure networking components. |
 | **When to Use**           | - When you need comprehensive network security for both inbound and outbound traffic. <br> - When you require centralized policy management across multiple VNets and regions. <br> - When securing hybrid cloud environments with VPN or ExpressRoute connections. | - When you need to protect web applications from common web vulnerabilities. <br> - When you require load balancing and SSL termination for web applications. <br> - When you need advanced routing capabilities based on URL paths. |
+
+## Authentication and Authorization in Azure App Service
+
+Feature to provide applications to sign in users with no logic/code in the application
+
+#Storage
+
+## RBAC
+
+Secures the Storage account with RBAC. Restricting access based on need to know and least privilege security principles is imperative for orgs to enforce security.These access rights are granted by assigning the appropriate Azure role to groups and applications at a certain scope. You can use [Azure built-in roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles), such as Storage Account Contributor, to assign privileges to users.   
+ 
+## Shared Access Signature
+A [shared access signature (SAS)](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview) provides delegated access to resources in your storage account. The SAS means that you can grant a client limited permissions to objects in your storage account for a specified period and with a specified set of permissions. You can grant these limited permissions without having to share your account access keys.
+
+## Storage Analytics
+
+Performs logging and provides metrics data for storage account. Can be used to trace requests, usage trend , diagnose issues with storage account,. Storage Analytics logs detailed information about successful and failed requests to a storage service also for SAS requests. 
+
+
 
 
