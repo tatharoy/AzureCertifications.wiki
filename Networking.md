@@ -10,11 +10,14 @@ each virtual network that you connect to another virtual network or on-premises 
 * VLans which are L2 are not supported. Because  all Azure network VNet are software defined networking 
 * If VNets need to communicate still need to peer both virtual networks even if they are in the same resource group.
 * Virtual networks deployed in a single resource group must have unique names.
-* A VPN Gateway is a virtual network Gateway used to send encrypted traffic between VNet and on premises , 
-* a vnet can have only one VPN Gateway. There can be multiple connections to the VPN Gateway but all connections share the bandwidth allocated to the gateway. 
+
+## VPN Gateway
+
+* A VPN Gateway is a virtual network Gateway used to send encrypted traffic between VNet and on premises. 
+* A vnet can have only one VPN Gateway. There can be multiple connections to the VPN Gateway but all connections share the bandwidth allocated to the gateway. 
 * Multiple config for the gateway available
-* * Site to Site – on premise to Azure network over IPSec  . which is encrypted, both sides have gateways. not preferred since it is static and goes over public internet, uses the IpSec/IKE VPN tunnel
-* * Point-to-site – secure connection to Azure network from a client's computer. Only used for when few clients
+* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted. Only used for when few clients. How to configure see below [P2S Use Case](https://github.com/tatharoy/AzureCertifications/wiki/Networking#use-cases)
+* * S2S VPN - Site 2 site - connects a network to Virtual Network. on premise to Azure network over IPSec  . which is encrypted, both sides have gateways. not preferred since it is static and goes over public internet, uses the IpSec/IKE VPN tunnel
 * * VNet to Vnet or VNet Peering – low latency , high bandwidth connection between resources across various virtaul Networks
 * * Express route : another form of vpn, which is private connection , uses express gateways. More secure. This is not a vpn connections but secured network not using the public internet
  
@@ -48,8 +51,7 @@ each virtual network that you connect to another virtual network or on-premises 
 In network, only public Ips are charged not Vnets, NSG  or route tables
 for on premise connections , we can have
  
-* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted. How to configure see below [P2S Use Case](https://github.com/tatharoy/AzureCertifications/wiki/Networking#use-cases)
-* * S2S VPN - Site 2 site - connects a network to Virtual Network
+
 * * Express Route Private Peering - connects an on premise to a virtual network via peering (location) via express route gateway. Not encrypted, but it's a private network anyway. It leverages a local circuit (also known as meet me location)which is very close to the on premise data center which then connects to Azure backbone network. 
 * * there are many data providers which can help connect your local datacenter to the closet meet me location. 
 * * standard express route: one can only connect to regions in your geographical proximity
