@@ -55,28 +55,7 @@ Offers Visualization, query, routing, alerting, auto scale, and automation on da
 
 WAF in Azure Application Gateway provides protection for web applications against common web based attacks like SQL Injection , Cross Site Scripting and session hijacking. It is designed to save against the top 10 vulnerabilities identified by [Open Web Application Security Project (OWASP)](https://owasp.org/www-project-top-ten/). 
 
-## Azure Firewall (Should be under Network)
 
-Azure Firewall is a cloud-native and intelligent network firewall security service that provides threat protection for your cloud workloads running in Azure. It is a fully stateful firewall as a service with built-in high availability and unrestricted cloud scalability. Azure Firewall is centrally managed and enforced, providing a consistent and robust security posture across your Azure Virtual Network (VNet) resources.
-
-### Differences
-
-Example 1: Comprehensive Network Security
-If your primary requirement is to secure your entire network infrastructure, including non-web traffic, Azure Firewall is the better choice. It provides network-level protection and can handle a variety of protocols and traffic types.
-Example 2: Centralized Policy Management
-When you need to apply consistent security policies across multiple VNets and regions, Azure Firewall's centralized policy management capabilities make it more suitable than Application Gateway.
-Example 3: Hybrid Cloud Security
-For securing hybrid cloud environments with VPN or ExpressRoute connections, Azure Firewall offers robust network security features that are more appropriate than the application-focused capabilities of Application Gateway.
-
-| Feature/Aspect            | Azure Firewall                                                | Azure Application Gateway (with WAF)                             |
-|---------------------------|--------------------------------------------------------------|------------------------------------------------------------------|
-| **Description**           | A cloud-native network security service that provides threat protection for your Azure Virtual Network resources. | An application delivery controller (ADC) that provides load balancing, SSL termination, and web application firewall (WAF) capabilities. |
-| **Primary Function**      | Provides comprehensive network security, including both inbound and outbound traffic filtering. | Provides application-level security and load balancing for web applications, protecting against common web vulnerabilities. |
-| **Layer of Operation**    | Operates at the network layer (Layer 3 and Layer 4).          | Operates at the application layer (Layer 7).                     |
-| **Key Features**          | - Fully stateful firewall <br> - Built-in high availability <br> - Unrestricted cloud scalability <br> - Threat intelligence integration <br> - Network and application filtering <br> - Centralized policy management <br> - Logging and analytics | - Layer 7 load balancing <br> - SSL termination <br> - Web Application Firewall (WAF) <br> - URL-based routing <br> - Session affinity <br> - Autoscaling <br> - Custom error pages |
-| **Use Cases**             | - Securing a hub-and-spoke network topology <br> - Protecting hybrid cloud environments <br> - Enforcing network segmentation <br> - Comprehensive network security | - Protecting web applications from common threats (e.g., SQL injection, XSS) <br> - Load balancing web traffic <br> - SSL offloading <br> - URL-based routing for web applications <br> - Enhancing web application performance and availability |
-| **Integration**           | Integrates with various Azure services, third-party tools, and on-premises systems. | Integrates with Azure services like Azure Front Door, Azure Traffic Manager, and other Azure networking components. |
-| **When to Use**           | - When you need comprehensive network security for both inbound and outbound traffic. <br> - When you require centralized policy management across multiple VNets and regions. <br> - When securing hybrid cloud environments with VPN or ExpressRoute connections. | - When you need to protect web applications from common web vulnerabilities. <br> - When you require load balancing and SSL termination for web applications. <br> - When you need advanced routing capabilities based on URL paths. |
 
 ## Authentication and Authorization in Azure App Service
 
@@ -107,7 +86,57 @@ Performs logging and provides metrics data for storage account. Can be used to t
 | **Pricing**               | Based on the amount of data logged and retained.             | Based on the amount of log data ingested and retained in the Log Analytics workspace. |
 | **When to Use**           | - When you need to monitor and diagnose issues specific to Azure Storage services. <br> - When you need detailed logs and metrics for storage operations. | - When you need to perform detailed analysis and troubleshooting across various Azure resources. <br> - When you need to create custom dashboards and alerts based on log data. |
 
+# Networking
 
+## Network Layer Controls
+Network access control is the act of limiting connectivity to and from specific devices or subnets and represents the core of network security. The goal of network access control is to make sure that your virtual machines and services are accessible to only users and devices to which you want them accessible.
+
+## Network Security Groups
+
+[Network Security Group (NSG)](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm#security) is a basic stateful packet filtering firewall and it enables you to control access based on a five-tuple. NSGs don't provide application layer inspection or authenticated access controls. They can be used to control traffic moving between subnets within an Azure Virtual Network and traffic between an Azure Virtual Network and the Internet.
+
+## Azure Firewall
+
+Azure Firewall is a cloud-native and intelligent network firewall security service that provides threat protection for your cloud workloads running in Azure. It is a fully stateful firewall as a service with built-in high availability and unrestricted cloud scalability. Azure Firewall is centrally managed and enforced, providing a consistent and robust security posture across your Azure Virtual Network (VNet) resources.
+
+Comes in 3 SKUs, Basic , Standard, Premium.
+
+| Feature/Aspect                     | Azure Firewall Basic                                | Azure Firewall Standard                             | Azure Firewall Premium                              |
+|------------------------------------|-----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
+| **Description**                    | Entry-level firewall for small and medium-sized businesses. | Comprehensive firewall for most enterprise needs.   | Advanced firewall with enhanced security features. |
+| **Target Use Case**                | Small to medium-sized businesses with basic security needs. | Enterprises requiring comprehensive network security. | Enterprises needing advanced threat protection and performance. |
+| **Network Filtering**              | Yes                                                 | Yes                                                | Yes                                                |
+| **Application Filtering**          | Limited                                             | Yes                                                | Yes                                                |
+| **Threat Intelligence**            | No                                                  | Yes                                                | Yes                                                |
+| **TLS Inspection**                 | No                                                  | No                                                 | Yes                                                |
+| **IDPS (Intrusion Detection and Prevention System)** | No                                                  | No                                                 | Yes                                                |
+| **URL Filtering**                  | No                                                  | Yes                                                | Yes                                                |
+| **Web Categories**                 | No                                                  | Yes                                                | Yes                                                |
+| **Centralized Policy Management**  | Limited                                             | Yes                                                | Yes                                                |
+| **High Availability**              | Yes                                                 | Yes                                                | Yes                                                |
+| **Scalability**                    | Limited                                             | Yes                                                | Yes                                                |
+| **Logging and Analytics**          | Basic logging                                       | Detailed logging                                   | Advanced logging and analytics                     |
+| **Pricing**                        | Lower cost, suitable for smaller deployments        | Standard pricing for enterprise deployments        | Higher cost, suitable for advanced security needs  |
+ 
+
+### Differences
+
+Example 1: Comprehensive Network Security
+If your primary requirement is to secure your entire network infrastructure, including non-web traffic, Azure Firewall is the better choice. It provides network-level protection and can handle a variety of protocols and traffic types.
+Example 2: Centralized Policy Management
+When you need to apply consistent security policies across multiple VNets and regions, Azure Firewall's centralized policy management capabilities make it more suitable than Application Gateway.
+Example 3: Hybrid Cloud Security
+For securing hybrid cloud environments with VPN or ExpressRoute connections, Azure Firewall offers robust network security features that are more appropriate than the application-focused capabilities of Application Gateway.
+
+| Feature/Aspect            | Azure Firewall                                                | Azure Application Gateway (with WAF)                             |
+|---------------------------|--------------------------------------------------------------|------------------------------------------------------------------|
+| **Description**           | A cloud-native network security service that provides threat protection for your Azure Virtual Network resources. | An application delivery controller (ADC) that provides load balancing, SSL termination, and web application firewall (WAF) capabilities. |
+| **Primary Function**      | Provides comprehensive network security, including both inbound and outbound traffic filtering. | Provides application-level security and load balancing for web applications, protecting against common web vulnerabilities. |
+| **Layer of Operation**    | Operates at the network layer (Layer 3 and Layer 4).          | Operates at the application layer (Layer 7).                     |
+| **Key Features**          | - Fully stateful firewall <br> - Built-in high availability <br> - Unrestricted cloud scalability <br> - Threat intelligence integration <br> - Network and application filtering <br> - Centralized policy management <br> - Logging and analytics | - Layer 7 load balancing <br> - SSL termination <br> - Web Application Firewall (WAF) <br> - URL-based routing <br> - Session affinity <br> - Autoscaling <br> - Custom error pages |
+| **Use Cases**             | - Securing a hub-and-spoke network topology <br> - Protecting hybrid cloud environments <br> - Enforcing network segmentation <br> - Comprehensive network security | - Protecting web applications from common threats (e.g., SQL injection, XSS) <br> - Load balancing web traffic <br> - SSL offloading <br> - URL-based routing for web applications <br> - Enhancing web application performance and availability |
+| **Integration**           | Integrates with various Azure services, third-party tools, and on-premises systems. | Integrates with Azure services like Azure Front Door, Azure Traffic Manager, and other Azure networking components. |
+| **When to Use**           | - When you need comprehensive network security for both inbound and outbound traffic. <br> - When you require centralized policy management across multiple VNets and regions. <br> - When securing hybrid cloud environments with VPN or ExpressRoute connections. | - When you need to protect web applications from common web vulnerabilities. <br> - When you require load balancing and SSL termination for web applications. <br> - When you need advanced routing capabilities based on URL paths. |
 
 
 
