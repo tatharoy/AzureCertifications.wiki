@@ -95,6 +95,19 @@ A [shared access signature (SAS)](https://learn.microsoft.com/en-us/azure/storag
 
 Performs logging and provides metrics data for storage account. Can be used to trace requests, usage trend , diagnose issues with storage account,. Storage Analytics logs detailed information about successful and failed requests to a storage service also for SAS requests. 
 
+| Feature/Aspect            | Storage Analytics                                            | Azure Monitor Logs                                               |
+|---------------------------|--------------------------------------------------------------|------------------------------------------------------------------|
+| **Description**           | A service that provides logging and metrics data for Azure Storage accounts. | A feature of Azure Monitor that collects and organizes log and performance data from monitored resources. |
+| **Primary Function**      | Provides detailed logging and metrics for operations on Azure Storage services (Blobs, Tables, Queues, and Files). | Enables detailed querying and analysis of log data to gain insights and troubleshoot issues across various Azure resources. |
+| **Data Types**            | Storage service logs and metrics.                            | Log data, including activity logs, diagnostic logs, and performance data. |
+| **Data Source**           | Azure Storage services (Blobs, Tables, Queues, and Files).   | Azure resources, on-premises environments, and custom sources.   |
+| **Usage**                 | - Monitoring and diagnosing issues with Azure Storage services. <br> - Tracking requests and analyzing storage usage patterns. | - Performing detailed analysis and troubleshooting using log queries. <br> - Creating custom dashboards and reports based on log data. |
+| **Integration**           | Integrates with Azure Storage services and can export data to Azure Monitor Logs for further analysis. | Part of Azure Monitor, integrates seamlessly with other Azure Monitor features and services. |
+| **Key Features**          | - Detailed logs for read, write, and delete operations. <br> - Metrics for capacity, transactions, and latency. <br> - Configurable retention policies for logs and metrics. | - Advanced log query capabilities with Kusto Query Language (KQL). <br> - Custom log alerts and visualizations. <br> - Integration with Log Analytics workspace. |
+| **Pricing**               | Based on the amount of data logged and retained.             | Based on the amount of log data ingested and retained in the Log Analytics workspace. |
+| **When to Use**           | - When you need to monitor and diagnose issues specific to Azure Storage services. <br> - When you need detailed logs and metrics for storage operations. | - When you need to perform detailed analysis and troubleshooting across various Azure resources. <br> - When you need to create custom dashboards and alerts based on log data. |
+
+
 
 
 
