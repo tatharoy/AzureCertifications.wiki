@@ -9,9 +9,20 @@
 * Though containers share the same kerner of the host machine, there is hyper-V containers now that makes one container run on only on VM however small config so that all the processes are isolated
 * Docker is the tool/platforms which made containers generally available, it standardizes building and running images easily with provided runtimes  * * containerd is the runtime/daemon thread that docker relies on to manage container lifecycle. containerd handles tasks like pulling images, creating containers, and managing storage and networking.  
 * runc is the low level runtime that containerd uses to run containers
-* Azure Container Registry - private repositories , can be geo replicated (useful when container applications are in different geo locations) / zone redundant for HA and resiliency       
+* Azure Container Registry - private repositories , can be geo replicated (useful when container applications are in different geo locations) / zone redundant for HA and resiliency
+* All the below services will uses containers        
  
 # Azure Container Instances
+
+* It is the Azure container as a service. Equivalent to ECS of AWS
+* Azure Container Instances enables exposing your container groups directly to the internet with an IP address and a fully qualified domain name (FQDN) 
+* Linux is predominantly the main OS, max containers are based on. There following are available only for linux containers
+1. Multiple Containers per container group
+2. Volume Mounting - Azure Files, emptyDir, secret, GitRepo
+3. Resource usage with Azure Monitor
+4. GPU Resources 
+* Container groups are groups of coontainers scheduled on the same host machine, they share life cycle, local network, etc. Similar to pod in AKS
+
 # AKS - Azure Kubernetes Services
 # Azure Container Apps
 # Azure Spring Apps
