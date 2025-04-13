@@ -24,6 +24,17 @@
 * Container groups are groups of coontainers scheduled on the same host machine, they share life cycle, local network, etc. Similar to pod in AKS
 
 # AKS - Azure Kubernetes Services
+
+* AKS is Azure Managed Service for impl of kubernetes
+* K8s contains the following components - The Control Pane a) the API Service, the key-value pair storage - etcd, controllers for each kind of objects, the scheduler. Each node contains the kubelets, that the API Server interacts with, kube-proxy for all networking needs , containerd  - the container runtime
+* Aks has concept of Node Pools NP. each AKS instance has one default NP to include all system pods
+* AKS does auto scaling by
+
+*** Horizontal Pod Scaling - when pods needs to be started but not enough Nodes available, new node pools are added to the cluster
+ 
+
+***
+
 # Azure Container Apps
 # Azure Spring Apps
 # App Services
