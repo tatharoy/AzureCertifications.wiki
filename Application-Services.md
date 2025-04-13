@@ -30,7 +30,10 @@
 * Aks has concept of Node Pools NP. each AKS instance has one default NP to include all system pods
 * AKS does auto scaling by
 
-*** Horizontal Pod Scaling - when pods needs to be started but not enough Nodes available, new node pools are added to the cluster
+    1. Horizontal Pod AutoScaling HPA- when pods needs to be started but not enough Nodes available, new node pools are added to the cluster
+    2. K8s Event Driven Auto scaling - KEDA -  as the name suggests it triggers auto scaling based on events other than memory or cpu usage only. KEDA is designed to scale applications in response to events from various sources, such as Azure Event Hubs, Azure Storage Queues, Kafka, AWS SQS and many others.  
+* AKS networking has different levels
+    * the API server is the first manjor component that needs network access. by default is public endpoint, in AKS private cluster, this is  available within the vnet, behind a load balancer   
  
 
 ***
