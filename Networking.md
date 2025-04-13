@@ -120,11 +120,11 @@ Comes in 3 SKUs, Basic , Standard, Premium.
 
 ### Differences
 
-Example 1: Comprehensive Network Security
+* Example 1: Comprehensive Network Security
 If your primary requirement is to secure your entire network infrastructure, including non-web traffic, Azure Firewall is the better choice. It provides network-level protection and can handle a variety of protocols and traffic types.
-Example 2: Centralized Policy Management
+* Example 2: Centralized Policy Management
 When you need to apply consistent security policies across multiple VNets and regions, Azure Firewall's centralized policy management capabilities make it more suitable than Application Gateway.
-Example 3: Hybrid Cloud Security
+* Example 3: Hybrid Cloud Security
 For securing hybrid cloud environments with VPN or ExpressRoute connections, Azure Firewall offers robust network security features that are more appropriate than the application-focused capabilities of Application Gateway.
 
 | Feature/Aspect            | Azure Firewall                                                | Azure Application Gateway (with WAF)                             |
