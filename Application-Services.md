@@ -5,7 +5,11 @@
 * To take advantage of isolation provided by VM, we can build containers on top of that which uses the VM OS and some common libraries. All containers in the same VM uses the shared kernel of the VM
 * Much less wastage of resources. Creating new instances of containers is much faster, in few secs as compared to VMs
 * the container images should be compatible with the underlying VM OS. We cannot run container windows image on top of a linux VM
-* Containers are built on top of immutable image   
+* Containers are built on top of immutable image
+* Though containers share the same kerner of the host machine, there is hyper-V containers now that makes one container run on only on VM however small config so that all the processes are isolated
+* Docker is the tool/platforms which made containers generally available, it standardizes building and running images easily with provided runtimes  * * containerd is the runtime/daemon thread that docker relies on to manage container lifecycle. containerd handles tasks like pulling images, creating containers, and managing storage and networking.  
+* runc is the low level runtime that containerd uses to run containers
+* Azure Container Registry - private repositories , can be geo replicated (useful when container applications are in different geo locations) / zone redundant for HA and resiliency       
  
 # Azure Container Instances
 # AKS - Azure Kubernetes Services
