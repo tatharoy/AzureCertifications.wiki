@@ -48,7 +48,7 @@ each virtual network that you connect to another virtual network or on-premises 
 In network, only public Ips are charged not Vnets, NSG  or route tables
 for on premise connections , we can have
  
-* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted. How to configure see below 
+* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted. How to configure see below [P2S Use Case](https://github.com/tatharoy/AzureCertifications/wiki/Networking#use-cases)
 * * S2S VPN - Site 2 site - connects a network to Virtual Network
 * * Express Route Private Peering - connects an on premise to a virtual network via peering (location) via express route gateway. Not encrypted, but it's a private network anyway. It leverages a local circuit (also known as meet me location)which is very close to the on premise data center which then connects to Azure backbone network. 
 * * there are many data providers which can help connect your local datacenter to the closet meet me location. 
