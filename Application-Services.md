@@ -84,9 +84,20 @@ The following Cluster types are allowed
 
 ***
 
-# Azure Container Apps
-# Azure Spring Apps
+# Azure Container Apps and Azure Spring Apps
+
 # App Services
+
+* The original PaaS for Azure. Service for hosting web apps.
+* Huge number of runtimes and languages
+* Includes containerized Windows or Linux images, or directly code , any major language or it can have static web pages too
+* can be auto scaled can AKS or any other service
+* **App Service Plans** - An Azure App Service plan defines a set of compute resources for a web app to run. So they spread across multiple VMs
+![image](https://github.com/user-attachments/assets/a36d451e-9499-4ae5-94a9-2c9196b52a1e). It can auto scale based on load
+
+  Azure functions also can use Service plans. Many applications can be part of the same App Service plan
+* App Services follow the naming convention <app-name>-<random-hash>.<region>.azurewebsites.net
+* 
 # Azure Functions
 # Azure Logic Apps
 # Azure Static Web Apps
