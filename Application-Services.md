@@ -94,10 +94,13 @@ The following Cluster types are allowed
 * can be auto scaled can AKS or any other service
 * **App Service Plans** - An Azure App Service plan defines a set of compute resources for a web app to run. So they spread across multiple VMs
 ![image](https://github.com/user-attachments/assets/a36d451e-9499-4ae5-94a9-2c9196b52a1e). It can auto scale based on load
-
   Azure functions also can use Service plans. Many applications can be part of the same App Service plan
-* App Services follow the naming convention `<app-name>-<random-hash>.<region>.azurewebsites.net`
-* 
+* App Services follow the naming convention `<app-name>-<random-hash>.<region>.azurewebsites.net` 
+* It has the concepts of deployment slots which can be for prod/ preprod which can support canary deployment 
+* Connection with other services/ application in vnet. 
+    * for apps in vnet trying to connect to App Service, there needs to be a **private endpoint** in the vnet for each endpoint it is trying to connect
+    * for app services trying to connect to vnet, there has to be a delegated subnet in the vnet which the app services is connected to and any other services that allows connection to and from the delegated subnet.
+* When you delegate a subnet to an Azure service, you allow that service to establish basic network configuration rules for the subnet, which helps the service operate its instances stably. T 
 # Azure Functions
 # Azure Logic Apps
 # Azure Static Web Apps
