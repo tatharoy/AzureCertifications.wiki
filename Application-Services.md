@@ -96,7 +96,7 @@ The following Cluster types are allowed
 ![image](https://github.com/user-attachments/assets/a36d451e-9499-4ae5-94a9-2c9196b52a1e). It can auto scale based on load
 
   Azure functions also can use Service plans. Many applications can be part of the same App Service plan
-* App Services follow the naming convention <app-name>-<random-hash>.<region>.azurewebsites.net
+* App Services follow the naming convention `<app-name>-<random-hash>.<region>.azurewebsites.net`
 * 
 # Azure Functions
 # Azure Logic Apps
