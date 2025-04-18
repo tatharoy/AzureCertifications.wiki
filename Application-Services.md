@@ -101,6 +101,11 @@ The following Cluster types are allowed
     * for apps in vnet trying to connect to App Service, there needs to be a **private endpoint** in the vnet for each endpoint it is trying to connect
     * for app services trying to connect to vnet, there has to be a delegated subnet in the vnet which the app services is connected to and any other services that allows connection to and from the delegated subnet.
 * When you delegate a subnet to an Azure service, you allow that service to establish basic network configuration rules for the subnet, which helps the service operate its instances stably. T 
+* App Service Environment V3- a service introduced in V3 where the app service plan it self is running in a subnet. So not endpoints or delegated subnet is required 
+
 # Azure Functions
+
+* Serverless offering
+
 # Azure Logic Apps
 # Azure Static Web Apps
