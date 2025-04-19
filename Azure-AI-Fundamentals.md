@@ -84,6 +84,19 @@ provides access to the most powerful models available in the Azure AI model cata
 
 provides access to OpenAI's models including o-series, GPT-4o, GPT-4o mini, GPT-4, GPT-4 Turbo with Vision, GPT-3.5-Turbo, DALLE-3 and Embeddings model series with the security and enterprise capabilities of Azure.
 
+### Azure AI Search 
+
+Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning
+
+![image](https://github.com/user-attachments/assets/ef81d2b8-6396-4460-9a5b-b5a2a15b3803)
+
+### Bot Service
+
+ visual authoring tool for building Conversational AI applications
+
+### Azure AI Content Safety
+
+The cloud-based  API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable.
 
 
 https://ml.azure.com/
