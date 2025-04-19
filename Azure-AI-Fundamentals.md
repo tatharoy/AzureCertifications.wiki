@@ -106,4 +106,32 @@ lets you build, deploy, and improve your own image classifiers. An image classif
  
 A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
 
+### Azure AI Face service 
+
+Provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many scenarios, such as identification, touchless access control, and automatic face blurring for privacy.
+
+### Immersive Reader 
+
+A tool that implements proven techniques to improve reading comprehension for emerging readers, language learners, and people with learning differences. You can use Immersive Reader in your web application by using the Immersive Reader SDK.
+
+### Azure AI Language 
+
+A cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries. [Azure AI Foundry](https://ai.azure.com/) enables you to use most of the following service features without needing to write code. The various use cases can be
+
+* NER (Named Entity Recognition): identifies entities in text and categorizes into types, like places, date, person
+* PII data
+* Sentiment Analysis 
+* Summarization
+
+### The Speech service 
+
+Provides speech to text and text to speech capabilities. You can transcribe speech to text with high accuracy, produce natural-sounding text to speech voices, translate spoken audio, and use speaker recognition during conversations.
+
+### Azure AI Translator 
+
+A cloud-based neural machine translation service that can be used with any operating system. Translator powers many Microsoft products and services used by thousands of businesses worldwide for language translation and other language-related operations. Used for Text translation (not Speech), Document translation
+
+![image](https://github.com/user-attachments/assets/b70f6a20-f899-4969-bd44-f370617894d3)
+
+
 https://ml.azure.com/
