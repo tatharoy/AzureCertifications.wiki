@@ -96,7 +96,14 @@ Formerly known as cognitive search is an enterprise-ready information retrieval 
 
 ### Azure AI Content Safety
 
-The cloud-based  API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable.
+ an AI service that detects harmful user-generated and AI-generated content in applications and services. Azure AI Content Safety includes text and image APIs that allow you to detect material that is harmful. The interactive Content Safety Studio allows you to view, explore, and try out sample code for detecting harmful content across different modalities. The cloud-based  API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable.
 
+### Azure AI Custom Vision
+
+lets you build, deploy, and improve your own image classifiers. An image classifier is an AI service that applies content labels to images based on their visual characteristics.
+
+### Azure AI Document Intelligence
+ 
+A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
 
 https://ml.azure.com/
