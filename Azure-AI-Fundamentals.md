@@ -70,7 +70,7 @@ Key Features:
 
 Sure, here's a Markdown table listing all the services available under Azure AI Services along with a brief description of each:
 
-Markdown| Service       | Description                                                                 |
+| Service       | Description                                                                 |
 |---------------|-----------------------------------------------------------------------------|
 | Computer Vision | Analyzes content in images and videos to extract information such as objects, text, and faces. |
 | Face API        | Detects and recognizes human faces in images, providing attributes like age, emotion, and facial landmarks. |
@@ -89,7 +89,6 @@ Markdown| Service       | Description                                           
 | Anomaly Detector | Detects anomalies in your time series data to identify potential issues. |
 | Metrics Advisor | Monitors metrics and detects anomalies in real-time to help you maintain the health of your business. |
 
-This table provides a concise overview of the various services available under Azure AI Services and their functionalities.
 
 
 https://ml.azure.com/
