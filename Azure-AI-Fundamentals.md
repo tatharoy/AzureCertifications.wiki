@@ -68,26 +68,17 @@ Key Features:
 **Decision:** Includes Personalizer and Content Moderator for making intelligent decisions.
 **Search:** Offers Bing Search APIs for web search capabilities
 
-Sure, here's a Markdown table listing all the services available under Azure AI Services along with a brief description of each:
+the current AI services are here
 
-| Service       | Description                                                                 |
-|---------------|-----------------------------------------------------------------------------|
-| Computer Vision | Analyzes content in images and videos to extract information such as objects, text, and faces. |
-| Face API        | Detects and recognizes human faces in images, providing attributes like age, emotion, and facial landmarks. |
-| Custom Vision   | Allows you to build, deploy, and improve your own image classifiers.      |
-| Form Recognizer | Extracts text, key/value pairs, and tables from documents to automate data processing. |
-| Text Analytics  | Provides natural language processing features such as sentiment analysis, key phrase extraction, and language detection. |
-| Translator      | Translates text in real-time across multiple languages.                   |
-| Language Understanding (LUIS) | Enables developers to build natural language understanding into apps, bots, and IoT devices. |
-| QnA Maker       | Creates a conversational question-and-answer layer over your data.        |
-| Speech-to-Text  | Converts spoken language into text with high accuracy.                    |
-| Text-to-Speech  | Converts text into natural-sounding speech.                               |
-| Speech Translation | Translates spoken language in real-time.                               |
-| Personalizer    | Provides a machine learning-based personalization service to deliver relevant content and experiences. |
-| Content Moderator | Uses machine learning to detect potentially offensive or unwanted content in text, images, and videos. |
-| Bing Search APIs | Provides search capabilities for web, images, videos, news, and more.    |
-| Anomaly Detector | Detects anomalies in your time series data to identify potential issues. |
-| Metrics Advisor | Monitors metrics and detects anomalies in real-time to help you maintain the health of your business. |
+https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services#available-azure-ai-services?azure-portal=true
+
+### Azure AI Agent Service
+
+[Azure AI Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/introducing-azure-ai-agent-service/4298357) is a fully managed service designed to empower developers to securely build, deploy, and scale high-quality, and extensible AI agents without needing to manage the underlying compute and storage resources. Within Azure AI Foundry, an AI Agent acts as a "smart" microservice that can be used to answer questions (RAG), perform actions, or completely automate workflows. 
+
+### Azure AI model inference
+
+provides access to the most powerful models available in the Azure AI model catalog. The models come from key model providers in the industry, including OpenAI, Microsoft, Meta, Mistral, Cohere, G42, and AI21 Labs. These models can be integrated with software solutions to deliver a wide range of tasks that include content generation, summarization, image understanding, semantic search, and code generation.
 
 
 
