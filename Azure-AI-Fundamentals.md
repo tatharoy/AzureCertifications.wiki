@@ -69,6 +69,7 @@ Key Features:
 **Search:** Offers Bing Search APIs for web search capabilities
 
 Sure, here's a Markdown table listing all the services available under Azure AI Services along with a brief description of each:
+
 Markdown| Service       | Description                                                                 |
 |---------------|-----------------------------------------------------------------------------|
 | Computer Vision | Analyzes content in images and videos to extract information such as objects, text, and faces. |
