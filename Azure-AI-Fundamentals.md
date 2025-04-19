@@ -13,7 +13,7 @@ The fundamental idea of machine learning is to use data from past observations t
 
 ![image](https://github.com/user-attachments/assets/291c0dd8-30d7-4d2d-851c-fd0094c1fc7f)
 
-###Supervised
+### Supervised
 
 Like the example above supervised is the model is trained with past data/attributes (x1,x2,...) and label Y. So to train the data we must know the Y
 
@@ -24,7 +24,7 @@ Types of supervised
     * **Binary**: The label determines whether the observed item is (or isn't) an instance of a specific class, two possible values. e.g diabetic or not. 
     * **Multiclass**:   a label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc 
   
-###UnSupervised
+### UnSupervised
 
 Unsupervised machine learning involves training models using data that consists only of feature values without any known labels. Only one kind which is Clustering
 
