@@ -56,7 +56,7 @@ Transformer model architecture consists of two components, or blocks:
 
 # Machine Learning Studio
 
-# Azure AI Services
+# Azure AI Services (as of 04/2025)
 
 Azure AI Services (formerly known as Cognitive Services) provide pre-built AI models and APIs for integrating AI capabilities into applications without needing deep machine learning expertise.
 
