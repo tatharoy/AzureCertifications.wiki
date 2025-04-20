@@ -146,11 +146,20 @@ Azure AI Language is a part of the Azure AI services offerings that can perform 
 
 * **Named entity recognition** identifies people, places, events, and more. This feature can also be customized to extract custom categories.
 * **Entity linking identifies** known entities together with a link to Wikipedia.
-* ** Personal identifying information** (PII) detection identifies personally sensitive information, including personal health information (PHI).
-* ** Language detection** identifies the language of the text and returns a language code such as "en" for English.
-* ** Sentiment analysis** and opinion mining identifies whether text is positive or negative.
+* **Personal identifying information** (PII) detection identifies personally sensitive information, including personal health information (PHI).
+* **Language detection** identifies the language of the text and returns a language code such as "en" for English.
+* **Sentiment analysis** and opinion mining identifies whether text is positive or negative.
 * **Summarization** summarizes text by identifying the most important information.
 * **Key phrase extraction** lists the main concepts from unstructured text.
+
+Another feature of Azure Language Service , is Question Answering. Question answering supports natural language AI workloads that require an automated conversational element. Typically, question answering is used to build bot applications that respond to customer queries.
+
+After provisioning a Language resource, you can use the Language Studio's custom question answering feature to create a project that consists of question-and-answer pairs. These questions and answers can be:
+
+* Generated from an existing FAQ document or web page.
+* Entered and edited manually.
+
+In many cases, a project is created using a combination of all of these techniques; starting with a base dataset of questions and answers from an existing FAQ document and extending the knowledge base with additional manual entries. 
 
 ### The Speech service 
 
