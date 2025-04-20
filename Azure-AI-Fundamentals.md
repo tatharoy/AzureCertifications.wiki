@@ -200,6 +200,10 @@ To use Azure AI Speech in an application, you must create an appropriate resourc
 
 A cloud-based neural machine translation service that can be used with any operating system. Translator powers many Microsoft products and services used by thousands of businesses worldwide for language translation and other language-related operations. Used for Text translation (not Speech), Document translation
 
+Text translation can be used to translate documents from one language to another, translate email communications that come from foreign governments, and even provide the ability to translate web pages on the Internet. Many times you see a Translate option for posts on social media sites, or the Bing search engine can offer to translate entire web pages that are returned in search results.
+
+Speech translation is used to translate between spoken languages, sometimes directly (speech-to-speech translation)(AVAILABLR IN AI SPEECH) and sometimes by translating to an intermediary text format (speech-to-text translation).
+
 ![image](https://github.com/user-attachments/assets/b70f6a20-f899-4969-bd44-f370617894d3)
 
 
