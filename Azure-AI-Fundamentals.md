@@ -53,6 +53,15 @@ Useful links - [Transformers, explained: Understand the model behind ChatGPT] (h
 
 ![image](https://github.com/user-attachments/assets/990217e2-3d55-44da-bcae-3beb25bb0e49)
 
+### Word Embeddings
+
+The first step in realizing transformer is embedding, i.e converting a word to a number. Google's word2vec is a tool/library which was a pioneer to address that. Any word like King or Queen is converted to a vector based on many parameters, the more the parameters the more accurate the vector is. A vector for a word like King can be represented as [002, 323, 993,0.0002.....] so on, similarly a word like majesty which is something similar will have similar vector. All words which an LLM model is trained on is represented in a multi dimensional vector space and words which are related are linked    , something like this
+
+![image](https://github.com/user-attachments/assets/589c0e7c-bbf6-4403-8fe8-48b8cef24693)
+
+An LLM like chatGPT has thousands of dimensions in a vector space to link each word in the universe. All this is called **static embedding**. The problem with static embedding is, it cannot provide context of the sentence, a word like _track _ may have different meaning, like railway track, music track, track a package. This is where **Contextual Embedding** is helpful, where the vector value for the word track is added to vector for music or railway to give context
+
+
 
 Transformer model architecture consists of two components, or blocks:
 
