@@ -49,6 +49,11 @@ AI applications are powered by language models, which are a specialized type of 
 
 Today's cutting-edge large language models are based on the transformer architecture. Transformer models are trained with large volumes of text, enabling them to represent the semantic relationships between words and use those relationships to determine probable sequences of text that make sense. 
 
+Useful links - [Transformers, explained: Understand the model behind ChatGPT] (https://www.youtube.com/watch?v=Pnd8bCJ4Z3A&t=8s) and [Transformers Explained | Simple Explanation of Transformers] (https://www.youtube.com/watch?v=ZhAz268Hdpw)
+
+![image](https://github.com/user-attachments/assets/990217e2-3d55-44da-bcae-3beb25bb0e49)
+
+
 Transformer model architecture consists of two components, or blocks:
 
 * An encoder block that creates semantic representations of the training vocabulary.
