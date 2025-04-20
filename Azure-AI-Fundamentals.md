@@ -163,14 +163,18 @@ In many cases, a project is created using a combination of all of these techniqu
 
 To work with conversational language understanding (CLU), you need to take into account three core concepts:
 
-* **utterances** : An utterance is an example of something a user might say. something like "turn on the lights" 
-* **entities**: the entity on which utterance is for, e.g lights on the command "turn on the lights"
-* **intents**: the action , Turn ON  
+    * **utterances** : An utterance is an example of something a user might say. something like "turn on the lights" 
+    * **entities**: the entity on which utterance is for, e.g lights on the command "turn on the lights"
+    * **intents**: the action , Turn ON  
+
+_Authoring_ a model involves defining entities, intents, and utterances. Generating _predictions_ involves publishing a model so that client applications can take user input and return responses.
 
 To use CLU capabilities in Azure, you need a resource in your Azure subscription. You can use the following types of resource:
 
-* **Azure AI Language:** A resource that enables you to build apps with industry-leading natural language understanding capabilities without machine learning expertise. You can use a language resource for authoring and prediction.
-* **Azure AI services:** A general resource that includes CLU along with many other Azure AI services. You can only use this type of resource for prediction.
+    * **Azure AI Language:** A resource that enables you to build apps with industry-leading natural language understanding capabilities without 
+    machine learning expertise. You can use a language resource for authoring and prediction.
+    * **Azure AI services:** A general resource that includes CLU along with many other Azure AI services. You can only use this type of resource 
+    for prediction.
 
 The separation of resources is useful when you want to track resource utilization for Azure AI Language use separately from client applications using all Azure AI services applications.
 
