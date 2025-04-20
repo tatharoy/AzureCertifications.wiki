@@ -79,13 +79,20 @@ Azure AI Services (formerly known as Cognitive Services) provide pre-built AI mo
 
 Key Features:
 
-**Vision:** Includes Computer Vision, Face API, and Custom Vision for image and video analysis.
-**Speech:** Offers Speech-to-Text, Text-to-Speech, and Speech Translation services.
-**Language:** Provides Text Analytics, Translator, and Language Understanding (LUIS) for natural language processing.
-**Decision:** Includes Personalizer and Content Moderator for making intelligent decisions.
-**Search:** Offers Bing Search APIs for web search capabilities
+* **Vision:** Includes Computer Vision, Face API, and Custom Vision for image and video analysis.
+* **Speech:** Offers Speech-to-Text, Text-to-Speech, and Speech Translation services.
+* **Language:** Provides Text Analytics, Translator, and Language Understanding (LUIS) for natural language processing.
+* **Decision:** Includes Personalizer and Content Moderator for making intelligent decisions.
+* **Search:** Offers Bing Search APIs for web search capabilities
 
-the current AI services are here
+Just like any service in Azure, it has to be part of a resource.There are two types of AI service resources: multi-service or single-service. Your development requirements and how you want costs to be billed determine the types of resources you need.
+
+* **Multi-service resource**: a resource created in the Azure portal that provides access to multiple Azure AI services with a single key and endpoint. Use the resource Azure AI services when you need several AI services or are exploring AI capabilities. When you use an Azure AI services resource, all your AI services are billed together.
+* **Single-service resources**: a resource created in the Azure portal that provides access to a single Azure AI service, such as Speech, Vision, Language, etc. Each Azure AI service has a unique key and endpoint. These resources might be used when you only require one AI service or want to see cost information separately.
+
+
+
+The current AI services are here
 
 https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services#available-azure-ai-services?azure-portal=true
 
