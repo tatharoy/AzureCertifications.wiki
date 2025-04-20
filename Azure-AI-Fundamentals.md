@@ -150,14 +150,29 @@ Azure AI Language is a part of the Azure AI services offerings that can perform 
 * **Language detection** identifies the language of the text and returns a language code such as "en" for English.
 * **Sentiment analysis** and opinion mining identifies whether text is positive or negative.
 * **Summarization** summarizes text by identifying the most important information.
-* **Key phrase extraction** lists the main concepts from unstructured text.
+* **Key phrase extraction** lists the main concepts from unstructured text. This is helpful when we need to extract the gist and the main subject of a text
 
-* **Question Answering**. Question answering supports natural language AI workloads that require an automated conversational element. Typically, question answering is used to build bot applications that respond to customer queries.After provisioning a Language resource, you can use the Language Studio's custom question answering feature to create a project that consists of question-and-answer pairs. These questions and answers can be:
+* **Question Answering**. Question answering supports natural language AI workloads that require an automated conversational element. Typically, question answering is used to build bot applications that respond to customer queries. After provisioning a Language resource, you can use the Language Studio's custom question answering feature to create a project that consists of question-and-answer pairs. These questions and answers can be:
 
     * Generated from an existing FAQ document or web page.
     * Entered and edited manually.
+
 In many cases, a project is created using a combination of all of these techniques; starting with a base dataset of questions and answers from an existing FAQ document and extending the knowledge base with additional manual entries. 
+
 * **Conversational Language**
+
+To work with conversational language understanding (CLU), you need to take into account three core concepts:
+
+* **utterances** : An utterance is an example of something a user might say. something like "turn on the lights" 
+* **entities**: the entity on which utterance is for, e.g lights on the command "turn on the lights"
+* **intents**: the action , Turn ON  
+
+To use CLU capabilities in Azure, you need a resource in your Azure subscription. You can use the following types of resource:
+
+* **Azure AI Language:** A resource that enables you to build apps with industry-leading natural language understanding capabilities without machine learning expertise. You can use a language resource for authoring and prediction.
+* **Azure AI services:** A general resource that includes CLU along with many other Azure AI services. You can only use this type of resource for prediction.
+
+The separation of resources is useful when you want to track resource utilization for Azure AI Language use separately from client applications using all Azure AI services applications.
 
 ### The Speech service 
 
