@@ -180,7 +180,21 @@ The separation of resources is useful when you want to track resource utilizatio
 
 ### The Speech service 
 
-Provides speech to text and text to speech capabilities. You can transcribe speech to text with high accuracy, produce natural-sounding text to speech voices, translate spoken audio, and use speaker recognition during conversations.
+Provides speech to text and text to speech capabilities. You can transcribe speech to text with high accuracy, produce natural-sounding text to speech voices, translate spoken audio, and use speaker recognition during conversations. AI speech capabilities enable us to manage home and auto systems with voice instructions
+
+To accomplish this, the software typically uses multiple models, including:
+
+    * An acoustic model that converts the audio signal into phonemes (representations of specific sounds).
+    * A language model that maps phonemes to words, usually using a statistical algorithm that predicts the most probable sequence of words based on the phonemes.
+The recognized words are typically converted to text
+
+The model that is used by the **Speech to text API**, is based on the **Universal Language Model** that was trained by Microsoft. 
+When you use the text to speech API, you can specify the voice to be used to vocalize the text. This capability offers you the flexibility to personalize you
+
+To use Azure AI Speech in an application, you must create an appropriate resource in your Azure subscription. You can choose to create either of the following types of resource:
+
+    * A Speech resource - choose this resource type if you only plan to use Azure AI Speech, or if you want to manage access and billing for the resource separately from other services.
+    * An Azure AI services resource - choose this resource type if you plan to use Azure AI Speech in combination with other Azure AI services, and you want to manage access and billing for these services together.
 
 ### Azure AI Translator 
 
