@@ -59,7 +59,10 @@ The first step in realizing transformer is embedding, i.e converting a word to a
 
 ![image](https://github.com/user-attachments/assets/589c0e7c-bbf6-4403-8fe8-48b8cef24693)
 
-An LLM like chatGPT has thousands of dimensions in a vector space to link each word in the universe. All this is called **static embedding**. The problem with static embedding is, it cannot provide context of the sentence, a word like _track _ may have different meaning, like railway track, music track, track a package. This is where **Contextual Embedding** is helpful, where the vector value for the word track is added to vector for music or railway to give context
+An LLM like chatGPT has thousands of dimensions in a vector space to link each word in the universe. All this is called **static embedding**. The problem with static embedding is, it cannot provide context of the sentence, a word like _track _ may have different meaning, like railway track, music track, track a package. This is where **Contextual Embedding** is helpful, where the vector value for the word track is added to vector for music or railway to give context. Something like this
+
+![image](https://github.com/user-attachments/assets/d5677fac-813a-46a9-9b1b-a66aa62f12a8)
+
 
 
 
