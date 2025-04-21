@@ -206,6 +206,8 @@ Involves the use of algorithms and techniques to extract meaningful information 
     *  The Caption feature generates a one-sentence description for all image contents
     *  Dense Captions feature provides more detail by generating one-sentence descriptions of up to 10 regions of the image in addition to d 
        describing the whole image.  
+    *  Image classification involves assigning one or multiple labels or categories to an image based on its visual features. This will help you 
+       accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
 * **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
     * Spatial Analysis is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
