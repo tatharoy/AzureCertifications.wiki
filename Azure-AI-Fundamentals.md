@@ -149,6 +149,9 @@ provides access to the most powerful models available in the Azure AI model cata
 
 provides access to OpenAI's models including o-series, GPT-4o, GPT-4o mini, GPT-4, GPT-4 Turbo with Vision, GPT-3.5-Turbo, DALLE-3 and Embeddings model series with the security and enterprise capabilities of Azure.
 
+
+
+
 ### Azure AI Search 
 
 Azure AI Search provides the infrastructure and tools to create search solutions that extract data from various structured, semi-structured, and non-structured documents. Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning
@@ -181,6 +184,10 @@ lets you build, deploy, and improve your own image classifiers. An image classif
 ### Azure AI Document Intelligence
  
 A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
+
+### Azure Computer Vision
+
+involves the use of algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds.
 
 ### Azure AI Face service 
 
