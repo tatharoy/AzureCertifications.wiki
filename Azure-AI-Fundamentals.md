@@ -1,3 +1,44 @@
+# Azure AI
+
+## Responsible AI
+
+Microsoft outlines six key principles for responsible AI: 
+
+### accountability: 
+
+* People should be held accountable for their actions and decisions
+* Internal Review Bodies to provide guidance to AI systems
+* ethical considerations into their development
+
+### inclusiveness
+
+* consider all human races and experiences.
+* empower people with impairments.
+
+### reliability and safety
+
+* AI systems need to be reliable, safe, and resistant to manipulation.
+* Rigorous testing, validation, monitoring, and model tracking processes are important.
+* Utilizing a heatmap is a tool for ensuring reliability and safety in AI systems
+
+### fairness
+
+* AI systems should not discriminate based on gender, race, sexual orientation, or religion.
+* Microsoft provides an AI fairness checklist and tools like Fairlearn for fairness assessment and improvement.
+
+
+### transparency
+
+* Transparency helps understand the data, algorithms, and transformation logic used in AI models.
+* Azure Machine Learning provides snapshots for transparency and reproducibility.
+
+### privacy and security.
+
+* Personal data in AI systems should be protected and accessed without compromising privacy.
+* Azure differential privacy helps preserve privacy by randomizing data and adding noise.
+* Safeguards AI systems against cybersecurity threats.
+
+
 # Machine Learning
 
 The fundamental idea of machine learning is to use data from past observations to predict unknown outcomes or values. A machine learning model is a software application that encapsulates a function to calculate an output value based on one or more input values. The process of defining that function is known as _training_. After the function has been defined, you can use it to predict new values in a process called _inferencing_
