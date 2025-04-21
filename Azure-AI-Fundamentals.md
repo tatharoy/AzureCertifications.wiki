@@ -154,7 +154,7 @@ provides access to OpenAI's models including o-series, GPT-4o, GPT-4o mini, GPT-
 
 ### Azure AI Search 
 
-Azure AI Search provides the infrastructure and tools to create search solutions that extract data from various structured, semi-structured, and non-structured documents. Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning
+Azure AI Search provides the infrastructure and tools to create search solutions that extract data from various structured, semi-structured, and non-structured documents. Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning. Azure AI Search results contain only your data, which can include text inferred or extracted from images, or new entities and key phrases detection through text analytics
 
 Azure AI Search exists to complement existing technologies and provides a programmable search engine built on Apache Lucene
 
@@ -168,6 +168,18 @@ Azure AI Search comes with the following features:
 * **Azure scale, security, and integration:** at the data layer, machine learning layer, and with Azure AI services and Azure OpenAI.
 
 ![image](https://github.com/user-attachments/assets/ef81d2b8-6396-4460-9a5b-b5a2a15b3803)
+
+A search index contains your searchable content. In an Azure AI Search solution, you create a search index by moving data through the following indexing pipeline:
+
+* **A data source**: the storage location of your original data artifacts, such as PDFs, video files, and images. For Azure AI Search, your data source could be files in Azure Storage, or text in a database such as Azure SQL Database or Azure Cosmos DB.
+* **Indexer**: automates the movement data from the data source through document cracking and enrichment to indexing. An indexer automates a portion of data ingestion and exports the original file type to JSON (in an action called JSON serialization).
+    * **Document cracking**: the indexer opens files and extracts content.
+    * **Enrichment**:  extract and enrich data to make it searchable. These AI skills can be either built-in skills, such as text translation or 
+      Optical Character Recognition (OCR), or custom skills that you provide. Examples of AI enrichment include adding captions to a photo and 
+      evaluating text sentiment
+* **Push to index**: the serialized JSON data populates the search index.
+
+
 
 ### Bot Service
 
