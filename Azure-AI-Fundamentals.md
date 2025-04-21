@@ -260,3 +260,9 @@ Speech translation is used to translate between spoken languages, sometimes dire
 
 
 https://ml.azure.com/
+
+# Misc Terms
+
+* **Receiver Operator Characteristic (ROC)** curve is simply a graph showing the performance of a classification model at all classification thresholds. The ROC curve is primarily used as a metric for other ML-related measurements such as AUC, which stands for “Area under the ROC Curve.
+
+* **Confusion Metrix** provides a visual aid for how a machine learning model is making systematic errors in its predictions for classification models. 
