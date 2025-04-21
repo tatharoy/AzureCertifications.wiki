@@ -197,13 +197,21 @@ lets you build, deploy, and improve your own image classifiers. An image classif
  
 A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
 
-### Azure Computer Vision
+### Azure AI Vision
 
-involves the use of algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds.
+Involves the use of algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds. The Azure AI Vision Image Analysis service can extract a wide variety of visual features from your images. For example, it can determine whether an image contains adult content, find specific brands or objects, or find human faces. types of vision services
 
-### Azure AI Face service 
+* **OCR** - Optical Character Recognition - service extracts text from images. You can use the Read API to extract printed and handwritten text from photos and documents.
+* **Image Analysis** -  extracts many visual features from images, such as objects, faces, adult content, and auto-generated text descriptions.
+    *  The Caption feature generates a one-sentence description for all image contents
+    *  Dense Captions feature provides more detail by generating one-sentence descriptions of up to 10 regions of the image in addition to d 
+       describing the whole image.  
+* **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
+* **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
+    * Spatial Analysis is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
+      can respond to
 
-Provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many scenarios, such as identification, touchless access control, and automatic face blurring for privacy.
+
 
 ### Immersive Reader 
 
