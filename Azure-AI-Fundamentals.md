@@ -110,7 +110,18 @@ provides access to OpenAI's models including o-series, GPT-4o, GPT-4o mini, GPT-
 
 ### Azure AI Search 
 
-Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning
+Azure AI Search provides the infrastructure and tools to create search solutions that extract data from various structured, semi-structured, and non-structured documents. Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning
+
+Azure AI Search exists to complement existing technologies and provides a programmable search engine built on Apache Lucene
+
+Azure AI Search comes with the following features:
+
+* **Data from any source:** accepts data from any source provided in JSON format, with auto crawling support for selected data sources in Azure.
+* **Multiple options for search and analysis:** including vector search, full text, and hybrid search.
+* **AI enrichment:** has Azure AI capabilities built in for image and text analysis from raw content.
+* **Linguistic analysis:** offers analysis for 56 languages to intelligently handle phonetic matching or language-specific linguistics. Natural language processors available in Azure AI Search are also used by Bing and Office.
+* **Configurable user experience:** has options for query syntax including vector queries, text search, hybrid queries, fuzzy search, autocomplete, geo-search filtering based on proximity to a physical location, and more.
+* **Azure scale, security, and integration:** at the data layer, machine learning layer, and with Azure AI services and Azure OpenAI.
 
 ![image](https://github.com/user-attachments/assets/ef81d2b8-6396-4460-9a5b-b5a2a15b3803)
 
