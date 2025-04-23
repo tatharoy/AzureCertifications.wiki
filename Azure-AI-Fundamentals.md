@@ -206,9 +206,10 @@ A search index contains your searchable content. In an Azure AI Search solution,
 
 lets you build, deploy, and improve your own image classifiers. An image classifier is an AI service that applies content labels to images based on their visual characteristics. Custom Vision service requires you to provide your own labeled data to train the model. It does not provide pre-trained models for specific tasks. You need to provide images and labels that are specific to the problem you’re trying to solve. this only for static images
 
-Creating an object detection model in the Custom Vision service, one can indeed choose from a selection of predefined categories or domains. These predefined categories help guide the model to recognize specific types of objects within images, making the training process more efficient.
+* Creating an object detection model in the Custom Vision service, one can indeed choose from a selection of predefined categories or domains. These predefined categories help guide the model to recognize specific types of objects within images, making the training process more efficient.
 
-Custom Vision service does allow to create object detection models specifically designed to identify and locate specific elements or objects within images.
+* Custom Vision service does allow to create object detection models specifically designed to identify and locate specific elements or objects within images. 
+* Custom Vision service allows you to create object detection projects without choosing a domain
 
 ### Azure AI Document Intelligence
  
@@ -222,10 +223,13 @@ Involves the use of algorithms and techniques to extract meaningful information 
 
 * **OCR** - Optical Character Recognition - service extracts text from images. You can use the Read API to extract printed and handwritten text from photos and documents.
 * **Image Analysis** -  extracts many visual features from images, such as objects, faces, adult content, and auto-generated text descriptions.
-    *  The Caption feature generates a one-sentence description for all image contents
-    *  Dense Captions feature provides more detail by generating one-sentence descriptions of up to 10 regions of the image in addition to d 
+    *  **The Caption** feature generates a one-sentence description for all image contents
+    *  **Dense Captions** feature provides more detail by generating one-sentence descriptions of up to 10 regions of the image in addition to d 
        describing the whole image.  
-    *  Image classification involves assigning one or multiple labels or categories to an image based on its visual features. This will help you 
+    *  **Recognize Text** operation is used for extracting printed text from images.
+    *  **Describe Image** operation can provide a human-readable description of the main subjects of the image, it might not provide the specific, 
+       detailed information required to identify pets and the specific product in an image.
+    *  Image classification involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
        accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
 * **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
