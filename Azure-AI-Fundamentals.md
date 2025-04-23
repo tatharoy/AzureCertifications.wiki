@@ -38,6 +38,17 @@ Microsoft outlines six key principles for responsible AI:
 * Azure differential privacy helps preserve privacy by randomizing data and adding noise.
 * Safeguards AI systems against cybersecurity threats.
 
+| Aspect                   | Fairness                                           | Inclusiveness                                    |
+|--------------------------|----------------------------------------------------|--------------------------------------------------|
+| **Definition**           | Ensuring AI models do not favor or discriminate against any group | Ensuring AI models are accessible and usable by diverse groups |
+| **Objective**            | To mitigate bias and ensure equitable treatment    | To accommodate diverse needs and perspectives    |
+| **Focus**                | Bias detection and mitigation                      | Accessibility and usability for all users        |
+| **Techniques**           | Bias detection tools, fairness metrics, and bias mitigation strategies | Inclusive design principles, accessibility features, and user feedback integration |
+| **Evaluation**           | Analyzing model outputs for bias                   | Assessing user experience across diverse demographics |
+| **Impact**               | Reducing discrimination and promoting equity       | Enhancing user experience and broadening AI applicability |
+| **Examples**             | Ensuring equal accuracy across different demographic groups | Designing interfaces that are accessible to people with disabilities |
+| **Tools**                | Fairlearn, Responsible AI dashboard                | Accessibility Insights, inclusive design guidelines |
+
 
 # Machine Learning
 
