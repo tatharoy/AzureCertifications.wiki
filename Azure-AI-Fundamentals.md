@@ -221,8 +221,8 @@ Involves the use of algorithms and techniques to extract meaningful information 
     * Spatial Analysis is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
       can respond to
 
-Here is the comparison between Custom Vision and Computer Vision Service in Azure in a markdown table format:
-Markdown| Feature                  | Custom Vision                                      | Computer Vision Service                          |
+Here is the comparison between Custom Vision and Computer Vision Service in Azure
+| Feature                  | Custom Vision                                      | Computer Vision Service                          |
 |--------------------------|----------------------------------------------------|--------------------------------------------------|
 | **Purpose**              | Creating, training, and deploying custom models    | Pre-trained models for general image analysis    |
 | **Customization**        | Allows custom image classification and object detection models | Uses pre-built models                            |
@@ -232,6 +232,7 @@ Markdown| Feature                  | Custom Vision                              
 | **User Control**         | Significant control over training and parameters   | Minimal setup, ready to use                      |
 | **Deployment**           | Azure, on-premises, or edge devices via REST APIs  | Cloud service via REST APIs                      |
 | **Ease of Use**          | Requires setup and training                        | Ready to use with minimal configuration          |
+
 
 This table provides a clear and concise comparison of the two services, highlighting their main features and differences.
 
