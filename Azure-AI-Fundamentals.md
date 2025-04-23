@@ -112,7 +112,9 @@ Transformer model architecture consists of two components, or blocks:
 * An encoder block that creates semantic representations of the training vocabulary.
 * A decoder block that generates new language sequences.
 
-# Machine Learning Studio
+# Azure Machine Learning
+
+Azure Machine Learning is a cloud service for accelerating and managing the machine learning (ML) project lifecycle. 
 
 # Azure AI Services (as of 04/2025)
 
@@ -191,11 +193,17 @@ A search index contains your searchable content. In an Azure AI Search solution,
 
 ### Azure AI Custom Vision
 
-lets you build, deploy, and improve your own image classifiers. An image classifier is an AI service that applies content labels to images based on their visual characteristics.
+lets you build, deploy, and improve your own image classifiers. An image classifier is an AI service that applies content labels to images based on their visual characteristics. Custom Vision service requires you to provide your own labeled data to train the model. It does not provide pre-trained models for specific tasks. You need to provide images and labels that are specific to the problem you’re trying to solve. this only for static images
+
+Creating an object detection model in the Custom Vision service, one can indeed choose from a selection of predefined categories or domains. These predefined categories help guide the model to recognize specific types of objects within images, making the training process more efficient.
+
+Custom Vision service does allow to create object detection models specifically designed to identify and locate specific elements or objects within images.
 
 ### Azure AI Document Intelligence
  
 A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
+
+It is usually not used to identify entities like business owner from recipts, but only the items, $ amount etc
 
 ### Azure AI Vision
 
@@ -212,6 +220,20 @@ Involves the use of algorithms and techniques to extract meaningful information 
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
     * Spatial Analysis is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
       can respond to
+
+Here is the comparison between Custom Vision and Computer Vision Service in Azure in a markdown table format:
+Markdown| Feature                  | Custom Vision                                      | Computer Vision Service                          |
+|--------------------------|----------------------------------------------------|--------------------------------------------------|
+| **Purpose**              | Creating, training, and deploying custom models    | Pre-trained models for general image analysis    |
+| **Customization**        | Allows custom image classification and object detection models | Uses pre-built models                            |
+| **Training**             | Users upload labeled images and train models       | No custom training required                      |
+| **Capabilities**         | Custom image classification and object detection   | Image recognition, OCR, face detection, content moderation |
+| **Use Cases**            | Specific needs like identifying custom products    | General image analysis, automated content moderation, extracting text from images |
+| **User Control**         | Significant control over training and parameters   | Minimal setup, ready to use                      |
+| **Deployment**           | Azure, on-premises, or edge devices via REST APIs  | Cloud service via REST APIs                      |
+| **Ease of Use**          | Requires setup and training                        | Ready to use with minimal configuration          |
+
+This table provides a clear and concise comparison of the two services, highlighting their main features and differences.
 
 
 
