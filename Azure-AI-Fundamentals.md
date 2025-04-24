@@ -257,20 +257,29 @@ This table provides a clear and concise comparison of the two services, highligh
 
 A tool that implements proven techniques to improve reading comprehension for emerging readers, language learners, and people with learning differences. You can use Immersive Reader in your web application by using the Immersive Reader SDK.
 
-### Azure AI Language 
+### Azure AI Language (Natural Language Processing)
 
 A cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries. [Azure AI Foundry](https://ai.azure.com/) enables you to use most of the following service features without needing to write code. The various use cases can be
 
 Azure AI Language is a part of the Azure AI services offerings that can perform advanced natural language processing over unstructured text. Azure AI Language's text analysis features include:
 
 * **Named entity recognition** identifies people, places, events, and more. This feature can also be customized to extract custom categories.
+    * **Regular expression entities** are an effective tool in natural language processing (NLP) when you need to identify specific patterns in text. 
+    Unlike machine learning models, which require large datasets and training, regular expressions allow for detecting predefined structures within 
+    text, such as phone numbers, email addresses, credit card numbers, or flight numbers.
+    * **Machine Learning Entity** requires a large set of training data to accurately identify patterns.
+    * **pre built Entity** is designed to recognize common types of information such as dates, locations, and names. However, it is not primarily 
+    intended for custom or specific patterns like flight numbers.
+    * **list entity**  is used when you have a set of known items to extract, such as product names or specific locations. While list entities work 
+    well for predefined values, they cannot handle the dynamic, pattern-based extraction required for flight numbers consisting of letters and digits.
+
+
 * **Entity linking identifies** known entities together with a link to Wikipedia.
 * **Personal identifying information** (PII) detection identifies personally sensitive information, including personal health information (PHI).
 * **Language detection** identifies the language of the text and returns a language code such as "en" for English.
 * **Sentiment analysis** and opinion mining identifies whether text is positive or negative.
 * **Summarization** summarizes text by identifying the most important information.
 * **Key phrase extraction** lists the main concepts from unstructured text. This is helpful when we need to extract the gist and the main subject of a text
-
 * **Question Answering**. Question answering supports natural language AI workloads that require an automated conversational element. Typically, question answering is used to build bot applications that respond to customer queries. After provisioning a Language resource, you can use the Language Studio's custom question answering feature to create a project that consists of question-and-answer pairs. These questions and answers can be:
 
     * Generated from an existing FAQ document or web page.
@@ -296,6 +305,7 @@ To use CLU capabilities in Azure, you need a resource in your Azure subscription
     for prediction.
 
 The separation of resources is useful when you want to track resource utilization for Azure AI Language use separately from client applications using all Azure AI services applications.
+
 
 ### The Speech service 
 
