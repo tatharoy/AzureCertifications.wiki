@@ -321,16 +321,28 @@ Provides speech to text and text to speech capabilities. You can transcribe spee
 To accomplish this, the software typically uses multiple models, including:
 
     * An acoustic model that converts the audio signal into phonemes (representations of specific sounds).
-    * A language model that maps phonemes to words, usually using a statistical algorithm that predicts the most probable sequence of words based on the phonemes.
-The recognized words are typically converted to text
+    * A language model that maps phonemes to words, usually using a statistical algorithm that predicts the most probable sequence of words based on 
+      the phonemes. The recognized words are typically converted to text
 
 The model that is used by the **Speech to text API**, is based on the **Universal Language Model** that was trained by Microsoft. 
 When you use the text to speech API, you can specify the voice to be used to vocalize the text. This capability offers you the flexibility to personalize you
 
 To use Azure AI Speech in an application, you must create an appropriate resource in your Azure subscription. You can choose to create either of the following types of resource:
 
-    * A Speech resource - choose this resource type if you only plan to use Azure AI Speech, or if you want to manage access and billing for the resource separately from other services.
-    * An Azure AI services resource - choose this resource type if you plan to use Azure AI Speech in combination with other Azure AI services, and you want to manage access and billing for these services together.
+    * A Speech resource - choose this resource type if you only plan to use Azure AI Speech, or if you want to manage access and billing for the 
+      resource separately from other services.
+    * An Azure AI services resource - choose this resource type if you plan to use Azure AI Speech in combination with other Azure AI services, and 
+      you want to manage access and billing for these services together.
+
+Few other terms to be aware of
+
+    * **Sentiment Analysis** involves determining the emotional tone behind words to gain an understanding of the attitudes, opinions, and emotions of 
+      a speaker.
+    * **Speech Recognition** involves transcribing spoken words into written text. While it can be a step in the process, speech recognition alone 
+      does not translate text from one language to another.
+    * **Speech Synthesis **is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
+      does not involve translating from one language to another.
+    
 
 ### Azure AI Translator 
 
