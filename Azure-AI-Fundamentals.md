@@ -357,13 +357,20 @@ Speech translation is used to translate between spoken languages, sometimes dire
 
 https://ml.azure.com/
 
-# Misc Terms
+# Terms on ML Model and Azure Models
 
 * **Receiver Operator Characteristic (ROC)** curve is simply a graph showing the performance of a classification model at all classification thresholds. The ROC curve is primarily used as a metric for other ML-related measurements such as AUC, which stands for “Area under the ROC Curve.
-
 * **Confusion Metrix** provides a visual aid for how a machine learning model is making systematic errors in its predictions for classification models. A confusion matrix is a table that summarizes the performance of a classification model, showing the counts of true positive, true negative, false positive, and false negative predictions. 
 * **Feature engineering** is the process of transforming and creating new features from existing data to enhance the performance and predictive power of machine learning models. It is the process of transforming raw data into meaningful features that can improve the performance of machine learning models. It involves techniques such as creating new features, combining existing features, normalizing or scaling features, handling missing values, encoding categorical variables, and more. Feature engineering aims to extract relevant information from the data and create informative representations that enhance the predictive power of the model. Dividing a date into distinct month, day, and year elements is an example of Feature engineering.
-* Feature selection is the process of selecting a subset of relevant features from the available set of features. Feature selection helps in choosing the most important features for the model.
-* Model evaluation is the process is only of assessing the performance of a trained machine learning model using various metrics. Assessing the elements of a confusion matrix is an example of Model evaluation. 
-* 
+* **Feature selection** is the process of selecting a subset of relevant features from the available set of features. Feature selection helps in choosing the most important features for the model.
+* **Model evaluation** is the process is only of assessing the performance of a trained machine learning model using various metrics. Assessing the elements of a confusion matrix is an example of Model evaluation. 
+* **Precision** is a measure of the number of true positive results divided by the sum of true positive and false positive results.
+* **Mean Absolute Error** is the mean absolute error is a measure of prediction error in regression analysis. It represents the average absolute difference between observed and predicted values.
+* **Confidence** is the context of classification problems, refers to the calculated probability of a classifier making a correct prediction. It is often measured on a scale from 0 to 100, indicates the degree of certainty or probability associated with a prediction. In classification problems, it represents the likelihood of accurately predicting an event. In natural language processing, higher confidence scores signify greater certainty in the provided answers, with answers ranked by descending confidence.
+* **Cross-validation** is a common technique used for model evaluation, where the dataset is split into multiple subsets for training and validation to assess the model’s performance across different data samples
+    * A validation set is used to assess the model’s performance on unseen data.  It helps in tuning the model’s hyperparameters and selecting the best model but is not used for the final assessment of the model.
+    * A Validation set is not used to adjust the weights and biases of a model during training, that is the job of the training set
+    * 
+*  **Overfitting** occurs when a model becomes too complex and fits the training data too closely, resulting in poor generalization and reduced performance on unseen data.
+
 
