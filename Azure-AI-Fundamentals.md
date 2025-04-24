@@ -75,12 +75,16 @@ Types of supervised
 2. **Classification** : Again can be two types
     * **Binary**: The label determines whether the observed item is (or isn't) an instance of a specific class, two possible values. e.g diabetic or not. 
     * **Multiclass**:   a label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc 
+
+
   
 ### UnSupervised
 
 Unsupervised machine learning involves training models using data that consists only of feature values without any known labels. Only one kind which is Clustering
 
 1. **Clustering** :   A clustering algorithm identifies similarities between observations based on their features, and groups them into discrete clusters.With Classification, you already know the classes to which the observations in the training data belong; so the algorithm works by determining the relationship between the features and the known classification label. In clustering, there's no previously known cluster label and the algorithm groups the data observations based purely on similarity of features.
+
+
 
 ## Deep Learning
 
@@ -139,7 +143,7 @@ Key Features:
 * **Decision:** Includes Personalizer and Content Moderator for making intelligent decisions.
 * **Search:** Offers Bing Search APIs for web search capabilities
 
-Just like any service in Azure, it has to be part of a resource.There are two types of AI service resources: multi-service or single-service. Your development requirements and how you want costs to be billed determine the types of resources you need.
+Just like any service in Azure, it has to be part of a resource. There are two types of AI service resources: multi-service or single-service. Your development requirements and how you want costs to be billed determine the types of resources you need.
 
 * **Multi-service resource**: a resource created in the Azure portal that provides access to multiple Azure AI services with a single key and endpoint. Use the resource Azure AI services when you need several AI services or are exploring AI capabilities. When you use an Azure AI services resource, all your AI services are billed together.
 * **Single-service resources**: a resource created in the Azure portal that provides access to a single Azure AI service, such as Speech, Vision, Language, etc. Each Azure AI service has a unique key and endpoint. These resources might be used when you only require one AI service or want to see cost information separately.
@@ -346,3 +350,8 @@ https://ml.azure.com/
 * **Receiver Operator Characteristic (ROC)** curve is simply a graph showing the performance of a classification model at all classification thresholds. The ROC curve is primarily used as a metric for other ML-related measurements such as AUC, which stands for “Area under the ROC Curve.
 
 * **Confusion Metrix** provides a visual aid for how a machine learning model is making systematic errors in its predictions for classification models. 
+* **Feature engineering** is the process of transforming and creating new features from existing data to enhance the performance and predictive power of machine learning models. It is the process of transforming raw data into meaningful features that can improve the performance of machine learning models. It involves techniques such as creating new features, combining existing features, normalizing or scaling features, handling missing values, encoding categorical variables, and more. Feature engineering aims to extract relevant information from the data and create informative representations that enhance the predictive power of the model.
+* Feature selection is the process of selecting a subset of relevant features from the available set of features. Feature selection helps in choosing the most important features for the model.
+* Model evaluation is the process is only of assessing the performance of a trained machine learning model using various metrics.
+* 
+
