@@ -233,8 +233,11 @@ Involves the use of algorithms and techniques to extract meaningful information 
        accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
 * **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
-    * Spatial Analysis is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
+    * **video indexer** is incorrect because it is used for analyzing and indexing video content for easier retrieval or analysis to extract metadata, 
+      such as detecting faces, objects, or speech within videos.
+    * **Spatial Analysis** is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
       can respond to
+* **Semantic segmentation** is a computer vision technique that involves classifying every pixel in an image into a predefined category or class. Unlike other methods that detect objects or draw bounding boxes around them, semantic segmentation focuses on understanding the entire image at a pixel level, providing a detailed, pixel-wise map of the scene. Each pixel is assigned a label representing an object or area. This fine-grained classification helps in applications that require a comprehensive understanding of the visual environment, such as medical imaging, satellite imaging, or autonomous systems.
 
 Here is the comparison between Custom Vision and Computer Vision Service in Azure
 | Feature                  | Custom Vision                                      | Computer Vision Service                          |
