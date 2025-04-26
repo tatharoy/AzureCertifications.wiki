@@ -377,6 +377,20 @@ https://ml.azure.com/
 
 # Azure Tools
 
+## Azure Machine Learning
+
+Azure Machine Learning provides advanced capabilities for managing and executing complex machine learning pipelines. The ability to use a graphical interface to define and orchestrate such pipelines is a task that benefits from the enhanced features and scalability offered by an _**enterprise **_workspace.Jupyter notebooks are commonly used for data analysis and exploration in machine learning. An enterprise workspace would provide the resources and capabilities needed for performing more comprehensive exploratory data analysis tasks.
+
+Azure ML Studio can accomplish the following tasks:
+
+* Prepare input data for the pipeline job
+* Create three components to prepare the data, train and score
+* Compose a Pipeline from the components
+* Get access to workspace with compute
+* Submit the pipeline job
+* Review the output of the components and the trained neural network
+* Register the component for further reuse and sharing within workspace
+
 ## Azure Machine Learning designer
 
 Azure Machine Learning designer is a drag-and-drop UI interface for building machine learning pipelines in Azure Machine Learning Workspaces. It supports integration with cloud storage and includes modules for training deep neural networks. The building blocks of a pipeline are called assets in Azure Machine Learning, which includes:
