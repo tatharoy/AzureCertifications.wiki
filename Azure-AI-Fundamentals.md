@@ -383,5 +383,10 @@ Azure Machine Learning designer is a drag-and-drop UI interface for building mac
 * Model
 * Component
 
-Integration allows you to access and store data in cloud storage services, pre-built modules provide the necessary building blocks for designing and training complex deep-learning models.Azure ML Designer actually allows you to add a component that executes your custom Python or R code. Primary focus of this Azure ML designer is on building, testing, and deploying machine learning models using a visual canvas, and not for creating customized user interface.
+Integration allows you to access and store data in cloud storage services, pre-built modules provide the necessary building blocks for designing and training complex deep-learning models.Azure ML Designer actually allows you to add a component that executes your custom Python or R code. Primary focus of this Azure ML designer is on building, testing, and deploying machine learning models using a visual canvas, and not for creating customized user interface. 
+
+* Split Data  - Split Data component that you can use to divide a dataset into two distinct sets. You can also customize the way that data is divided. Some options support randomization of data. Others are tailored for a certain data type or model type.
+* Add Rows -  is used to add new rows to a dataset.
+* Select Columns in Dataset - this module is primarily used to select specific columns from a dataset only.
+* Join Data - this module is used to combine or join two datasets. It’s not the module you need for creating a training dataset and a validation dataset.
 
