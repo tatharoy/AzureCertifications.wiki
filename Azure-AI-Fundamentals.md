@@ -390,3 +390,5 @@ Integration allows you to access and store data in cloud storage services, pre-b
 * Select Columns in Dataset - this module is primarily used to select specific columns from a dataset only.
 * Join Data - this module is used to combine or join two datasets. It’s not the module you need for creating a training dataset and a validation dataset.
 
+This service doesn’t exclusively focus on automatic algorithm selection. Users typically have the flexibility to choose the algorithm that best fits their problem and data
+
