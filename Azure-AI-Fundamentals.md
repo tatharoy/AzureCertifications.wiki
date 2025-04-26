@@ -31,6 +31,7 @@ Microsoft outlines six key principles for responsible AI:
 
 * Transparency helps understand the data, algorithms, and transformation logic used in AI models.
 * Azure Machine Learning provides snapshots for transparency and reproducibility.
+* provides clarity regarding the purpose of AI solutions, the way they work, as well as their limitations.
 
 ### privacy and security.
 
