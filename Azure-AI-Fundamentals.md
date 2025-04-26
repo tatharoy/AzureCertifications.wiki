@@ -191,14 +191,14 @@ Azure AI Search comes with the following features:
 
 A search index contains your searchable content. In an Azure AI Search solution, you create a search index by moving data through the following indexing pipeline:
 
-* **A data source**: the storage location of your original data artifacts, such as PDFs, video files, and images. For Azure AI Search, your data source could be files in Azure Storage, or text in a database such as Azure SQL Database or Azure Cosmos DB.
-* **Indexer**: automates the movement data from the data source through document cracking and enrichment to indexing. An indexer automates a portion of data ingestion and exports the original file type to JSON (in an action called JSON serialization).
-    * **Document cracking**: the indexer opens files and extracts content.
-    * **Enrichment**:  extract and enrich data to make it searchable. These AI skills can be either built-in skills, such as text translation or 
+1. **A data source**: the storage location of your original data artifacts, such as PDFs, video files, and images. For Azure AI Search, your data source could be files in Azure Storage, or text in a database such as Azure SQL Database or Azure Cosmos DB.
+2. **Indexer**: automates the movement data from the data source through document cracking and enrichment to indexing. An indexer automates a portion of data ingestion and exports the original file type to JSON (in an action called JSON serialization).
+3. **Document cracking**: the indexer opens files and extracts content.
+4. **Enrichment**:  extract and enrich data to make it searchable. These AI skills can be either built-in skills, such as text translation or 
       Optical Character Recognition (OCR), or custom skills that you provide. Examples of AI enrichment include adding captions to a photo and 
       evaluating text sentiment
-* **Push to index**: the serialized JSON data populates the search index.
-
+5. **Push to index**: the serialized JSON data populates the search index.
+6. The result is a populated search index which can be explored through queries.
 
 
 ## Bot Service
