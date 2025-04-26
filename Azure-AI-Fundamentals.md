@@ -373,4 +373,15 @@ https://ml.azure.com/
     * 
 *  **Overfitting** occurs when a model becomes too complex and fits the training data too closely, resulting in poor generalization and reduced performance on unseen data.
 
+# Azure Tools
+
+## Azure Machine Learning designer
+
+Azure Machine Learning designer is a drag-and-drop UI interface for building machine learning pipelines in Azure Machine Learning Workspaces. It supports integration with cloud storage and includes modules for training deep neural networks. The building blocks of a pipeline are called assets in Azure Machine Learning, which includes:
+
+* Data
+* Model
+* Component
+
+Integration allows you to access and store data in cloud storage services, pre-built modules provide the necessary building blocks for designing and training complex deep-learning models.Azure ML Designer actually allows you to add a component that executes your custom Python or R code. Primary focus of this Azure ML designer is on building, testing, and deploying machine learning models using a visual canvas, and not for creating customized user interface.
 
