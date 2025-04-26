@@ -226,7 +226,20 @@ It is usually not used to identify entities like business owner from recipts, bu
 
 ### Azure AI Vision
 
-Involves the use of algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds. The Azure AI Vision Image Analysis service can extract a wide variety of visual features from your images. For example, it can determine whether an image contains adult content, find specific brands or objects, or find human faces. types of vision services
+Azure service that uses Computer Vision that uses algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds. The Azure AI Vision Image Analysis service can extract a wide variety of visual features from your images. For example, it can determine whether an image contains adult content, find specific brands or objects, or find human faces. 
+
+One of the most common machine learning model architectures for computer vision is a convolutional neural network (CNN), a type of deep learning architecture. CNNs use filters to extract numeric feature maps from images and then feed the feature values into a deep learning model to generate a label prediction. This model at its basic is used for image classification
+
+![image](https://github.com/user-attachments/assets/d4141102-122c-44fb-90d1-06756ac2483a)
+
+object detection models combine CNN feature extraction layers with the identification of regions of interest in images to locate multiple classes of object in the same image. The latest innovation in image Ai processing is multi-modal models, which uses the concepts of transformers used in NLP and uses that for image processing,  in which the model is trained using a large volume of captioned images, with no fixed labels. An image encoder extracts features from images based on pixel values and combines them with text embeddings created by a language encoder. The overall model encapsulates relationships between natural language token embeddings and image features
+
+![image](https://github.com/user-attachments/assets/c63fd451-2bfb-471e-8006-395bdf3c0a1d)
+
+To use **Azure AI Vision**  , to only use vision and bill it seperately create a resource for Azure AI Vision, else create Azure AI services (custom vision comes under Azure AI services) when AI vision needs to be used with other services, with only one endpoint and key
+
+
+Azure AI Vision supports multiple image analysis capabilities, including::
 
 * **OCR** - Optical Character Recognition - service extracts text from images. You can use the Read API to extract printed and handwritten text from photos and documents.
 * **Image Analysis** -  extracts many visual features from images, such as objects, faces, adult content, and auto-generated text descriptions.
@@ -236,8 +249,8 @@ Involves the use of algorithms and techniques to extract meaningful information 
     *  **Recognize Text** operation is used for extracting printed text from images.
     *  **Describe Image** operation can provide a human-readable description of the main subjects of the image, it might not provide the specific, 
        detailed information required to identify pets and the specific product in an image.
-* **Object identification** generate bounding boxes identifying the locations of different types of objects in an image
-*  **Image classification** involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
+* **Object identification** generate bounding boxes identifying the locations of different types of objects in an image.  bounding box coordinates that indicate the top, left, width, and height of the object detected. You can use these coordinates to determine where in the image each object was detected, like this:
+* **Image classification** involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
        accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
 * **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
@@ -245,7 +258,7 @@ Involves the use of algorithms and techniques to extract meaningful information 
       such as detecting faces, objects, or speech within videos.
     * **Spatial Analysis** is the capability only analyzes the presence and movement of people on a video feed and produces events that other systems 
       can respond to
-* **Semantic segmentation** is a computer vision technique that involves classifying every pixel in an image into a predefined category or class. Unlike other methods that detect objects or draw bounding boxes around them, semantic segmentation focuses on understanding the entire image at a pixel level, providing a detailed, pixel-wise map of the scene. Each pixel is assigned a label representing an object or area. This fine-grained classification helps in applications that require a comprehensive understanding of the visual environment, such as medical imaging, satellite imaging, or autonomous systems.
+* **Semantic segmentation** is a computer vision technique that involves classifying every pixel in an image into a predefined category or class. Unlike other methods that detect objects or draw bounding boxes around them, semantic segmentation focuses on understanding the entire image at a pixel level, providing a detailed, pixel-wise map of the scene. Each pixel is assigned a label representing an object or area. This fine-grained classification helps in applications that require a comprehensive understanding of the visual environment, such as **medical imaging**, **satellite imaging, or autonomous systems**.
 
 Here is the comparison between Custom Vision and Computer Vision Service in Azure
 | Feature                  | Custom Vision                                      | Computer Vision Service                          |
