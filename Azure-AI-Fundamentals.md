@@ -392,3 +392,8 @@ Integration allows you to access and store data in cloud storage services, pre-b
 
 This service doesn’t exclusively focus on automatic algorithm selection. Users typically have the flexibility to choose the algorithm that best fits their problem and data
 
+## AutoML
+
+Automated machine learning, also referred to as automated ML or AutoML, is the process of automating the time-consuming, iterative tasks of machine learning model development. It allows data scientists, analysts, and developers to build ML models with high scale, efficiency, and productivity, all while sustaining model quality. Automated ML in Azure Machine Learning is based on a breakthrough from the Microsoft Research division. The primary aim of AutoML is to automate various stages of the machine learning workflow, such as data preprocessing, feature engineering, model selection, hyperparameter tuning, and model evaluation. AutoML simplifies and accelerates the process of building high-performing machine learning models without requiring deep expertise in machine learning.
+
+Provides an interactive canvas that allows users to visually connect datasets and modules, thereby facilitating the creation of machine learning workflows,  making the process of creating machine learning workflows more intuitive and efficient.
