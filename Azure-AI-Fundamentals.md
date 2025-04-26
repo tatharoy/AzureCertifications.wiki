@@ -300,14 +300,15 @@ Azure AI Language is a part of the Azure AI services offerings that can perform 
 
 * **Entity linking identifies** known entities together with a link to Wikipedia.
 * **Personal identifying information** (PII) detection identifies personally sensitive information, including personal health information (PHI).
-* **Language detection** identifies the language of the text and returns a language code such as "en" for English.
-* **Sentiment analysis** and opinion mining identifies whether text is positive or negative.
+* **Language detection** identifies the language of the text and returns a language code such as "en" for English, language name as English. A score indicating a level of confidence in the language detection, 1.0 is highest. For a text with mixed language, The language detection service will focus on the predominant language in the text. The service uses an algorithm to determine the predominant language, such as length of phrases or total amount of text for the language compared to other languages in the text. There might be text that is ambiguous in nature, results in a value of unknown for the language name and the language identifier, and a score of **NaN** (which is used to indicate not a number).  
+* **Sentiment analysis** and opinion mining identifies whether text is positive or negative. Azure AI Language uses a prebuilt machine learning classification model to evaluate the text. The service returns sentiment scores in three categories: positive, neutral, and negative. In each of the categories, a score between 0 and 1. For e.g a text has the confidence scores .04 positive, .36 neutral, and .60 negative, the sentiment is considered negative
 * **Summarization** summarizes text by identifying the most important information.
 * **Key phrase extraction** lists the main concepts from unstructured text. This is helpful when we need to extract the gist and the main subject of a text
 * **Question Answering**. Question answering supports natural language AI workloads that require an automated conversational element. Typically, question answering is used to build bot applications that respond to customer queries. After provisioning a Language resource, you can use the Language Studio's custom question answering feature to create a project that consists of question-and-answer pairs. These questions and answers can be:
 
     * Generated from an existing FAQ document or web page.
     * Entered and edited manually.
+    * Never from Images and Videos
 
 In many cases, a project is created using a combination of all of these techniques; starting with a base dataset of questions and answers from an existing FAQ document and extending the knowledge base with additional manual entries. 
 
