@@ -233,7 +233,7 @@ Involves the use of algorithms and techniques to extract meaningful information 
     *  **Recognize Text** operation is used for extracting printed text from images.
     *  **Describe Image** operation can provide a human-readable description of the main subjects of the image, it might not provide the specific, 
        detailed information required to identify pets and the specific product in an image.
-    *  Image classification involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
+    *  **Image classification** involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
        accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
 * **Face Service** - provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
 * **Video Analysis** -  includes video-related features like Video Retrieval. [Video Retrieval](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/video-retrieval) lets you create an index of videos that you can search with natural language.
