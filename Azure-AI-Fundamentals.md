@@ -249,8 +249,7 @@ Azure AI Vision supports multiple image analysis capabilities, including::
     *  **Dense Captions** feature provides more detail by generating one-sentence descriptions of up to 10 regions of the image in addition to d 
        describing the whole image.  
     *  **Recognize Text** operation is used for extracting printed text from images.
-    *  **Describe Image** operation can provide a human-readable description of the main subjects of the image, it might not provide the specific, 
-       detailed information required to identify pets and the specific product in an image.
+    *  **Describe Image** operation can provide a human-readable description of the main subjects of the image, it returns a confidence score on the description
 * **Object identification** generate bounding boxes identifying the locations of different types of objects in an image.  bounding box coordinates that indicate the top, left, width, and height of the object detected. You can use these coordinates to determine where in the image each object was detected, like this:
 * **Image classification** involves assigning one or multiple labels or categories to an image based on its visual features. This will help in
        accurately identify objects, scenes, and activities present in the images, which can then be used as tags. 
