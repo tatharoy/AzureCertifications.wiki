@@ -298,17 +298,17 @@ In many cases, a project is created using a combination of all of these techniqu
 
 To work with conversational language understanding (CLU), you need to take into account three core concepts:
 
-    * **utterances** : An utterance is an example of something a user might say. something like "turn on the lights" 
-    * **entities**: the entity on which utterance is for, e.g lights on the command "turn on the lights"
-    * **intents**: the action , Turn ON  
+* **utterances** : An utterance is an example of something a user might say. something like "turn on the lights" 
+* **entities**: the entity on which utterance is for, e.g lights on the command "turn on the lights"
+* **intents**: the action , Turn ON  
 
 _Authoring_ a model involves defining entities, intents, and utterances. Generating _predictions_ involves publishing a model so that client applications can take user input and return responses.
 
 To use CLU capabilities in Azure, you need a resource in your Azure subscription. You can use the following types of resource:
 
-    * **Azure AI Language:** A resource that enables you to build apps with industry-leading natural language understanding capabilities without 
+* **Azure AI Language:** A resource that enables you to build apps with industry-leading natural language understanding capabilities without 
     machine learning expertise. You can use a language resource for authoring and prediction.
-    * **Azure AI services:** A general resource that includes CLU along with many other Azure AI services. You can only use this type of resource 
+* **Azure AI services:** A general resource that includes CLU along with many other Azure AI services. You can only use this type of resource 
     for prediction.
 
 The separation of resources is useful when you want to track resource utilization for Azure AI Language use separately from client applications using all Azure AI services applications.
@@ -320,8 +320,8 @@ Provides speech to text and text to speech capabilities. You can transcribe spee
 
 To accomplish this, the software typically uses multiple models, including:
 
-    * An acoustic model that converts the audio signal into phonemes (representations of specific sounds).
-    * A language model that maps phonemes to words, usually using a statistical algorithm that predicts the most probable sequence of words based on 
+* An acoustic model that converts the audio signal into phonemes (representations of specific sounds).
+* A language model that maps phonemes to words, usually using a statistical algorithm that predicts the most probable sequence of words based on 
       the phonemes. The recognized words are typically converted to text
 
 The model that is used by the **Speech to text API**, is based on the **Universal Language Model** that was trained by Microsoft. 
@@ -329,19 +329,19 @@ When you use the text to speech API, you can specify the voice to be used to voc
 
 To use Azure AI Speech in an application, you must create an appropriate resource in your Azure subscription. You can choose to create either of the following types of resource:
 
-    * A Speech resource - choose this resource type if you only plan to use Azure AI Speech, or if you want to manage access and billing for the 
+* A Speech resource - choose this resource type if you only plan to use Azure AI Speech, or if you want to manage access and billing for the 
       resource separately from other services.
-    * An Azure AI services resource - choose this resource type if you plan to use Azure AI Speech in combination with other Azure AI services, and 
+* An Azure AI services resource - choose this resource type if you plan to use Azure AI Speech in combination with other Azure AI services, and 
       you want to manage access and billing for these services together.
 
 Few other terms to be aware of
 
-**Sentiment Analysis** involves determining the emotional tone behind words to gain an understanding of the attitudes, opinions, and emotions of 
+* **Sentiment Analysis** involves determining the emotional tone behind words to gain an understanding of the attitudes, opinions, and emotions of 
       a speaker.
-**Speech Recognition** involves transcribing spoken words into written text. While it can be a step in the process, speech recognition alone 
+* **Speech Recognition** involves transcribing spoken words into written text. While it can be a step in the process, speech recognition alone 
       does not translate text from one language to another.
-**Command Recognition** involves understanding and executing specific commands based on voice input
-**Speech Synthesis** is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
+* **Command Recognition** involves understanding and executing specific commands based on voice input
+* **Speech Synthesis** is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
       does not involve translating from one language to another.
 
     
