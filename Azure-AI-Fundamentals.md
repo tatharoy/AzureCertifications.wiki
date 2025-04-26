@@ -74,6 +74,8 @@ Types of supervised
 
 1. **Regression** : Regression is a form of supervised machine learning in which the label predicted by the model is a numeric value. Like number of sales of a given item based on attributes like time of the year
    * Multiple linear regression models the relationship between several features and a single label. The features must be independent of each other, otherwise, the model's predictions will be misleading.
+   * Linear regression uses a single feature.
+   * Logistic regression is a type of classification model, which returns either a Boolean value or a categorical decision. 
 
 2. **Classification** : Again can be two types
     * **Binary**: The label determines whether the observed item is (or isn't) an instance of a specific class, two possible values. e.g diabetic or not. 
