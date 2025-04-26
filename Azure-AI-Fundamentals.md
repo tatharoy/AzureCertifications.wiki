@@ -157,22 +157,22 @@ The current AI services are here
 
 https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services#available-azure-ai-services?azure-portal=true
 
-### Azure AI Agent Service
+## Azure AI Agent Service
 
 [Azure AI Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/introducing-azure-ai-agent-service/4298357) is a fully managed service designed to empower developers to securely build, deploy, and scale high-quality, and extensible AI agents without needing to manage the underlying compute and storage resources. Within Azure AI Foundry, an AI Agent acts as a "smart" microservice that can be used to answer questions (RAG), perform actions, or completely automate workflows. 
 
-### Azure AI model inference
+## Azure AI model inference
 
 provides access to the most powerful models available in the Azure AI model catalog. The models come from key model providers in the industry, including OpenAI, Microsoft, Meta, Mistral, Cohere, G42, and AI21 Labs. These models can be integrated with software solutions to deliver a wide range of tasks that include content generation, summarization, image understanding, semantic search, and code generation.
 
-### Azure OpenAI Service
+## Azure OpenAI Service
 
 provides access to OpenAI's models including o-series, GPT-4o, GPT-4o mini, GPT-4, GPT-4 Turbo with Vision, GPT-3.5-Turbo, DALLE-3 and Embeddings model series with the security and enterprise capabilities of Azure.
 
 
 
 
-### Azure AI Search 
+## Azure AI Search 
 
 Azure AI Search provides the infrastructure and tools to create search solutions that extract data from various structured, semi-structured, and non-structured documents. Formerly known as cognitive search is an enterprise-ready information retrieval system for your heterogeneous content that you ingest into a search index. Azure AI Search is the recommended retrieval system for building RAG-based applications on Azure, with native LLM integrations between Azure OpenAI Service and Azure Machine Learning. Azure AI Search results contain only your data, which can include text inferred or extracted from images, or new entities and key phrases detection through text analytics
 
@@ -201,15 +201,15 @@ A search index contains your searchable content. In an Azure AI Search solution,
 
 
 
-### Bot Service
+## Bot Service
 
  visual authoring tool for building Conversational AI applications
 
-### Azure AI Content Safety
+## Azure AI Content Safety
 
  an AI service that detects harmful user-generated and AI-generated content in applications and services. Azure AI Content Safety includes text and image APIs that allow you to detect material that is harmful. The interactive Content Safety Studio allows you to view, explore, and try out sample code for detecting harmful content across different modalities. The cloud-based  API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable.
 
-### Azure AI Custom Vision
+## Azure AI Custom Vision
 
 lets you build, deploy, and improve your own image classifiers. An image classifier is an AI service that applies content labels to images based on their visual characteristics. Custom Vision service requires you to provide your own labeled data to train the model. It does not provide pre-trained models for specific tasks. You need to provide images and labels that are specific to the problem you’re trying to solve. this only for static images
 
@@ -218,13 +218,13 @@ lets you build, deploy, and improve your own image classifiers. An image classif
 * Custom Vision service does allow to create object detection models specifically designed to identify and locate specific elements or objects within images. 
 * Custom Vision service allows you to create object detection projects without choosing a domain
 
-### Azure AI Document Intelligence
+## Azure AI Document Intelligence
  
 A cloud-based Azure AI service that uses machine-learning models to automate your data processing in applications and workflows. Document Intelligence is essential for enhancing data-driven strategies and enriching document search capabilities. Document Intelligence enables you to effectively manage the velocity at which data (wide variety of data types) is collected and processed and is key to improved operations, informed data-driven decisions, and enlightened innovation. There are pre built models on bank statement, check, contract , US Tax forms, etc. 
 
 It is usually not used to identify entities like business owner from recipts, but only the items, $ amount etc
 
-### Azure AI Vision
+## Azure AI Vision
 
 Azure service that uses Computer Vision that uses algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds. The Azure AI Vision Image Analysis service can extract a wide variety of visual features from your images. For example, it can determine whether an image contains adult content, find specific brands or objects, or find human faces. 
 
@@ -277,13 +277,41 @@ This table provides a clear and concise comparison of the two services, highligh
 
 
 
-### Immersive Reader 
+## Immersive Reader 
 
 A tool that implements proven techniques to improve reading comprehension for emerging readers, language learners, and people with learning differences. You can use Immersive Reader in your web application by using the Immersive Reader SDK.
 
-### Azure AI Language (Natural Language Processing)
+## Azure AI Language (Natural Language Processing)
 
-A cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries. [Azure AI Foundry](https://ai.azure.com/) enables you to use most of the following service features without needing to write code. The various use cases can be
+A cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries. [Azure AI Foundry](https://ai.azure.com/) enables you to use most of the following service features without needing to write code.
+
+Text analysis consists of the following steps in the order
+
+###Tokenization 
+
+The first step in analyzing a corpus is to break it down into tokens. For the sake of simplicity, you can think of each distinct word in the training text as a token, though in reality, tokens can be generated for partial words, or combinations of words and punctuation.
+
+Tokenization involves the complex steps
+
+* **Text normalization ** Before generating tokens, you may choose to normalize the text by removing punctuation and changing all words to lower case.
+* **Stop word removal**. Stop words are words that should be excluded from the analysis. For example, "the", "a", or "it" make text easier for people to read but add little semantic meaning. 
+* **n-grams** are multi-term phrases such as "I have" or "he walked". A single word phrase is a unigram, a two-word phrase is a bi-gram, a three-word phrase is a tri-gram, and so on. By considering words as groups, a machine learning model can make better sense of the text.
+* **Stemming** is a technique in which algorithms are applied to consolidate words before counting them, so that words with the same root, like "power", "powered", and "powerful", are interpreted as being the same token.
+
+### Frequency Analysis
+
+After tokenizing the words, you can perform some analysis to count the number of occurrences of each token. The most commonly used words (other than stop words such as "a", "the", and so on) can often provide a clue as to the main subject of a text corpus. 
+
+### Machine Learning for Text Classification
+
+Another useful text analysis technique is to use a classification algorithm, such as logistic regression, to train a machine learning model that classifies text based on a known set of categorizations. A common application of this technique is to train a model that classifies text as positive or negative in order to perform sentiment analysis or opinion mining.
+you can train a classification model using the tokenized text as features and the sentiment (0 or 1) a label. The model will encapsulate a relationship between tokens and sentiment - for example, reviews with tokens for words like "great", "tasty", or "fun" are more likely to return a sentiment of 1 (positive), while reviews with words like "terrible", "slow", and "substandard" are more likely to return 0 (negative).
+
+### Embeddings 
+
+It  is the encoding of language tokens as vectors, We can plot the location of tokens based on these vectors in three-dimensional space, like this
+
+![image](https://github.com/user-attachments/assets/3218a073-23c7-48a8-9540-20caaa287aab)
 
 Azure AI Language is a part of the Azure AI services offerings that can perform advanced natural language processing over unstructured text. Azure AI Language's text analysis features include:
 
@@ -332,7 +360,7 @@ To use CLU capabilities in Azure, you need a resource in your Azure subscription
 The separation of resources is useful when you want to track resource utilization for Azure AI Language use separately from client applications using all Azure AI services applications.
 
 
-### The Speech service 
+## The Speech service 
 
 Provides speech to text and text to speech capabilities. You can transcribe speech to text with high accuracy, produce natural-sounding text to speech voices, translate spoken audio, and use speaker recognition during conversations. AI speech capabilities enable us to manage home and auto systems with voice instructions
 
@@ -364,7 +392,7 @@ Few other terms to be aware of
 
     
 
-### Azure AI Translator 
+## Azure AI Translator 
 
 A cloud-based neural machine translation service that can be used with any operating system. Translator powers many Microsoft products and services used by thousands of businesses worldwide for language translation and other language-related operations. Used for Text translation (not Speech), Document translation
 
