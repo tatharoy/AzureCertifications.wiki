@@ -336,12 +336,14 @@ To use Azure AI Speech in an application, you must create an appropriate resourc
 
 Few other terms to be aware of
 
-    * **Sentiment Analysis** involves determining the emotional tone behind words to gain an understanding of the attitudes, opinions, and emotions of 
+**Sentiment Analysis** involves determining the emotional tone behind words to gain an understanding of the attitudes, opinions, and emotions of 
       a speaker.
-    * **Speech Recognition** involves transcribing spoken words into written text. While it can be a step in the process, speech recognition alone 
+**Speech Recognition** involves transcribing spoken words into written text. While it can be a step in the process, speech recognition alone 
       does not translate text from one language to another.
-    * **Speech Synthesis **is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
+**Command Recognition** involves understanding and executing specific commands based on voice input
+**Speech Synthesis** is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
       does not involve translating from one language to another.
+
     
 
 ### Azure AI Translator 
