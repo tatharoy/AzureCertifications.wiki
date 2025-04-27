@@ -416,9 +416,23 @@ https://ml.azure.com/
 * **Precision** is a measure of the number of true positive results divided by the sum of true positive and false positive results. not meant for regression use cases
 * **Accuracy**  is typically used for classification tasks, not regression. It measures the proportion of correctly classified instances in a classification problem.
 * **Area Under Curve (AUC)** is a metric primarily used for evaluating the performance of classification models, particularly in the context of binary classification tasks. It measures the ability of a model to distinguish between positive and negative classes by assessing the area under the Receiver Operating Characteristic (ROC) curve. In the scenario of predicting stock prices, you are dealing with a regression problem aiming to forecast continuous numerical values (e.g., stock prices).
-* **coefficient of determination** represents the proportion of the variance in the dependent variable which is explained by the linear regression model.
-* **Root mean squared error (RMSE)** is another essential metric for regression problems like predicting stock prices. It quantifies the average prediction error in terms of dollars (or the currency used). A lower RMSE suggests that your model’s predictions are closer to the actual stock prices, which is a crucial aspect of stock price prediction accuracy. - meant for regression models
-* **Mean Absolute Error** is the mean absolute error is a measure of prediction error in regression analysis. It represents the average absolute difference between observed and predicted values.
+
+### Regression evaluation metrics
+
+* **Mean Absolute Error (MAE)** is a measure of prediction error in regression analysis. It represents the average absolute difference between observed and predicted values.  It doesn't matter if the prediction was over or under the actual value (so for example, -3 and +3 both indicate a variance of 3). the mean (average) of the absolute errors in a linear reghression (2, 3, 3, 1, 2, and 3) is 2.33.
+
+* **Mean squared error (MSE)** The mean absolute error metric takes all discrepancies between predicted and actual labels into account equally. However, it may be more desirable to have a model that is consistently wrong by a small amount than one that makes fewer, but larger errors. One way to produce a metric that "amplifies" larger errors by squaring the individual errors and calculating the mean of the squared values. This metric is known as the mean squared error (MSE).
+
+In our ice cream example, the mean of the squared absolute values (which are 4, 9, 9, 1, 4, and 9) is 6.
+
+* **Root mean squared error (RMSE)** The mean squared error helps take the magnitude of errors into account, but because it squares the error values, the resulting metric no longer represents the quantity measured by the label. In other words, we can say that the MSE of our model is 6, but that doesn't measure its accuracy in terms of the number of ice creams that were mispredicted; 6 is just a numeric score that indicates the level of error in the validation predictions.
+
+If we want to measure the error in terms of the number of ice creams, we need to calculate the square root of the MSE; which produces a metric called, unsurprisingly, Root Mean Squared Error. In this case √6, which is 2.45 (ice creams).
+
+* **coefficient of determination** All of the metrics so far compare the discrepancy between the predicted and actual values in order to evaluate the model. However, in reality, there's some natural random variance in the daily sales of ice cream that the model takes into account. In a linear regression model, the training algorithm fits a straight line that minimizes the mean variance between the function and the known label values. The coefficient of determination (more commonly referred to as R2 or R-Squared) is a metric that measures the proportion of variance in the validation results that can be explained by the model, as opposed to some anomalous aspect of the validation data (for example, a day with a highly unusual number of ice creams sales because of a local festival).
+
+
+
 * **Confidence** is the context of classification problems, refers to the calculated probability of a classifier making a correct prediction. It is often measured on a scale from 0 to 100, indicates the degree of certainty or probability associated with a prediction. In classification problems, it represents the likelihood of accurately predicting an event. In natural language processing, higher confidence scores signify greater certainty in the provided answers, with answers ranked by descending confidence.
 * **Cross-validation** is a common technique used for model evaluation, where the dataset is split into multiple subsets for training and validation to assess the model’s performance across different data samples
     * A validation set is used to assess the model’s performance on unseen data.  It helps in tuning the model’s hyperparameters and selecting the best model but is not used for the final assessment of the model.
