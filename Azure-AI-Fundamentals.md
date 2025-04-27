@@ -452,10 +452,67 @@ Azure Machine Learning designer is a drag-and-drop UI interface for building mac
 
 Integration allows you to access and store data in cloud storage services, pre-built modules provide the necessary building blocks for designing and training complex deep-learning models.Azure ML Designer actually allows you to add a component that executes your custom Python or R code. Primary focus of this Azure ML designer is on building, testing, and deploying machine learning models using a visual canvas, and not for creating customized user interface. 
 
+Here are some of the key categories and modules available:
+
+**Data Input and Output**
+
+* Import Data: Load data from various sources like Azure Blob Storage, Azure SQL Database, etc.
+* Export Data: Save data to different destinations for further use or analysis.
+
+**Data Transformation**
+
+* Clean Missing Data: Handle missing values in your dataset.
+* Filter Rows: Filter data based on specific conditions.
 * Split Data  - Split Data component that you can use to divide a dataset into two distinct sets. You can also customize the way that data is divided. Some options support randomization of data. Others are tailored for a certain data type or model type.
 * Add Rows -  is used to add new rows to a dataset.
 * Select Columns in Dataset - this module is primarily used to select specific columns from a dataset only.
 * Join Data - this module is used to combine or join two datasets. It’s not the module you need for creating a training dataset and a validation dataset.
+
+**Data Preparation**
+
+* Normalize Data: Scale data to a standard range.
+* Partition and Sample: Split data into training and testing sets or create samples.
+* Edit Metadata: Modify metadata attributes like data type or column names.
+
+**Feature Engineering**
+
+* Feature Selection: Identify and select the most relevant features.
+* Feature Hashing: Convert categorical data into numerical format using hashing.
+
+**Machine Learning Algorithms**
+
+* Classification: Includes algorithms like Decision Forest, Boosted Decision Tree, and Logistic Regression.
+* Regression: Algorithms such as Linear Regression, Decision Forest Regression, etc.
+* Clustering: K-Means Clustering and other clustering techniques.
+
+**Model Training**
+
+* Train Model: Train a machine learning model using a selected algorithm.
+* Tune Model Hyperparameters: Optimize model parameters for better performance.
+
+**Model Evaluation**
+
+* Evaluate Model: Assess the performance of trained models using metrics like accuracy, precision, recall, etc.
+* Cross-Validate Model: Perform cross-validation to ensure model robustness.
+
+**Model Scoring and Deployment**
+
+* Score Model: Generate predictions using a trained model.
+* Convert to Scoring Module: Prepare the model for deployment as a web service.
+
+**Text Analytics**
+
+* Extract N-Gram Features from Text: Process text data to extract n-gram features.
+* Preprocess Text: Clean and prepare text data for analysis.
+
+**Image Processing**
+
+Convert to Image Directory: Prepare image data for processing.
+Resize Image: Adjust image dimensions for analysis.
+
+These modules allow users to build comprehensive machine learning pipelines without needing to write extensive code.
+
+
 
 This service doesn’t exclusively focus on automatic algorithm selection. Users typically have the flexibility to choose the algorithm that best fits their problem and data
 
