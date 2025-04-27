@@ -66,24 +66,82 @@ The fundamental idea of machine learning is to use data from past observations t
 
 ![image](https://github.com/user-attachments/assets/291c0dd8-30d7-4d2d-851c-fd0094c1fc7f)
 
-### Supervised
+## Supervised
 
 Like the example above supervised is the model is trained with past data/attributes (x1,x2,...) and label Y. So to train the data we must know the Y
 
 Types of supervised
 
-1. **Regression** : Regression is a form of supervised machine learning in which the label predicted by the model is a numeric value. Like number of sales of a given item based on attributes like time of the year
+### **Regression** : Regression is a form of supervised machine learning in which the label predicted by the model is a numeric value. Like number of sales of a given item based on attributes like time of the year
    * Multiple linear regression models the relationship between several features and a single label. The features must be independent of each other, otherwise, the model's predictions will be misleading.
    * Linear regression uses a single feature.
    * Logistic regression is a type of classification model, which returns either a Boolean value or a categorical decision. 
 
-2. **Classification** : Again can be two types
-    * **Binary**: The label determines whether the observed item is (or isn't) an instance of a specific class, two possible values. e.g diabetic or not. 
-    * **Multiclass**:   a label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc 
+### Regression evaluation metrics
 
+* **Mean Absolute Error (MAE)** is a measure of prediction error in regression analysis. It represents the average absolute difference between observed and predicted values.  It doesn't matter if the prediction was over or under the actual value (so for example, -3 and +3 both indicate a variance of 3). the mean (average) of the absolute errors in a linear reghression (2, 3, 3, 1, 2, and 3) is 2.33.
+
+* **Mean squared error (MSE)** The mean absolute error metric takes all discrepancies between predicted and actual labels into account equally. However, it may be more desirable to have a model that is consistently wrong by a small amount than one that makes fewer, but larger errors. One way to produce a metric that "amplifies" larger errors by squaring the individual errors and calculating the mean of the squared values. This metric is known as the mean squared error (MSE).
+
+In our ice cream example, the mean of the squared absolute values (which are 4, 9, 9, 1, 4, and 9) is 6.
+
+* **Root mean squared error (RMSE)** The mean squared error helps take the magnitude of errors into account, but because it squares the error values, the resulting metric no longer represents the quantity measured by the label. In other words, we can say that the MSE of our model is 6, but that doesn't measure its accuracy in terms of the number of ice creams that were mispredicted; 6 is just a numeric score that indicates the level of error in the validation predictions.
+
+If we want to measure the error in terms of the number of ice creams, we need to calculate the square root of the MSE; which produces a metric called, unsurprisingly, Root Mean Squared Error. In this case √6, which is 2.45 (ice creams).
+
+* **coefficient of determination** All of the metrics so far compare the discrepancy between the predicted and actual values in order to evaluate the model. However, in reality, there's some natural random variance in the daily sales of ice cream that the model takes into account. In a linear regression model, the training algorithm fits a straight line that minimizes the mean variance between the function and the known label values. The coefficient of determination (more commonly referred to as R2 or R-Squared) is a metric that measures the proportion of variance in the validation results that can be explained by the model, as opposed to some anomalous aspect of the validation data (for example, a day with a highly unusual number of ice creams sales because of a local festival).
+
+### **Classification** : 
+
+Again can be two types **Binary**  and **Multiclass**
+
+### Binary Classification
+
+The label determines whether the observed item is (or isn't) an instance of a specific class, two possible values. e.g diabetic or not. 
+
+To train the binary classification model, we'll use an algorithm to fit the training data to a function that calculates the probability of the class label being true (in other words, that the patient has diabetes). Probability is measured as a value between 0.0 and 1.0, such that the total probability for all possible classes is 1.0. So for example, if the probability of a patient having diabetes is 0.7, then there's a corresponding probability of 0.3 that the patient isn't diabetic. There are many algorithms that can be used for binary classification, such as **_logistic regression_**, which derives a sigmoid (S-shaped) function with values between 0.0 and 1.0, like this:
+
+![image](https://github.com/user-attachments/assets/8cd37dc8-05ba-4319-9cbe-157fb165b180)
+
+### Binary classification evaluation metrics
+
+* **Confusion Matrix** The first step in calculating evaluation metrics for a binary classification model is usually to create a matrix of the number of correct and incorrect predictions for each possible class label. this is called _confusion matrix_
+
+![image](https://github.com/user-attachments/assets/6ee7ddd4-95da-4f60-a51f-82a996c7f6e5)
+
+ŷ=0 and y=0: True negatives (TN)
+ŷ=1 and y=0: False positives (FP)
+ŷ=0 and y=1: False negatives (FN)
+ŷ=1 and y=1: True positives (TP)
+
+The arrangement of the confusion matrix is such that correct (true) predictions are shown in a diagonal line from top-left to bottom-right.
+
+* **Accuracy** 
+
+You can calculate from the confusion matrix is accuracy - the proportion of predictions that the model got right. Accuracy is calculated as:
+
+**(TN+TP) ÷ (TN+FN+FP+TP)** In the case of our diabetes example, the calculation is: (2+3) ÷ (2+1+0+3) = 5 ÷ 6 = 0.83. So for our validation data, the diabetes classification model produced correct predictions 83% of the time.
+
+* **Recall** 
+
+is a metric that measures the proportion of positive cases that the model identified correctly, also known as _true positive rate (TPR)_. In other words, compared to the number of patients who have diabetes, how many did the model predict to have diabetes? The formula for recall is:
+
+**TP ÷ (TP+FN)** For our diabetes example: 3 ÷ (3+1) = 3 ÷ 4 = 0.75
+
+* **Precision** 
+
+Precision is a similar metric to recall, but measures the proportion of predicted positive cases where the true label is actually positive. In other words, what proportion of the patients predicted by the model to have diabetes actually have diabetes?
+
+**TP ÷ (TP+FP)** For our diabetes example: 3 ÷ (3+0) = 3 ÷ 3 = 1.0
+
+* **Area Under Curve (AUC)**. It measures the ability of a model to distinguish between positive and negative classes by assessing the area under the Receiver Operating Characteristic (ROC) curve. In the scenario of predicting stock prices, you are dealing with a regression problem aiming to forecast continuous numerical values (e.g., stock prices).
+
+### Multiclass Classification
+
+ a label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc 
 
   
-### UnSupervised
+## UnSupervised
 
 Unsupervised machine learning involves training models using data that consists only of feature values without any known labels. Only one kind which is Clustering
 
@@ -409,27 +467,14 @@ https://ml.azure.com/
 # Terms on ML Model and Azure Models
 
 * **Receiver Operator Characteristic (ROC)** curve is simply a graph showing the performance of a classification model at all classification thresholds. The ROC curve is primarily used as a metric for other ML-related measurements such as AUC, which stands for “Area under the ROC Curve.
-* **Confusion Metrix** provides a visual aid for how a machine learning model is making systematic errors in its predictions for classification models. A confusion matrix is a table that summarizes the performance of a classification model, showing the counts of true positive, true negative, false positive, and false negative predictions. 
 * **Feature engineering** is the process of transforming and creating new features from existing data to enhance the performance and predictive power of machine learning models. It is the process of transforming raw data into meaningful features that can improve the performance of machine learning models. It involves techniques such as creating new features, combining existing features, normalizing or scaling features, handling missing values, encoding categorical variables, and more. Feature engineering aims to extract relevant information from the data and create informative representations that enhance the predictive power of the model. Dividing a date into distinct month, day, and year elements is an example of Feature engineering.
 * **Feature selection** is the process of selecting a subset of relevant features from the available set of features. Feature selection helps in choosing the most important features for the model.
 * **Model evaluation** is the process is only of assessing the performance of a trained machine learning model using various metrics. Assessing the elements of a confusion matrix is an example of Model evaluation. 
 * **Precision** is a measure of the number of true positive results divided by the sum of true positive and false positive results. not meant for regression use cases
 * **Accuracy**  is typically used for classification tasks, not regression. It measures the proportion of correctly classified instances in a classification problem.
-* **Area Under Curve (AUC)** is a metric primarily used for evaluating the performance of classification models, particularly in the context of binary classification tasks. It measures the ability of a model to distinguish between positive and negative classes by assessing the area under the Receiver Operating Characteristic (ROC) curve. In the scenario of predicting stock prices, you are dealing with a regression problem aiming to forecast continuous numerical values (e.g., stock prices).
 
-### Regression evaluation metrics
 
-* **Mean Absolute Error (MAE)** is a measure of prediction error in regression analysis. It represents the average absolute difference between observed and predicted values.  It doesn't matter if the prediction was over or under the actual value (so for example, -3 and +3 both indicate a variance of 3). the mean (average) of the absolute errors in a linear reghression (2, 3, 3, 1, 2, and 3) is 2.33.
 
-* **Mean squared error (MSE)** The mean absolute error metric takes all discrepancies between predicted and actual labels into account equally. However, it may be more desirable to have a model that is consistently wrong by a small amount than one that makes fewer, but larger errors. One way to produce a metric that "amplifies" larger errors by squaring the individual errors and calculating the mean of the squared values. This metric is known as the mean squared error (MSE).
-
-In our ice cream example, the mean of the squared absolute values (which are 4, 9, 9, 1, 4, and 9) is 6.
-
-* **Root mean squared error (RMSE)** The mean squared error helps take the magnitude of errors into account, but because it squares the error values, the resulting metric no longer represents the quantity measured by the label. In other words, we can say that the MSE of our model is 6, but that doesn't measure its accuracy in terms of the number of ice creams that were mispredicted; 6 is just a numeric score that indicates the level of error in the validation predictions.
-
-If we want to measure the error in terms of the number of ice creams, we need to calculate the square root of the MSE; which produces a metric called, unsurprisingly, Root Mean Squared Error. In this case √6, which is 2.45 (ice creams).
-
-* **coefficient of determination** All of the metrics so far compare the discrepancy between the predicted and actual values in order to evaluate the model. However, in reality, there's some natural random variance in the daily sales of ice cream that the model takes into account. In a linear regression model, the training algorithm fits a straight line that minimizes the mean variance between the function and the known label values. The coefficient of determination (more commonly referred to as R2 or R-Squared) is a metric that measures the proportion of variance in the validation results that can be explained by the model, as opposed to some anomalous aspect of the validation data (for example, a day with a highly unusual number of ice creams sales because of a local festival).
 
 
 
