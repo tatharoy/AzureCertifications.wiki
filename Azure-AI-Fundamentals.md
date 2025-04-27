@@ -72,7 +72,9 @@ Like the example above supervised is the model is trained with past data/attribu
 
 Types of supervised
 
-### **Regression** : Regression is a form of supervised machine learning in which the label predicted by the model is a numeric value. Like number of sales of a given item based on attributes like time of the year
+### Regression
+
+Regression is a form of supervised machine learning in which the label predicted by the model is a numeric value. Like number of sales of a given item based on attributes like time of the year
    * Multiple linear regression models the relationship between several features and a single label. The features must be independent of each other, otherwise, the model's predictions will be misleading.
    * Linear regression uses a single feature.
    * Logistic regression is a type of classification model, which returns either a Boolean value or a categorical decision. 
@@ -138,14 +140,42 @@ Precision is a similar metric to recall, but measures the proportion of predicte
 
 ### Multiclass Classification
 
- a label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc 
+A label that represents one of multiple possible classes. e.g Based on attributes like director, cast whether a movie is comedy, horror, etc. Multiclass classification algorithms are used to calculate probability values for multiple class labels, enabling a model to predict the most probable class for a given observation.
+
+* **One-vs-Rest (OvR) algorithms** : One-vs-Rest algorithms train a binary classification function for each class, each calculating the probability that the observation is an example of the target class. Each function calculates the probability of the observation being a specific class compared to any other class. For our penguin species classification model, the algorithm would essentially create three binary classification functions:
+
+**f0(x) = P(y=0 | x)**
+**f1(x) = P(y=1 | x)**
+**f2(x) = P(y=2 | x)**
+
+* **Multinomial algorithms** : Creates a single function that returns a multi-valued output. The output is a vector (an array of values) that contains the probability distribution for all possible classes - with a probability score for each class which when totaled add up to 1.0:
+
+**f(x) =[P(y=0|x), P(y=1|x), P(y=2|x)]**
+ 
+### Evaluating a multiclass classification model
+
+* **The confusion matrix** for a multiclass classifier is similar to that of a binary classifier, except that it shows the number of predictions for each combination of predicted (ŷ) and actual class labels (y):
+
+![image](https://github.com/user-attachments/assets/2d5497e0-94c9-47c2-a7e0-a802b43e9f9d)
 
   
 ## UnSupervised
 
 Unsupervised machine learning involves training models using data that consists only of feature values without any known labels. Only one kind which is Clustering
 
-1. **Clustering** :   A clustering algorithm identifies similarities between observations based on their features, and groups them into discrete clusters.With Classification, you already know the classes to which the observations in the training data belong; so the algorithm works by determining the relationship between the features and the known classification label. In clustering, there's no previously known cluster label and the algorithm groups the data observations based purely on similarity of features.
+## Clustering
+
+A clustering algorithm identifies similarities between observations based on their features, and groups them into discrete clusters. With Classification, you already know the classes to which the observations in the training data belong; so the algorithm works by determining the relationship between the features and the known classification label. In clustering, there's no previously known cluster label and the algorithm groups the data observations based purely on similarity of features.
+
+### Evaluating a clustering model
+
+There are multiple metrics that you can use to evaluate cluster separation, including:
+
+**Average distance to cluster center: **How close, on average, each point in the cluster is to the centroid of the cluster.
+**Average distance to other center:** How close, on average, each point in the cluster is to the centroid of all other clusters.
+**Maximum distance to cluster center:** The furthest distance between a point in the cluster and its centroid.
+**Silhouette:** A value between -1 and 1 that summarizes the ratio of distance between points in the same cluster and points in different clusters (The closer to 1, the better the cluster separation).
+
 
 
 
