@@ -327,6 +327,8 @@ A cloud-based Azure AI service that uses machine-learning models to automate you
 
 It is usually not used to identify entities like business owner from recipts, but only the items, $ amount etc
 
+The following are pre defined models in Azure AI Document Intelligence 
+
 ![image](https://github.com/user-attachments/assets/0cd80e98-8dda-4b39-bf2f-030852537bca)
 
 
