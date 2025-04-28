@@ -399,13 +399,13 @@ A cloud-based service that provides Natural Language Processing (NLP) features f
 
 Text analysis consists of the following steps in the order
 
-###Tokenization 
+### Tokenization 
 
 The first step in analyzing a corpus is to break it down into tokens. For the sake of simplicity, you can think of each distinct word in the training text as a token, though in reality, tokens can be generated for partial words, or combinations of words and punctuation.
 
 Tokenization involves the complex steps
 
-* **Text normalization ** Before generating tokens, you may choose to normalize the text by removing punctuation and changing all words to lower case.
+* **Text normalization** Before generating tokens, you may choose to normalize the text by removing punctuation and changing all words to lower case.
 * **Stop word removal**. Stop words are words that should be excluded from the analysis. For example, "the", "a", or "it" make text easier for people to read but add little semantic meaning. 
 * **n-grams** are multi-term phrases such as "I have" or "he walked". A single word phrase is a unigram, a two-word phrase is a bi-gram, a three-word phrase is a tri-gram, and so on. By considering words as groups, a machine learning model can make better sense of the text.
 * **Stemming** is a technique in which algorithms are applied to consolidate words before counting them, so that words with the same root, like "power", "powered", and "powerful", are interpreted as being the same token.
