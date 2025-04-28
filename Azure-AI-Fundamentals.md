@@ -302,7 +302,11 @@ A search index contains your searchable content. In an Azure AI Search solution,
 
 ## Bot Service
 
- visual authoring tool for building Conversational AI applications
+Visual authoring tool for building Conversational AI applications. IN Azure bot service can be created by 
+
+* Copilot Studio : Copilot Studio is an end-to-end copilot-building tool, with built-in natural language understanding models, data connectivity through Power Automate, and support for multiple channels.
+* Health Bot : Provides support for healthcare organizations. Health Bot helps you build and deploy compliant, AI-powered virtual health assistants and health bots.
+* Bot SDK : Provides a framework for building bots, including tools, templates, and related AI services. The SDK is ideal for developers who want to build bots that are publicly available on the Microsoft Teams app store.
 
 ## Azure AI Content Safety
 
