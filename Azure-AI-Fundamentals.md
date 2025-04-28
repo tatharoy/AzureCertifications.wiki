@@ -323,6 +323,9 @@ A cloud-based Azure AI service that uses machine-learning models to automate you
 
 It is usually not used to identify entities like business owner from recipts, but only the items, $ amount etc
 
+![image](https://github.com/user-attachments/assets/0cd80e98-8dda-4b39-bf2f-030852537bca)
+
+
 ## Azure AI Vision
 
 Azure service that uses Computer Vision that uses algorithms and techniques to extract meaningful information and insights from visual data, such as images and videos. Computer vision is used to analyze the video feed and detect e.g count the cars passing through the intersection. It describes the process of counting the number of cars passing through a traffic intersection using live camera feeds. The Azure AI Vision Image Analysis service can extract a wide variety of visual features from your images. For example, it can determine whether an image contains adult content, find specific brands or objects, or find human faces. 
