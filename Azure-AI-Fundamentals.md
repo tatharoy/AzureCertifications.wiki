@@ -320,6 +320,7 @@ lets you build, deploy, and improve your own image classifiers. An image classif
 
 * Custom Vision service does allow to create object detection models specifically designed to identify and locate specific elements or objects within images. 
 * Custom Vision service allows you to create object detection projects without choosing a domain
+* Custom Vision service, you’re **not** required to decide between using the Multilabel or Multiclass classification approach.
 
 ## Azure AI Document Intelligence
  
