@@ -502,6 +502,7 @@ Few other terms to be aware of
 * **Command Recognition** involves understanding and executing specific commands based on voice input
 * **Speech Synthesis** is the process of artificial production of human speech, commonly used to enable a computer or device to read text aloud. It 
       does not involve translating from one language to another.
+* **Translation**
 
     
 
