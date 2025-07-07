@@ -18,6 +18,10 @@
 
 ### Application Identities  
 
+* Applications should be first registered in Entra Id, that creates a client Id and a secret
+* Applications can be used to access resources in Azure or access the entraId tenant in itself, if the need is to create an app to manage objects within the tenant
+* the Applications be on prem or anywhere 
+
 
 
 
