@@ -6,14 +6,17 @@
   * Enterprise capabilities
   * Hybrid and Cloud
   * Flexible OS
-* The fundamentals of Entra ID is securing resources be it in Azure or on prem or any other system for access from users or applications or systems
+* The fundamentals of Entra ID is securing resources be it in Azure or on prem or any other system for access from users or applications or systems. This whole concept is driven by Entra Id tenants
+* The resources authorizes user or app identities which lies within Entra ID Tenant and users or apps authenticates against the same identities in the tenant
+* A tenant can have multiple subscriptions like one for dev , prod etc, but a subscription can only b e associated with one tenant
 
+### User Identities
 
-## User Identities
-
-* User Identity are objects within Entra Id, that uniquely identifies an user via username password or tokens, and those identities are given access to resources
+* User Identity are objects within Entra Id, that uniquely identifies a user via username password and MFA or tokens, and those identities are given access to resources
 * an User identity may have properties and values like name, office, city etc just like LDAP which can further be used for dynamic or conditional access
-* the identity if created first time in Entra Id, is called _**Cloud Identity**_. if the identity is already present in on prem AD, it can be synced to Entra and is called _**Syncronized Identity**_    
+* The identity if first created in Entra Id, is called _**Cloud Identity**_. if the identity is already present in on prem AD, it can be synced to Entra and is called _**Syncronized Identity**_. Other identities from other 3rd party systems like Google, Facebook etc can be in Entra Id and called _**Guest Identity**_  
+
+### Application Identities  
 
 
 
