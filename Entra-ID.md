@@ -6,6 +6,17 @@
   * Enterprise capabilities
   * Hybrid and Cloud
   * Flexible OS
+* The fundamentals of Entra ID is securing resources be it in Azure or on prem or any other system for access from users or applications or systems
+
+
+## User Identities
+
+* User Identity are objects within Entra Id, that uniquely identifies an user via username password or tokens, and those identities are given access to resources
+* an User identity may have properties and values like name, office, city etc just like LDAP which can further be used for dynamic or conditional access
+* the identity if created first time in Entra Id, is called _**Cloud Identity**_. if the identity is already present in on prem AD, it can be synced to Entra and is called _**Syncronized Identity**_    
+
+
+
 
 
 # Azure AD – Authentication and Authorization
