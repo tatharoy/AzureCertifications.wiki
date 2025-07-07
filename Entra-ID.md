@@ -37,6 +37,10 @@
 
 ![image](https://github.com/user-attachments/assets/533e1c63-f334-45d8-a9b4-705cd42e38b2)
 
+* **assigned user group** - individual identities are assigned to the group
+* **dynamic user group** - members are managed by the platform, users are automatically assigned groups. These are done via rules 
+* There is a type of group , Microsoft 365 group which maintains accesses to MS 365 resources like calendars, mails etc. Allows an owner to be specified, providing self service capabilities. Provides additional capabilities like expiry, labels       
+
 
 
 
