@@ -7,7 +7,8 @@
   * Hybrid and Cloud
   * Flexible OS
 * The fundamentals of Entra ID is securing resources be it in Azure or on prem or any other system for access from users or applications or systems. This whole concept is driven by Entra Id tenants
-* The resources authorizes user or app identities which lies within Entra ID Tenant and users or apps authenticates against the same identities in the tenant
+* users or apps authenticates against the same identities in the tenant, which is _**Authentication**_
+* The end resources authorizes user or app identities which lies within Entra ID Tenant and that is _**Authorization**_
 * A tenant can have multiple subscriptions like one for dev , prod etc, but a subscription can only b e associated with one tenant
 
 ### User Identities
@@ -18,9 +19,15 @@
 
 ### Application Identities  
 
-* Applications should be first registered in Entra Id, that creates a client Id and a secret
+* Applications should be first registered in Entra Id, that creates a client Id and a secret.
+* Certificates are more secured form of authentication than secrets 
 * Applications can be used to access resources in Azure or access the entraId tenant in itself, if the need is to create an app to manage objects within the tenant
-* the Applications be on prem or anywhere 
+* the Applications can be on prem or anywhere in Azure or other cloud providers
+
+### Managed Identities 
+
+* this is used in the case the applications are hosted in Azure and they will be accessing resources in Azure. In that case instead of registering app and maintaining client id secret, certs in a secured manner is too much work. With managed  identities , Azure maintains the creds for us
+* There can be a) _**System Assigned**_ an identity assigned to only one app instance, may be one VM or one function, once the App VM is destroyed so is the identity b) User Assigned- to a groups of apps like a VMSS 
 
 
 
