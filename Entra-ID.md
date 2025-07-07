@@ -1,11 +1,11 @@
 * Entra ID is a separate service beyond only Azure scope
 * Features include
-** Identity as a Service
-> Single Sign on Capabilities
-> Identity Security 
-> Enterprise capabilities
-> Hybrid and Cloud
-> Flexible OS
+  * Identity as a Service
+  * Single Sign on Capabilities
+  * Identity Security 
+  * Enterprise capabilities
+  * Hybrid and Cloud
+  * Flexible OS
 
 
 # Azure AD – Authentication and Authorization
