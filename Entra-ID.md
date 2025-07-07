@@ -1,3 +1,13 @@
+* Entra ID is a separate service beyond only Azure scope
+* Features include
+> Identity as a Service
+> Single Sign on Capabilities
+> Identity Security 
+> Enterprise capabilities
+> Hybrid and Cloud
+> Flexible OS
+
+
 # Azure AD – Authentication and Authorization
 
 Azure AD handles all authentication (authn) and authorization (authz) work, similar to AWS IAM, which has policies in place to add to roles, access to given services, force MFA, etc.
