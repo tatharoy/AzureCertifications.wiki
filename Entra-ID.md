@@ -29,6 +29,15 @@
 * this is used in the case the applications are hosted in Azure and they will be accessing resources in Azure. In that case instead of registering app and maintaining client id secret, certs in a secured manner is too much work. With managed  identities , Azure maintains the creds for us
 * There can be a) _**System Assigned**_ an identity assigned to only one app instance, may be one VM or one function, once the App VM is destroyed so is the identity b) User Assigned- to a groups of apps like a VMSS 
 
+### Identity Groups
+
+* Groups help in simplifying permission access , apps configurations and licensing
+* Improved security by reducing incorrect assignment and also helps in automating
+* Identities can be added to the identity/security groups
+
+![image](https://github.com/user-attachments/assets/533e1c63-f334-45d8-a9b4-705cd42e38b2)
+
+
 
 
 
