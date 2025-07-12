@@ -92,17 +92,26 @@ As the name suggests, these are custom roles that can be configured using json t
 A custom role is split between 3 sections
 a) Metadata - Name, description 
 b) Permissions at both control and data plane. As usual Azure follows least restrictive policy, i.e permissions are not given unless not specified
-c) scope - have to be mentioned at the subscription or resource grp or resource level    
+c) scope - have to be mentioned at the management groups, subscription or resource grp    
 
 <img width="1402" height="685" alt="image" src="https://github.com/user-attachments/assets/234482a6-06a0-4d54-ae88-dc8975be27b3" />
 
 In the above, 
 
-_**Actions**_ - are what you give to the user. again if not specified permissions are not given
-_**NotActions**_ - are to be subtracted from Actions. e.g if /virtualMachines/*  is given, NotActions /virtualMachines/delete will subtract from the Actions
+* _**Actions**_ - are what you give to the user. again if not specified permissions are not given
+* _**NotActions**_ - are to be subtracted from Actions. e.g if /virtualMachines/*  is given, NotActions /virtualMachines/delete will subtract from the Actions
+* _**DataActions**_ - permissions to be granted at data plane level
+* _**NotDataActions**_ - permissions to be subtracted  
   
+to configure RBAC custom roles , owner or User Admin permissions are required 
 
- 
+### EntraId Custom Roles
+
+Custom Roles for Permissions EID Tenant. Almost all features are similar to custom roles, just the permissions look different, which follows the format
+
+_microsoft.directory/users/contactInfo/update_
+_microsoft.directory/users/usageLocation/update_
+   
 
 
 ### Subscription Administrators
@@ -125,6 +134,11 @@ _**NotActions**_ - are to be subtracted from Actions. e.g if /virtualMachines/* 
 - **Billing Admin**: Make purchases in Azure, monitor service health, manage subscriptions.
 
 
+## Azure Policies
+
+Policies are applied at the resource level to help enforce organizational standards and compliance. Policies are only applied at the subscription level; for multiple subscriptions, Management Groups can be used.
+
+
 |                         | Azure Policy                                                    | Role-based Access Control (RBAC)                                  |
 |-------------------------|-----------------------------------------------------------------|-------------------------------------------------------------------|
 | **Description**         | Ensure resources are compliant with a set of rules.             | Authorization system to provide fine-grained access controls.     |
@@ -133,11 +147,6 @@ _**NotActions**_ - are to be subtracted from Actions. e.g if /virtualMachines/* 
 | **Default access**      | By default, rules are set to Allow.                             | By default, all access is denied.                                 |
 | **Scope**               | Policy within the resource group or subscription.               | Grant access to users or groups within a subscription.            |
 | **Integration**         | Both services work hand-in-hand to provide governance around your environment. |                                                                   |
-
-
-## Azure Policies
-
-Policies are applied at the resource level to help enforce organizational standards and compliance. Policies are only applied at the subscription level; for multiple subscriptions, Management Groups can be used.
 
 ### Compliance Dashboard
 
