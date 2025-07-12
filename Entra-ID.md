@@ -58,13 +58,26 @@
 
 
 
-# Azure AD – Authentication and Authorization
+# EntraID – Authentication and Authorization
 
-Azure AD handles all authentication (authn) and authorization (authz) work, similar to AWS IAM, which has policies in place to add to roles, access to given services, force MFA, etc.
+EntraID handles all authentication (authn) and authorization (authz) work, similar to AWS IAM, which has policies in place to add to roles, access to given services, force MFA, etc.
 
 ## RBAC and Policies
 
-Azure AD contains Role-Based Access Control (RBAC) and policies. Policies include, for example, database access only through a private link. Using RBAC, grant only the amount of access users need to perform their duties. The following are roles within RBAC, broadly classified under Subscription Administrator, Azure Roles, and Azure AD Roles.
+EntraID contains Role-Based Access Control (RBAC) and policies. Policies include, for example, database access only through a private link. Using RBAC, grant only the amount of access users need to perform their duties. The following are roles within RBAC, broadly classified under Subscription Administrator, Azure Roles, and Azure AD Roles.
+
+a typical RBAC contains of 3 key players
+
+* Security Principal - it can be a user, security group, app and managed. all under identities in EntraID
+* Role definitions - The permissions to be granted, can be built in or custom. the built in can be broadly classified under
+  * owner - has full rights, can CRUD and resource and also change permissions of other users
+  * contributor - same as owner just cannot update others' rights and permissions. also does not have permission to the data plane. e.g if you have contributor role to key vault, can change key vault configurations but cannot see the see the secrets
+  * reader  - read only
+  * data - All the above are at the management plane , this is the only role at the data plane, where the user with the permission can view data
+* scope- can be at management group, subscription, resource group, or resource level 
+
+<img width="1815" height="850" alt="image" src="https://github.com/user-attachments/assets/5c5b5e3d-6a55-482c-b8d6-dc25ba394df2" />
+   
 
 ### Subscription Administrators
 
