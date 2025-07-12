@@ -51,7 +51,7 @@ The purpose of AUs is to provide more granular admin rights to admins within a E
 
 <img width="1081" height="619" alt="image" src="https://github.com/user-attachments/assets/a212bb69-53d3-4a2b-8a6b-13bb6cb40357" />
  
-
+Object in Entra ID can exist in multiple AUs if needed
 
 
 
