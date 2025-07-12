@@ -45,6 +45,12 @@
     
 * There is a type of group , Microsoft 365 group which maintains accesses to MS 365 resources like calendars, mails etc. Allows an owner to be specified, providing self service capabilities. Provides additional capabilities like expiry, labels       
 
+### Administrative Units (AU)
+
+The purpose of AUs is to provide more granular admin rights to admins within a Entra ID tenant. A tenant may have large number user identities, security groups, device identities which can be split based on geography, resources, environments. So instead of having admins managing all, AUs can be smaller groups for small areas to democratize admin work to smaller chunks
+
+<img width="1081" height="619" alt="image" src="https://github.com/user-attachments/assets/a212bb69-53d3-4a2b-8a6b-13bb6cb40357" />
+ 
 
 
 
