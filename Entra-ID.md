@@ -56,8 +56,6 @@
 
 <img width="1714" height="775" alt="image" src="https://github.com/user-attachments/assets/4ed5a9a4-945b-417d-94d0-b74cb3bd2e73" />
 
-
-
 # EntraID – Authentication and Authorization
 
 EntraID handles all authentication (authn) and authorization (authz) work, similar to AWS IAM, which has policies in place to add to roles, access to given services, force MFA, etc.
@@ -87,6 +85,24 @@ These are roles that are used to access EntraId tenant and not other resources. 
 * scope - scope for EID roles are different than normal RBAC. Here it can be at tenant, AU or app level 
 
 <img width="1201" height="558" alt="image" src="https://github.com/user-attachments/assets/234a7f93-c094-47a4-a0fb-b6b5132282d7" />
+
+## Custom Roles
+
+As the name suggests, these are custom roles that can be configured using json templates which are not provided in built in roles
+A custom role is split between 3 sections
+a) Metadata - Name, description 
+b) Permissions at both control and data plane. As usual Azure follows least restrictive policy, i.e permissions are not given unless not specified
+c) scope - have to be mentioned at the subscription or resource grp or resource level    
+
+<img width="1402" height="685" alt="image" src="https://github.com/user-attachments/assets/234482a6-06a0-4d54-ae88-dc8975be27b3" />
+
+In the above, 
+
+_**Actions**_ - are what you give to the user. again if not specified permissions are not given
+_**NotActions**_ - are to be subtracted from Actions. e.g if /virtualMachines/*  is given, NotActions /virtualMachines/delete will subtract from the Actions
+  
+
+ 
 
 
 ### Subscription Administrators
