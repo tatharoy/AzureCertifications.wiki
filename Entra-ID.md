@@ -66,18 +66,28 @@ EntraID handles all authentication (authn) and authorization (authz) work, simil
 
 EntraID contains Role-Based Access Control (RBAC) and policies. Policies include, for example, database access only through a private link. Using RBAC, grant only the amount of access users need to perform their duties. The following are roles within RBAC, broadly classified under Subscription Administrator, Azure Roles, and Azure AD Roles.
 
-a typical RBAC contains of 3 key players
+A typical RBAC contains of 3 key players
 
-* Security Principal - it can be a user, security group, app and managed. all under identities in EntraID
+* Security Principal - it can be a user, security group, app and managed. All under identities in EntraID
 * Role definitions - The permissions to be granted, can be built in or custom. the built in can be broadly classified under
   * owner - has full rights, can CRUD and resource and also change permissions of other users
   * contributor - same as owner just cannot update others' rights and permissions. also does not have permission to the data plane. e.g if you have contributor role to key vault, can change key vault configurations but cannot see the see the secrets
   * reader  - read only
   * data - All the above are at the management plane , this is the only role at the data plane, where the user with the permission can view data
-* scope- can be at management group, subscription, resource group, or resource level 
+* scope - can be at management group, subscription, resource group, or resource level 
 
 <img width="1815" height="850" alt="image" src="https://github.com/user-attachments/assets/5c5b5e3d-6a55-482c-b8d6-dc25ba394df2" />
+
+## EntraID Roles
    
+These are roles that are used to access EntraId tenant and not other resources. There are scenarios where IT Helpdesk needs to add/update/remove  EID objects within the EID tenant, or research teams that need permissions to add devices to EID and give them permissions. Follows the same principle
+
+* Security Principal - it can be a user, security group, app and managed. All under identities in EID
+* Role definitions - The permissions to be granted, can be built in or custom. the built in are same as normal RBAC 
+* scope - scope for EID roles are different than normal RBAC. Here it can be at tenant, AU or app level 
+
+<img width="1201" height="558" alt="image" src="https://github.com/user-attachments/assets/234a7f93-c094-47a4-a0fb-b6b5132282d7" />
+
 
 ### Subscription Administrators
 
