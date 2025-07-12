@@ -47,12 +47,14 @@
 
 ### Administrative Units (AU)
 
-The purpose of AUs is to provide more granular admin rights to admins within a Entra ID tenant. A tenant may have large number user identities, security groups, device identities which can be split based on geography, resources, environments. So instead of having admins managing all, AUs can be smaller groups for small areas to democratize admin work to smaller chunks
+* The purpose of AUs is to provide more granular admin rights to admins within a Entra ID tenant. A tenant may have large number user identities, security groups, device identities which can be split based on geography, resources, environments. So instead of having admins managing all, AUs can be smaller groups for small areas to democratize admin work to smaller chunks
+* Object in Entra ID can exist in multiple AUs if needed
+* There can and should be global admins that can manage all AUs. but global Admin shoulkd be able to manage C level executive details
+* From managing VIP profiles like C level users there is _**Restricted-ExecLeadership**_ AU 
+* AU needs P1 licensing
+* there cannot be nested AUs
 
-<img width="1081" height="619" alt="image" src="https://github.com/user-attachments/assets/a212bb69-53d3-4a2b-8a6b-13bb6cb40357" />
- 
-Object in Entra ID can exist in multiple AUs if needed
-
+<img width="1714" height="775" alt="image" src="https://github.com/user-attachments/assets/4ed5a9a4-945b-417d-94d0-b74cb3bd2e73" />
 
 
 
