@@ -88,11 +88,10 @@ These are roles that are used to access EntraId tenant and not other resources. 
 
 ## Custom Roles
 
-As the name suggests, these are custom roles that can be configured using json templates which are not provided in built in roles
-A custom role is split between 3 sections
-a) Metadata - Name, description 
-b) Permissions at both control and data plane. As usual Azure follows least restrictive policy, i.e permissions are not given unless not specified
-c) scope - have to be mentioned at the management groups, subscription or resource grp    
+As the name suggests, these are custom roles that can be configured using json templates which are not provided in built in roles.A custom role is split between 3 sections
+* Metadata - Name, description 
+* Permissions at both control and data plane. As usual Azure follows least restrictive policy, i.e permissions are not given unless not specified
+* Scope - have to be mentioned at the management groups, subscription or resource grp    
 
 <img width="1402" height="685" alt="image" src="https://github.com/user-attachments/assets/234482a6-06a0-4d54-ae88-dc8975be27b3" />
 
