@@ -208,11 +208,11 @@ Key features to govern, include
 * life cycle - based on workflow, when a user joins, moves teams, leaves org
 * Terms of use - usage policies   
 
-<img width="1514" height="821" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
+<img width="1314" height="521" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
 
 All are based on different licensing
 
-<img width="1812" height="766" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
+<img width="1512" height="466" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
 
 
 
