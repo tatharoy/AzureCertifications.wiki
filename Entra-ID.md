@@ -214,5 +214,8 @@ All are based on different licensing
 
 <img width="1512" height="466" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
 
+## Entitlement Management
 
+For a large organization, it can be very tough to manage accesses for users, across many applications, teams, accesses to sharepoint, office 365, Teams etc. Entitlement Management simplifies this for the organization but comes with separate licensing. This is something large orgs do where users requests accesses, which are approved by non admin users (leads or resources owners) , which are then auto approved. Two fundamental objects for Entitlement Management are _**Access Package**_ and _**Role**_. Access package is grouping of resources together for a role and assigning an owner(approver) for it. Entitlement Management provides rules for granting/denying access requests, like what details should be provided. Also provides auditing like who approved. ON top of Access Management is Collection, which is based on which department it belongs to   
+ 
 
