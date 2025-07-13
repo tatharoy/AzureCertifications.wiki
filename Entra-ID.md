@@ -176,7 +176,7 @@ There are 2 types of sync tools
 
 <img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/36c04b67-8df1-4da1-8453-030deb8e8552" />
 
-#Entra Domain Services
+# Entra Domain Services
    
 in many enterpises, there are legacy applications that depend on legacy identity protocols like kerberos, ldap or features like Active Directory joins or AD group policies. EID does not support these as it is meant for modern security protocols. To support that, Entra domain services is introduced which acts as an adapter in Azure VM which connects with EID to support these protocols. The domain service resides in an vnet, so resources which needs LDAP or kerberos features with EID must be in the same vnet as the domain service 
 
