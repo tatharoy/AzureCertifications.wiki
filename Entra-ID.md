@@ -178,12 +178,20 @@ There are 2 types of sync tools
 
 # Entra Domain Services
    
-in many enterpises, there are legacy applications that depend on legacy identity protocols like kerberos, ldap or features like Active Directory joins or AD group policies. EID does not support these as it is meant for modern security protocols. To support that, Entra domain services is introduced which acts as an adapter in Azure VM which connects with EID to support these protocols. The domain service resides in an vnet, so resources which needs LDAP or kerberos features with EID must be in the same vnet as the domain service 
+in many enterpises, there are legacy applications that depend on legacy identity protocols like kerberos, ldap or features like Active Directory joins or AD group policies. EID does not support these as it is meant for modern security protocols. To support that, Entra domain services is introduced which acts as an adapter in Azure Vnet which connects with EID to support these protocols. The domain service resides in an vnet, so resources which needs LDAP or kerberos features with EID must be in the same vnet as the domain service 
 
 A typical architecture
 
 <img width="1186" height="596" alt="image" src="https://github.com/user-attachments/assets/360dec25-5bd0-472a-887a-496ed182848f" />
 
+# Entra External Identities
 
+External identities solves the problem of collaborating with other businesses or consumers which/who needs accesses to our apps or services in Azure but they may have their own AD or other identity providers which support SAML. This can be categorized as B2B or B2C. How this works is, an invite is sent to the consumer which creates a _guest identity_ in the EID tenant  
+
+<img width="1362" height="610" alt="image" src="https://github.com/user-attachments/assets/c012afde-e0d1-4895-b283-bdc1fe98088c" />
+
+## B2B Direct Connect
+
+This is a special form of B2B connect where two orgs both having Entra Id can collaborate , by adding each other's domain as a _trusted Org_ in EID. In this scenario no invite emails are sent, no guest identities are created. Just a trust is established between two orgs and as of July 25 only Shared teams channel is available   
 
 
