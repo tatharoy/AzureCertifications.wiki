@@ -162,3 +162,19 @@ Though policies affect a resource when it is created, based on the above types, 
 ## Conditional Access
 
 Conditional Access is a tool that Azure AD uses to allow or deny resources based on identity signals such as the device being used. MFA is an example of conditional access.
+
+# EntraId Connect
+
+EID connect is mainly used to sync user identity and creds from on prem systems to cloud. Instead of maintaining 2 creds for on prem and cloud when enterprises are moving to cloud, EID Connect syncs user creds from on prem AD to EID and then that id can be used to set up SSO withall Azure services, SSO with SaaS systems.
+
+There are 2 types of sync tools 
+
+* Connect Sync
+* Connect Cloud Sync
+
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/36c04b67-8df1-4da1-8453-030deb8e8552" />
+   
+
+<img width="1423" height="727" alt="image" src="https://github.com/user-attachments/assets/ef142e12-1f05-406c-9d11-9204e113b745" />
+
+
