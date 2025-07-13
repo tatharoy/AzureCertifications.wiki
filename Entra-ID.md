@@ -169,8 +169,8 @@ EID connect is mainly used to sync user identity and creds from on prem systems 
 
 There are 2 types of sync tools 
 
-* Connect Sync
-* Connect Cloud Sync
+* Connect Sync - deployed on prem 
+* Connect Cloud Sync - deployed in cloud
 
 <img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/36c04b67-8df1-4da1-8453-030deb8e8552" />
    
