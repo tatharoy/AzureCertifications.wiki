@@ -192,6 +192,27 @@ External identities solves the problem of collaborating with other businesses or
 
 ## B2B Direct Connect
 
-This is a special form of B2B connect where two orgs both having Entra Id can collaborate , by adding each other's domain as a _trusted Org_ in EID. In this scenario no invite emails are sent, no guest identities are created. Just a trust is established between two orgs and as of July 25 only Shared teams channel is available   
+This is a special form of B2B connect where two orgs both having Entra Id can collaborate , by adding each other's domain as a _trusted Org_ in EID. In this scenario no invite emails are sent, no guest identities are created. Just a trust is established between two orgs and as of July 25 only Shared teams channel is available
+
+## B2C Direct Connect   
+
+This is for apps hosted in Azure which needs users based, which can leverage EID tenant, where a separate tenant is created for the app, configurations for sign up, reset passwords and other profile ending  
+
+# EID Governance
+
+Key features to govern, include
+
+* entitlement management - How to provide access management, how to delegate the Access to support teams at enterprise level
+* Privilege identity management (PIM)- Provide JIT Access with short duration tokens based on very key resources, the approval process behind it
+* Access reviews - regular reviews to check whether some access which are no longer needed can be revoked
+* life cycle - based on workflow, when a user joins, moves teams, leaves org
+* Terms of use - usage policies   
+
+<img width="1514" height="821" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
+
+All are based on different licensing
+
+<img width="1812" height="766" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
+
 
 
