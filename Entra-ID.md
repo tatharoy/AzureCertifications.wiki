@@ -22,7 +22,7 @@
 * Applications should be first registered in Entra Id, that creates a client Id and a secret.
 * Certificates are more secured form of authentication than secrets 
 * Applications can be used to access resources in Azure or access the entraId tenant in itself, if the need is to create an app to manage objects within the tenant
-* the Applications can be on prem or anywhere in Azure or other cloud providers
+* the Applications can be on prem or anywhere in other cloud providers. For applications hosted in Azure which needs access to other Azure resources application identities can be used but managed identities are prefered 
 
 ### Managed Identities 
 
