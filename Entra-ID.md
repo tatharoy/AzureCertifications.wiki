@@ -220,3 +220,9 @@ For a large organization, it can be very tough to manage accesses for users, acr
  
 <img width="1048" height="355" alt="image" src="https://github.com/user-attachments/assets/10cb5521-99a5-489a-8e36-6df2ae0553bc" />
 
+# PIM - Privilege Identity Management
+
+PIM is used to provide additional security controls to a given user roles. THis is usually to address concerns of privileges given to a specific identity which can be compromised. Features includes
+
+* Just in Time Access - permissions are only activated for a given time
+ 
