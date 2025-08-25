@@ -54,7 +54,7 @@
 * AU needs P1 licensing
 * there cannot be nested AUs
 
-<img width="1714" height="775" alt="image" src="https://github.com/user-attachments/assets/4ed5a9a4-945b-417d-94d0-b74cb3bd2e73" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/4ed5a9a4-945b-417d-94d0-b74cb3bd2e73" />
 
 # EntraID – Authentication and Authorization
 
@@ -74,7 +74,7 @@ A typical RBAC contains of 3 key players
   * data - All the above are at the management plane , this is the only role at the data plane, where the user with the permission can view data
 * scope - can be at management group, subscription, resource group, or resource level 
 
-<img width="1815" height="850" alt="image" src="https://github.com/user-attachments/assets/5c5b5e3d-6a55-482c-b8d6-dc25ba394df2" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/5c5b5e3d-6a55-482c-b8d6-dc25ba394df2" />
 
 ## EntraID Roles
    
@@ -84,7 +84,7 @@ These are roles that are used to access EntraId tenant and not other resources. 
 * Role definitions - The permissions to be granted, can be built in or custom. the built in are same as normal RBAC 
 * scope - scope for EID roles are different than normal RBAC. Here it can be at tenant, AU or app level 
 
-<img width="1201" height="558" alt="image" src="https://github.com/user-attachments/assets/234a7f93-c094-47a4-a0fb-b6b5132282d7" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/234a7f93-c094-47a4-a0fb-b6b5132282d7" />
 
 ## Custom Roles
 
@@ -93,7 +93,7 @@ As the name suggests, these are custom roles that can be configured using json t
 * Permissions at both control and data plane. As usual Azure follows least restrictive policy, i.e permissions are not given unless not specified
 * Scope - have to be mentioned at the management groups, subscription or resource grp    
 
-<img width="1402" height="685" alt="image" src="https://github.com/user-attachments/assets/234482a6-06a0-4d54-ae88-dc8975be27b3" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/234482a6-06a0-4d54-ae88-dc8975be27b3" />
 
 In the above, 
 
@@ -167,7 +167,7 @@ Conditional Access is a tool that Azure AD uses to allow or deny resources based
 
 EID connect is mainly used to sync user identity and creds from on prem systems to cloud. Instead of maintaining 2 creds for on prem and cloud when enterprises are moving to cloud, EID Connect syncs user creds from on prem AD to EID and then that id can be used to set up SSO withall Azure services, SSO with SaaS systems.
 
-<img width="1423" height="727" alt="image" src="https://github.com/user-attachments/assets/ef142e12-1f05-406c-9d11-9204e113b745" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/ef142e12-1f05-406c-9d11-9204e113b745" />
 
 There are 2 types of sync tools 
 
@@ -182,13 +182,13 @@ in many enterpises, there are legacy applications that depend on legacy identity
 
 A typical architecture
 
-<img width="1186" height="596" alt="image" src="https://github.com/user-attachments/assets/360dec25-5bd0-472a-887a-496ed182848f" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/360dec25-5bd0-472a-887a-496ed182848f" />
 
 # Entra External Identities
 
 External identities solves the problem of collaborating with other businesses or consumers which/who needs accesses to our apps or services in Azure but they may have their own AD or other identity providers which support SAML. This can be categorized as B2B or B2C. How this works is, an invite is sent to the consumer which creates a _guest identity_ in the EID tenant  
 
-<img width="1362" height="610" alt="image" src="https://github.com/user-attachments/assets/c012afde-e0d1-4895-b283-bdc1fe98088c" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/c012afde-e0d1-4895-b283-bdc1fe98088c" />
 
 ## B2B Direct Connect
 
@@ -208,11 +208,11 @@ Key features to govern, include
 * life cycle - based on workflow, when a user joins, moves teams, leaves org
 * Terms of use - usage policies   
 
-<img width="1314" height="521" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
 
 All are based on different licensing
 
-<img width="1512" height="466" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/7b8794e4-ba1a-4fc9-bb02-055f7ecffbd6" />
 
 ## Entitlement Management
 
