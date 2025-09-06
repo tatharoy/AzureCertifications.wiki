@@ -250,5 +250,37 @@ Access reviews talk about regular checks on all accesses and privileges given to
 
 The process to create an access review is same, either use the PIM (P2 licensing) or Governance portal, when to create the review, the frequency, start and end dates. and who should review? like the Role owner 
 
+## EID Protection
+
+EID protection is the process of identifying any risky login from identities, which are governed by policies. Suppose your org most days logins are for a given time and from known ips , but suddenly on a given day , logins are from masked IPs , or from outside the country. There are primarily 3 kind of polcies. EID protection is at the tenant level
+
+* Sign In Risk Policy - Checks where the sign in request originated from. based on rules it labels as high, medium or low risk and then decides to allow or deny requests
+* User Policy Risk - This happens all the time to scan identities and can force password changes, or can block the user. This policy is not triggered during log in , but all the time, background process
+* MFA Policy - to enforce MFA for identities   
+
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/394ba04d-6b2e-4850-b528-ca31dad1d97c" />
+
+ Only one policy of a type can be configured per tenant, e.g only one sign in policy per tenant or only one user-risk policy
+
+## Conditional Access Policy (CAP)
+
+CAP provides most flexibility when applying security policies. A Cap will have the following sections
+
+* Identity - user, group , roles, - policy can be set to allow a particular person , or group
+* Target resource - to an app, or action (CRUD) etc
+* Condition - can be various conditions like Protection policies discussed above (P1/P2 license), or which location (geographies), which device, OS
+* Access Control - what we want to do , GRANT / Allow or Deny. For grant we can also force MFA, or password reset
+
+## Self Service Password Reset - SSPR
+
+Makes things easier for user to reset passowords by the user. This is tenant wide setting, do they need security questions, or 2ndary email or text/ authentication app. Can be set for all users of the tenant, or a group of users  
+
+## App proxy
+
+
+
+
+
  
+
  
