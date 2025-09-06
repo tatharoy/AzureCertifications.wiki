@@ -277,7 +277,12 @@ Makes things easier for user to reset passowords by the user. This is tenant wid
 
 ## App proxy
 
+IT is a way for remote users to access on prem resources via EID on Azure. App proxies supports SSO with on prem app. It Improves security by taking advantages of EID's internal security features like conditional access. There is a App Proxy Connector which needs ot be set up in on prem network which holds on the on prem app. The connector also link the on prem AD with EID for SSO . App proxy does not need VPNs or inbound firewall rules or dedicated network
 
+To make this work, an identity service needs to be created in Azure with a domain name which the user will access first, which will return a user token which the user will be calling **_app proxy service_** hosted in Azure, which will route calls/ acts a a proxy for the user when calling on prem services via the _**proxy connector**_ hosted on prem  
+
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/90a654da-e76e-4401-93a3-5a8b42ad283e" />
+  
 
 
 
