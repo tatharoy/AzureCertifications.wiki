@@ -241,7 +241,14 @@ PIM can be an alternative to give a user privilege roles , roles are permanent u
 
 ## Access Reviews
 
+Access reviews talk about regular checks on all accesses and privileges given to teams and members , i.e various identities to various resources . Various types of access reviews can be 
 
+* Teams and Groups (type of Identity Governance)- review the memberships of guests for groups like M365 and teams
+* Applications : Review internal and guest access to applications
+* Azure RBAC (PIM) : Review active and eligible assignments for Azure RBAC roles
+* Entra ID Roles : Review active and eligible assignments for Entra ID roles 
+
+The process to create an access review is same, either use the PIM (P2 licensing) or Governance portal, when to create the review, the frequency, start and end dates. and who should review? like the Role owner 
 
  
  
