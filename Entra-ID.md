@@ -200,12 +200,12 @@ This is for apps hosted in Azure which needs users based, which can leverage EID
 
 # EID Governance
 
-Key features to govern, include
+A service that makes adding managing, users,teams easier. Key features to govern, include
 
-* entitlement management - How to provide access management, how to delegate the Access to support teams at enterprise level
-* Privilege identity management (PIM)- Provide JIT Access with short duration tokens based on very key resources, the approval process behind it
+* entitlement management - How to provide access management, how to delegate the Access to support teams (teams for a given department) at enterprise level, this can be teams within or outside the organization
+* Privilege identity management (PIM)- Provide JIT Access with short duration tokens based on very key resources, the approval process behind it. THis is similar to p ids within Azure cloud
 * Access reviews - regular reviews to check whether some access which are no longer needed can be revoked
-* life cycle - based on workflow, when a user joins, moves teams, leaves org
+* lifecycle workflows - based on workflow, when a user joins, moves teams, leaves org. Helps adding workflows that helps in managing the lifecycle of org users
 * Terms of use - usage policies   
 
 <img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/5b1a8bd2-acfc-4754-a128-2ac13e8eaeed" />
@@ -216,13 +216,32 @@ All are based on different licensing
 
 ## Entitlement Management
 
-For a large organization, it can be very tough to manage accesses for users, across many applications, teams, accesses to sharepoint, office 365, Teams etc. Entitlement Management simplifies this for the organization but comes with separate licensing. This is something large orgs do where users requests accesses, which are approved by non admin users (leads or resources owners) , which are then auto approved. Two fundamental objects for Entitlement Management are _**Access Package**_ and _**Role**_. Access package is grouping of resources together for a role and assigning an owner(approver) for it. Entitlement Management provides rules for granting/denying access requests, like what details should be provided. Also provides auditing like who approved. ON top of Access Management is Collection, which is based on which department it belongs to   
+For a large organization, it can be very tough to manage accesses for users, across many applications, teams, accesses to sharepoint, office 365, Teams etc. Entitlement Management simplifies this for the organization but comes with separate licensing. This is something large orgs do where users requests accesses, which are approved by non admin users (leads or resources owners) , which are then auto approved. Two fundamental objects for Entitlement Management are _**Access Package**_ and _**Role**_. Access package is grouping of resources together for a role and assigning an owner(approver) for it. Entitlement Management provides rules for granting/denying access requests, like what details should be provided. Also provides auditing like who approved. ON top of Access Management is Collection, which is based on which department it belongs to
+
+* Licenses are required for those who review, approve , request or assign a package
+* Access Packages are created in Portal , user access managed through myaccess.microsoft.com
+* Permissions : Full Access (Identity Gov Admin), Granular (Access Package Manager, Catalog Owner, etc)    
  
 <img width="1048" height="355" alt="image" src="https://github.com/user-attachments/assets/10cb5521-99a5-489a-8e36-6df2ae0553bc" />
 
-# PIM - Privilege Identity Management
+## PIM - Privilege Identity Management
 
-PIM is used to provide additional security controls to a given user roles. THis is usually to address concerns of privileges given to a specific identity which can be compromised. Features includes
+PIM is used to provide additional security controls to a given user roles. This is usually to address concerns of privileges given to a specific identity which can be compromised. Features includes
 
-* Just in Time Access - permissions are only activated for a given time
+* Just in Time Access - permissions are only activated for a given time, may be 1 hour
+* Time bound access - Define start and end dates for access to resources, from 9 AM to 5 PM on weekdays
+* Activation approval - require request justification, for leaders 
+* Activation with MFA 
+* Audit trail - download audit history and receive notification
+* Access Reviews : Review access are still required 
+
+<img width="1105" height="479" alt="image" src="https://github.com/user-attachments/assets/c29fec08-5477-4894-b1b9-26be3f46ffeb" />
+
+PIM can be an alternative to give a user privilege roles , roles are permanent until revoked, but with PIM a user can be given a time bound assignment, with MFA and going through justification approval 
+
+## Access Reviews
+
+
+
+ 
  
