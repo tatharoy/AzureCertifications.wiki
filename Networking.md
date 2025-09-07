@@ -1,16 +1,43 @@
-* Vnet : virtual network, defined by ipv4 address ranges, only in one region and for one subscription. One subscription can have multiple Vnet
-each virtual network that you connect to another virtual network or on-premises network must have a unique address space. irrespective of they are in same resource group
-* Each subnet is assigned a CIDR block of addresses, etc 172.16/24, _**always 5 addresses are reserved**_
-* * 1st is the network address i.e if CIDR is 172.16/24, the first address is 172.16.0.0 is network address, used to identify the network 
+# Vnet - Virtual Network
+
+* Vnet : a private virtual network space, defined by ipv4 or ipv6 address ranges .
+* a Vnet can span multiple subnets within a given region. But creating it you have to give a subnet. 
+* Only in one region and for one subscription. One subscription can have multiple Vnet
+* Within a vnet , it is very easy to move networking devices between subnets, but not outside the Vnet
+* Subnets : spaces within VNets which adds further isolation
+* IPv4 supports subnets from /2 to /29, where as IPv6 supports /64 subnets
+* each virtual network that you connect to another virtual network or on-premises network must have a unique address space. irrespective of they are in same resource group
+* DNS comes with a vnet, but custom DNS can also be configured (per VNet or NIC). 
+* Azure VNets supports all L3 and L4 protocols like TCP/UDP/ICMP traffic. But does not support Multicast,DHCP,broadcast , GRE (Generic Routing Encapsulation) blocked  . 
+* Vlans which are L2 are not supported. Because all Azure network VNet are software defined networking 
+* By default - all subnets between vnets are connected, all calls outside across internet is added 
+* If VNets need to communicate still need to peer both virtual networks even if they are in the same resource group.
+* Virtual networks deployed in a single resource group must have unique names.
+
+## Ip Addressing
+
+### Private IP Addressing
+
+* Each subnet is assigned a CIDR block of addresses, etc 172.16.0.0/24, _**always 5 addresses are reserved**_
+* * 1st is the network address i.e if CIDR is 172.16.0.0/24, the first address is 172.16.0.0 is network address, used to identify the network 
 * * 2nd address is default gateway, i.e 172.16.0.1- default gateway is the gateway used to route network calls out of this vnet  
 * * 3rd address is default DNS, 172.16.0.2
 * * 4th address is reserve , 172.16.0.3
 * * 5th is the broadcast address, 172.16.0.255, used to broadcast messages to all Ips of the subnet
-   
-* Azure VNets supports all L3 and L4 protocols like TCP/UDP/ICMP traffic. But does not support Multicast, broadcast , GRE (Generic Routing Encapsulation) blocked  . 
-* Vlans which are L2 are not supported. Because all Azure network VNet are software defined networking 
-* If VNets need to communicate still need to peer both virtual networks even if they are in the same resource group.
-* Virtual networks deployed in a single resource group must have unique names.
+
+When configuring subnets as mentioned above, a range from the vnet range is assigned to each subnet. 
+* The resources within a subnet has their own private ips, though how each resource is assigned a subnet depends on the resource
+* * A VM will have an associated NIC (Network Interface) which is assigned an IP
+* * A load Balancer can have an PI assigned
+* * Address Allocation can be static or dynamic but cannot be assigned/reserved in advance 
+
+<img width="408" height="558" alt="image" src="https://github.com/user-attachments/assets/63a51ca7-36da-4cac-b013-37118bff0e4f" />
+
+
+### Public IP Addressing
+
+
+
 
 ## VPN Gateway
 
