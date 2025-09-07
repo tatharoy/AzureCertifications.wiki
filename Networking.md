@@ -27,7 +27,7 @@
 
 When configuring subnets as mentioned above, a range from the vnet range is assigned to each subnet. 
 * The resources within a subnet has their own private ips, though how each resource is assigned a subnet depends on the resource
-* * A VM will have an associated NIC (Network Interface) which is assigned an IP
+* * A VM will have an associated NIC (Network Interface Card) which is assigned an IP
 * * A load Balancer can have an PI assigned
 * * Address Allocation can be static or dynamic but cannot be assigned/reserved in advance 
 
@@ -36,7 +36,34 @@ When configuring subnets as mentioned above, a range from the vnet range is assi
 
 ### Public IP Addressing
 
+* A resource called Public IP has to be created for all inbound calls. 
+  * Basic - All inbound connectivity is allowed, being deprecated in 2025. 
+  * Standard - Only configured inbound connectivity is allowed, which protocols, which ports, etc
+* We can only give static ip address to Public IP, and that has to be from the pool that Azure provides
+* If needed can be assigned from a _Public IP Prefix_  or Custom IP address Prefix (BYOIP)
+* For outbound calls VNET by default provides outbound internet calls
+* Public Load Balancer - SNAT - _**Source Network Address Translation**_ can be configured for all outbound calls which translates the private ip and maps all outbound calls with the Public IP resource. This is the default option that Azure does for any outbound call anyway. When VMs in a subnet initiate outbound connections, Azure uses ephemeral public IPs from the datacenter pool and SNAT ports to map private IPs to public endpoints.
+  * Port Exhaustion: Each VM is allocated a limited number of SNAT ports. High-volume outbound connections can quickly exhaust available ports, leading to dropped connections.
+  * Best for small workloads or low outbound connection volumes.
+  * No control over public IP: You cannot specify or reserve the public IP address used for outbound traffic.
+* NAT Gateway - it is resource within the subnet and calls goes via the Gateway to the Public IP Resource.  NAT Gateway provides predictable, high-performance outbound internet access.
+  * Supports thousands of concurrent connections per public IP, with automatic port management. Great for high-volume workloads
+  * assign static public IPs, which is useful for whitelisting or compliance.
 
+## NSG - Network Security Groups
+
+* NSGs allow us to provide checks in place to secure the existing routes that are present in Azure
+* NSGs can be applied at subnet level or at the resource level, like for VM at the NIC level. For all deny rules, The NSG at subnet takes pref for inbound traffic, similarly NSG at VM level takes pref during outbound. 
+* it contains a set of inbound and outbound rules, which traffic to allow or deny
+* The rules provide a lot of granularity, like source, destination, action, seq No (lower the sequence higher the precedence)
+* few of the rules are default as soon as they are created, like deny all inbound with very high seq so that it can be overridden if needed
+* as soon as deny is reached, due to lower precedence or at subnet (inbound) or VM/NIC, that it it does not check any other rule
+* NSGs are stateful, if allow for outbound traffic , the response is also allowed
+
+All rules on NSG similar between AWS and Azure
+ 
+
+<img width="1820" height="795" alt="image" src="https://github.com/user-attachments/assets/aba825bf-d08e-4a09-a1c0-019e58e1aa29" />
 
 
 ## VPN Gateway
