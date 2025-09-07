@@ -65,7 +65,10 @@ All rules on NSG similar between AWS and Azure
 <img width="1820" height="795" alt="image" src="https://github.com/user-attachments/assets/aba825bf-d08e-4a09-a1c0-019e58e1aa29" />
 
 * **Service Tags** can be used to create rules both inbound and outbounds when we do not know or there are many ip addresses for Azure managed services like SqlMi or Storage Services. Labels like SQL.UsEast can be used as outbound destination and Microsoft uses to manage the rules by pointing to Ips
-* **Application Security Groups** are very similar to Service Tags but instead of labels for microsoft provided services, these labels are for applications tagged with a label, like AZWebServers where these labels are given to all VMs or VMSS, or our services
+* **Application Security Groups** are very similar to Service Tags but instead of labels for microsoft provided services, these labels are for applications tagged with a label, like AZWebServers where these labels are given to all VMs or VMSS, or our service. The platform handles the complexity of explicit IP addresses and multiple rule sets, allowing you to focus on your business logic.  The rules that specify an application security group as the source or destination are only applied to the network interfaces that are members of the application security group. If the network interface is not a member of an application security group, the rule is not applied to the network interface, even though the network security group is associated with the subnet.      
+
+<img width="910" alt="Screenshot 2025-03-29 at 10 24 01 PM" src="https://github.com/user-attachments/assets/b8112d1e-9b10-4861-9183-99680c000b66" />
+
 
 
 ## VPN Gateway
@@ -138,14 +141,7 @@ for on premise connections , we can have
  
  
  
-## Network Security  
- 
-* To control the flow of traffic between and internal of vnet, we can use 
 
-* NSG – network security group . all based on layer 4, understand tcp protocols. NSG can be applied only at the subnet or Network Interface level but not both. NSG cannot be applied at Vnet level
-* Application security group :   enable you to configure network security as a natural extension of an application’s structure, allowing you to group virtual machines and define network security policies based on those groups. You can reuse your security policy at scale without manual maintenance of explicit IP addresses. The platform handles the complexity of explicit IP addresses and multiple rule sets, allowing you to focus on your business logic.  The rules that specify an application security group as the source or destination are only applied to the network interfaces that are members of the application security group. If the network interface is not a member of an application security group, the rule is not applied to the network interface, even though the network security group is associated with the subnet.      
-
-<img width="910" alt="Screenshot 2025-03-29 at 10 24 01 PM" src="https://github.com/user-attachments/assets/b8112d1e-9b10-4861-9183-99680c000b66" />
 
 ## Azure Firewall 
 
