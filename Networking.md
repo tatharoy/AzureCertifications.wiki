@@ -1,13 +1,14 @@
 * Vnet : virtual network, defined by ipv4 address ranges, only in one region and for one subscription. One subscription can have multiple Vnet
 each virtual network that you connect to another virtual network or on-premises network must have a unique address space. irrespective of they are in same resource group
-* Each subnet is assigned a CIDR block of addresses, etc 172.16/24, allways 5 addresses are reserved
-* * 1st is the network address i.e is CIDR is 172.16/24, the first address is 172.16.0.0 is network address, used to identify the network 
+* Each subnet is assigned a CIDR block of addresses, etc 172.16/24, _**always 5 addresses are reserved**_
+* * 1st is the network address i.e if CIDR is 172.16/24, the first address is 172.16.0.0 is network address, used to identify the network 
 * * 2nd address is default gateway, i.e 172.16.0.1- default gateway is the gateway used to route network calls out of this vnet  
-* * 3rd address is default DNS   , 172.16.0.2
-* *  4th address is reserve , 172.16.0.3
-* * 5th is the broadcast address, 172.16.0.255, used to braodcast messages to all Ips of the subnet   
+* * 3rd address is default DNS, 172.16.0.2
+* * 4th address is reserve , 172.16.0.3
+* * 5th is the broadcast address, 172.16.0.255, used to broadcast messages to all Ips of the subnet
+   
 * Azure VNets supports all L3 and L4 protocols like TCP/UDP/ICMP traffic. But does not support Multicast, broadcast , GRE (Generic Routing Encapsulation) blocked  . 
-* VLans which are L2 are not supported. Because  all Azure network VNet are software defined networking 
+* Vlans which are L2 are not supported. Because all Azure network VNet are software defined networking 
 * If VNets need to communicate still need to peer both virtual networks even if they are in the same resource group.
 * Virtual networks deployed in a single resource group must have unique names.
 
@@ -16,13 +17,13 @@ each virtual network that you connect to another virtual network or on-premises 
 * A VPN Gateway is a virtual network Gateway used to send encrypted traffic between VNet and on premises. 
 * A vnet can have only one VPN Gateway. There can be multiple connections to the VPN Gateway but all connections share the bandwidth allocated to the gateway. 
 * Multiple config for the gateway available
-* * P2S VPN - Point to Site - connects a specific on prem device to a Virtual Network , these are encrypted. Only used for when few clients. How to configure see below [P2S Use Case](https://github.com/tatharoy/AzureCertifications/wiki/Networking#use-cases)
-* * S2S VPN - Site 2 site - connects a network to Virtual Network. on premise to Azure network over IPSec  . which is encrypted, both sides have gateways. not preferred since it is static and goes over public internet, uses the IpSec/IKE VPN tunnel
-* * VNet to Vnet or VNet Peering – low latency , high bandwidth connection between resources across various virtaul Networks
-* * Express route : another form of vpn, which is private connection , uses express gateways. More secure. This is not a vpn connections but secured network not using the public internet
+* * **P2S VPN - Point to Site** - connects a specific on prem device to a Virtual Network , these are encrypted. Only used for when few clients. How to configure see below [P2S Use Case](https://github.com/tatharoy/AzureCertifications/wiki/Networking#use-cases)
+* * **S2S VPN - Site 2 site** - connects a network to Virtual Network. On premise to Azure network over IPSec, which is encrypted, both sides have gateways. not preferred since it is static and goes over public internet, uses the _IpSec/IKE VPN tunnel_
+* * VNet to Vnet or VNet Peering – low latency, high bandwidth connection between resources across various virtual Networks.
+* * Express route : another form of networking, which is private connection, uses express gateways. More secure. This is not a vpn connections but secured network not using the public internet
  
 * Subnets span across all AZ, unlike AWS where subnet belongs to one AZ
-* There is DMZ kind of subnet which has public Ips  
+* There is DMZ kind of subnet which has public Ips. **DMZ is Demilitarized Zone**.A DMZ is a network segment that acts as a buffer zone between an organization's internal network and external networks, such as the internet. It is designed to enhance security by isolating public-facing services from sensitive internal systems.  
 
 ## Access/ Connections
 
