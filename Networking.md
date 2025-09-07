@@ -62,8 +62,10 @@ When configuring subnets as mentioned above, a range from the vnet range is assi
 
 All rules on NSG similar between AWS and Azure
  
-
 <img width="1820" height="795" alt="image" src="https://github.com/user-attachments/assets/aba825bf-d08e-4a09-a1c0-019e58e1aa29" />
+
+* **Service Tags** can be used to create rules both inbound and outbounds when we do not know or there are many ip addresses for Azure managed services like SqlMi or Storage Services. Labels like SQL.UsEast can be used as outbound destination and Microsoft uses to manage the rules by pointing to Ips
+* **Application Security Groups** are very similar to Service Tags but instead of labels for microsoft provided services, these labels are for applications tagged with a label, like AZWebServers where these labels are given to all VMs or VMSS, or our services
 
 
 ## VPN Gateway
