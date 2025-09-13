@@ -38,6 +38,31 @@
 
 ## VM naming Conventions and Sizing Series
 
+* VMs are categorized based on the following 
+
+  * General Purpose
+  * Compute Optimized
+  * Memory Optimized
+  * Storage Optimized
+  * High Performance Compute
+  * GPU
+
+* not all regions have all families and options
+* many cases one cannot resize a VM if it is running state, it has to be shutdown resized and brought it back again
+* Pricing : 
+  * Standard plans , VMs are charged based on secs of usage. to stop charging VMs needs to be shut down and deallocated. 
+  * But it is still charged for associated resources like NICs , public IPs, VM disks, subscription limit
+* Network : 
+  * the VM can run only on a vNet which runs in the same region, does not need to be in the same resource group
+* Storage : 
+  * The OS for a given VM is in the OS Disks, which comes from the market place. Along with the OS Disks, the VM can be connected to other Data Disks, which can be used for extra storage, files , etc. These disks are not emphemeral and are not deleted when VM gets stopped and deallocated
+  * There are temp disks that can get lost, which are ephemeral  
+  * again the disks connected to VM should be in same region.
+
+
+
+
+
 [Family][Series][Size][Optional Features]
 
 ### 🔢 1. Family / Series (`D`, `E`, `F`, `B`, `M`, etc.)
