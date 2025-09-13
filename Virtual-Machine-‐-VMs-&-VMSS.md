@@ -55,11 +55,16 @@
 * Network : 
   * the VM can run only on a vNet which runs in the same region, does not need to be in the same resource group
 * Storage : 
-  * The OS for a given VM is in the OS Disks, which comes from the market place. You cannot install or upgrade OS on your own and also OS disks cannot be added or detached, only it can be swapped
+  * The OS for a given VM is in the OS Disks, which comes from the market place. You cannot install or upgrade OS on your own and also OS disks cannot be added or detached, only it can be swapped. Usually C drive in Win
   * Along with the OS Disks, the VM can be connected to other Data Disks, which can be used for extra storage, files , application data, etc. These disks are permanent and are not deleted when VM gets stopped and deallocated
-  * Data disks can be detached added without any downtime to VM
-  * There are temp disks that can get lost, which are ephemeral which are provided by the hypervisor
+  * Data disks can be detached added without any downtime to VM. Usually D drive in Win
+  * There are temp disks that can get lost, which are ephemeral which are provided by the hypervisor. Usually X drive in Win. Not all VM SKUs support temp disks
   * All the disks (except temp) are backed by Blob Storage , i.e internally managed by by Microsoft storage services . temp disks are managed by hypervisor  
+  * All the Disks can be 
+    * HHD - hard drive for low performance needs, like back up storage
+    * Std SSD - low use enterprise apps, web servers, dev or test
+    * Premium SSD - prod workload , high IOPS and throughput
+    * Ultra disk - High transaction , IO intensive like databases 
   * again the disks connected to VM should be in same region.
 
 
