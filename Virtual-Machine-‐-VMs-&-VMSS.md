@@ -54,6 +54,7 @@
   * But it is still charged for associated resources like NICs , public IPs, VM disks, subscription limit
 * Network : 
   * the VM can run only on a vNet which runs in the same region, does not need to be in the same resource group
+  * a VM can have one or more NIC each associated in the separate subnet. THE NIC themselves can have static or dynamic public or private ip addresses. a NIC can also have multiple addresses based on the ipconfigs associated 
 * Storage : 
   * The OS for a given VM is in the OS Disks, which comes from the market place. You cannot install or upgrade OS on your own and also OS disks cannot be added or detached, only it can be swapped. Usually C drive in Win
   * Along with the OS Disks, the VM can be connected to other Data Disks, which can be used for extra storage, files , application data, etc. These disks are permanent and are not deleted when VM gets stopped and deallocated
