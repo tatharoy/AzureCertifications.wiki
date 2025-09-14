@@ -107,6 +107,19 @@ Indicates the **workload type** or **performance profile**.
 11. On demand capacity reservation - allows you to reserve compute capacity in a specific Azure region and Availability Zone without actually deploying VMs right away. Same price as on-demand VMs, whether you deploy or not. Azure holds the hardware resources for you — no one else can use them.
 12. Reserved Instances - provides discounts for 1 - 3 year commitments 
 
+## High Availability
+
+### Availability Sets
+
+One can as Azure to setup an application which is highly available, i.e the app cannot go down when an datacenter or a fault domain goes down, for that we have to create an availability set (AVS) first , you cannot create an AVS later after the VMs are created
+
+* Fault domain - are logical separation of resources may be network, physical drives and storage or physical machines
+* update domain - logical separating Microsoft hypervisors or other underlying infra , so hat any Microsoft updates does not bring systems down
+
+<img width="1273" height="592" alt="Screenshot 2025-09-14 at 8 20 11 AM" src="https://github.com/user-attachments/assets/a4d6beab-7987-470a-ba5f-77354d6939b4" />
+
+<img width="1239" height="541" alt="Screenshot 2025-09-14 at 8 20 26 AM" src="https://github.com/user-attachments/assets/03f8e7bd-dc4a-4792-b1bb-3cb31aadb37e" />
+
 ## Only Child
 
 * **VM in a single host**. The VM and the underlying host has the same specs i.e vCPU=host CPU and vMemory= host memory. You pay for the VM. there can be only one VM inside the host
@@ -142,5 +155,7 @@ VMSS are of 2 types
 * Autoscaling Rules - based o metrics or scheduled time as shown below
 
 <img width="1297" height="677" alt="Screenshot 2025-09-14 at 7 52 39 AM" src="https://github.com/user-attachments/assets/7abfa4cc-dd06-435a-b718-3af3ba35d7f2" />
+
+* VMSS by default uses availability sets by using 5 fault domains and 5 update domains
 
  
