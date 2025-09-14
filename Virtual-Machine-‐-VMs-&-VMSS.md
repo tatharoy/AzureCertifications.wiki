@@ -120,6 +120,14 @@ One can as Azure to setup an application which is highly available, i.e the app 
 
 <img width="1239" height="541" alt="Screenshot 2025-09-14 at 8 20 26 AM" src="https://github.com/user-attachments/assets/03f8e7bd-dc4a-4792-b1bb-3cb31aadb37e" />
 
+### Availability Zones
+
+we have apps split across availability zones 
+
+### Proximity Placement Groups 
+
+We have placement groups where apps can be close to each other but in different fault and update domains. this is helpful in the case of low latency , high though put use cases. you can specify which AZ the placement group would be 
+
 ## Only Child
 
 * **VM in a single host**. The VM and the underlying host has the same specs i.e vCPU=host CPU and vMemory= host memory. You pay for the VM. there can be only one VM inside the host
