@@ -75,7 +75,7 @@
 
 [Family][Series][Size][Optional Features]
 
-### 🔢 1. Family / Series (`D`, `E`, `F`, `B`, `M`, etc.)
+### 🔢 1. Family / Series (`D`, `E`, `F`, etc.)
 
 Indicates the **workload type** or **performance profile**.
 
@@ -129,5 +129,18 @@ Indicates the **workload type** or **performance profile**.
 | **Billing**                   | Based on connected services usage                         | Appliance purchase + Azure-consistent billing              |
 | **Key Benefit**               | Unified management for hybrid environments                | Local Azure capabilities for edge, compliance, or latency  |
 
+## VM Scale Sets
+
+VMSS are of 2 types 
+
+* Uniform Orchestration - involves creating a uniform VMSS model (image, scripts, upgrade policy), VMSS instances, all access to instances goes to VMSS resource and not directly and lastly auto scaling rules. in uniform all VMs match the same config as the parent VMSS
+
+<img width="1300" height="670" alt="Screenshot 2025-09-14 at 7 38 19 AM" src="https://github.com/user-attachments/assets/f587c7be-c40a-44a7-b85f-2892e83a3033" />
+
+* Flexible scaleset - difference is you can also create individual VMs with different image, rules, config etc and associate with the VMSS. all need to be in same region n resource group .
+
+* Autoscaling Rules - based o metrics or scheduled time as shown below
+
+<img width="1297" height="677" alt="Screenshot 2025-09-14 at 7 52 39 AM" src="https://github.com/user-attachments/assets/7abfa4cc-dd06-435a-b718-3af3ba35d7f2" />
 
  
