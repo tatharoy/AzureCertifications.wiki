@@ -36,7 +36,7 @@
 | **Performance**             | Standard                         | Better (faster boot, reduced emulation) |
   
 
-## VM naming Conventions and Sizing Series
+# Azure VM Details
 
 * VMs are categorized based on the following 
 
@@ -67,10 +67,11 @@
     * Premium SSD - prod workload , high IOPS and throughput
     * Ultra disk - High transaction , IO intensive like databases 
   * again the disks connected to VM should be in same region.
+* other than market place images, it is Also easy to create own VM Images, using _Set -AzVm_ commands. Steps are easy to first create a VM with all the necessary config, OS, Softwares, Firewalls etc, then Generalize it by removing all a particular VM specific details, and finally versioning it  
 
 
 
-## VM Series
+## VM naming Conventions and Sizing Series
 
 [Family][Series][Size][Optional Features]
 
